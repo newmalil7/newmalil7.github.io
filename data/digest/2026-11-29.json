@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T08:01:35.655Z",
+ "generatedAt": "2026-11-29T13:08:18.499Z",
  "mode": "rule",
  "counts": {
-  "crawled": 393,
+  "crawled": 413,
   "published": 156,
-  "newCount": 50,
-  "repeatCount": 106,
+  "newCount": 60,
+  "repeatCount": 96,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -17,57 +17,57 @@
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 25,
+  "sourceOk": 26,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
   "within24h": 54,
-  "withinFresh": 123,
+  "withinFresh": 115,
   "freshHours": 72,
   "monthPrecision": 19,
   "undated": 0,
-  "staleDropped": 43,
-  "newestAt": "2026-11-29T16:12:49.000Z"
+  "staleDropped": 47,
+  "newestAt": "2026-11-29T17:47:35.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 40
+   "n": 42
   },
   {
    "name": "资本与市场",
    "n": 39
   },
   {
-   "name": "产业与生态",
-   "n": 23
-  },
-  {
    "name": "算力与基建",
    "n": 21
   },
   {
-   "name": "政策与治理",
-   "n": 12
+   "name": "产业与生态",
+   "n": 20
   },
   {
    "name": "模型与能力",
-   "n": 11
+   "n": 13
+  },
+  {
+   "name": "政策与治理",
+   "n": 12
   }
  ],
  "entities": [
   {
-   "name": "Anthropic",
+   "name": "NVIDIA",
    "n": 9
   },
   {
-   "name": "NVIDIA",
+   "name": "Anthropic",
    "n": 8
   },
   {
    "name": "OpenAI",
-   "n": 7
+   "n": 6
   },
   {
    "name": "Google",
@@ -78,38 +78,19 @@
    "n": 3
   },
   {
-   "name": "阿里巴巴",
-   "n": 3
+   "name": "宇树科技",
+   "n": 2
   },
   {
    "name": "Meta",
    "n": 2
   },
   {
-   "name": "Apple",
+   "name": "腾讯",
    "n": 2
   }
  ],
  "topOverall": [
-  {
-   "id": "5be2d413ffae9962",
-   "title": "2026中美创投：狂热与冷酷",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8221624.html",
-   "importance": 99,
-   "difficulty": "入门",
-   "publishedAt": "2026-11-29T05:14:53.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [
-    "Anthropic",
-    "宇树科技"
-   ],
-   "firstSeen": "2026-11-29",
-   "isNew": true
-  },
   {
    "id": "693fec2b1e422aeb",
    "title": "全球半导体TOP10，Q3纷争开始",
@@ -133,12 +114,31 @@
    "isNew": true
   },
   {
+   "id": "5be2d413ffae9962",
+   "title": "2026中美创投：狂热与冷酷",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8221624.html",
+   "importance": 96,
+   "difficulty": "入门",
+   "publishedAt": "2026-11-29T05:14:53.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [
+    "Anthropic",
+    "宇树科技"
+   ],
+   "firstSeen": "2026-11-29",
+   "isNew": true
+  },
+  {
    "id": "984446a038e846d7",
    "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
    "source": "钛媒体",
    "region": "CN",
    "url": "https://www.tmtpost.com/8220872.html",
-   "importance": 99,
+   "importance": 95,
    "difficulty": "进阶",
    "publishedAt": "2026-11-29T04:09:19.000Z",
    "topics": [
@@ -155,12 +155,34 @@
    "isNew": true
   },
   {
+   "id": "97d662ae542732b9",
+   "title": "字节三个男人，盘出两张豆包脸",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8221798.html",
+   "importance": 90,
+   "difficulty": "入门",
+   "publishedAt": "2026-11-29T08:08:43.000Z",
+   "topics": [
+    "模型与能力",
+    "产品与应用"
+   ],
+   "entities": [
+    "腾讯",
+    "字节跳动",
+    "月之暗面",
+    "零一万物"
+   ],
+   "firstSeen": "2026-11-29",
+   "isNew": true
+  },
+  {
    "id": "82ee5e23b7eb3046",
    "title": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
    "source": "36氪",
    "region": "CN",
    "url": "https://36kr.com/newsflashes/4090350580873608?f=rss",
-   "importance": 91,
+   "importance": 87,
    "difficulty": "进阶",
    "publishedAt": "2026-11-29T07:02:14.000Z",
    "topics": [
@@ -176,14 +198,34 @@
    "isNew": true
   },
   {
-   "id": "16cccd14bd06aa6f",
-   "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
-   "source": "钛媒体",
+   "id": "a37b7f0c2ed8df0f",
+   "title": "报告：前三季度国内城市NOA搭载量达288.79万辆，第三方供应商占比超五成",
+   "source": "36氪",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8221633.html",
-   "importance": 87,
-   "difficulty": "高级",
-   "publishedAt": "2026-11-29T04:09:29.000Z",
+   "url": "https://36kr.com/newsflashes/4090519189420416?f=rss",
+   "importance": 84,
+   "difficulty": "入门",
+   "publishedAt": "2026-11-29T08:11:04.000Z",
+   "topics": [
+    "产品与应用",
+    "产业与生态"
+   ],
+   "entities": [
+    "华为",
+    "小米"
+   ],
+   "firstSeen": "2026-11-29",
+   "isNew": true
+  },
+  {
+   "id": "06f15c133abbc843",
+   "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4090559552748169?f=rss",
+   "importance": 83,
+   "difficulty": "进阶",
+   "publishedAt": "2026-11-29T08:13:37.000Z",
    "topics": [
     "算力与基建",
     "模型与能力"
@@ -195,57 +237,21 @@
    "isNew": true
   },
   {
-   "id": "4dca799d580b6977",
-   "title": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
+   "id": "16cccd14bd06aa6f",
+   "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8221627.html",
-   "importance": 86,
-   "difficulty": "入门",
-   "publishedAt": "2026-11-29T03:42:33.000Z",
+   "url": "https://www.tmtpost.com/8221633.html",
+   "importance": 83,
+   "difficulty": "高级",
+   "publishedAt": "2026-11-29T04:09:29.000Z",
    "topics": [
-    "产业与生态",
-    "资本与市场"
+    "算力与基建",
+    "模型与能力"
    ],
    "entities": [
-    "阿里巴巴"
+    "NVIDIA"
    ],
-   "firstSeen": "2026-11-29",
-   "isNew": true
-  },
-  {
-   "id": "b917c25b086378a8",
-   "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8221788.html",
-   "importance": 84,
-   "difficulty": "入门",
-   "publishedAt": "2026-11-29T04:13:09.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "firstSeen": "2026-11-29",
-   "isNew": true
-  },
-  {
-   "id": "5bca847c07562cc4",
-   "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-   "source": "InfoQ 中国",
-   "region": "CN",
-   "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
-   "importance": 82,
-   "difficulty": "进阶",
-   "publishedAt": "2026-11-29T08:00:00.000Z",
-   "topics": [
-    "产品与应用",
-    "算力与基建"
-   ],
-   "entities": [],
    "firstSeen": "2026-11-29",
    "isNew": true
   }
@@ -258,25 +264,6 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
-    {
-     "id": "5be2d413ffae9962",
-     "title": "2026中美创投：狂热与冷酷",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8221624.html",
-     "importance": 99,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-29T05:14:53.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [
-      "Anthropic",
-      "宇树科技"
-     ],
-     "firstSeen": "2026-11-29",
-     "isNew": true
-    },
     {
      "id": "693fec2b1e422aeb",
      "title": "全球半导体TOP10，Q3纷争开始",
@@ -300,12 +287,31 @@
      "isNew": true
     },
     {
+     "id": "5be2d413ffae9962",
+     "title": "2026中美创投：狂热与冷酷",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8221624.html",
+     "importance": 96,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-29T05:14:53.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [
+      "Anthropic",
+      "宇树科技"
+     ],
+     "firstSeen": "2026-11-29",
+     "isNew": true
+    },
+    {
      "id": "984446a038e846d7",
      "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
      "source": "钛媒体",
      "region": "CN",
      "url": "https://www.tmtpost.com/8220872.html",
-     "importance": 99,
+     "importance": 95,
      "difficulty": "进阶",
      "publishedAt": "2026-11-29T04:09:19.000Z",
      "topics": [
@@ -352,7 +358,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/lg-uplus-launch-nationwide-5g-standalone-service",
-     "importance": 81,
+     "importance": 77,
      "difficulty": "入门",
      "publishedAt": "2026-11-29T03:28:16.000Z",
      "topics": [
@@ -368,7 +374,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/indonesian-saas-firm-mekari-prepares-phased-service-restoration",
-     "importance": 78,
+     "importance": 74,
      "difficulty": "进阶",
      "publishedAt": "2026-11-29T02:55:30.000Z",
      "topics": [
@@ -387,6 +393,38 @@
    "flag": "🕌",
    "count": 24,
    "top": [
+    {
+     "id": "f5dfdb5810b70d63",
+     "title": "PosteFinances Senegal selects PaySky to build its digital banking platform",
+     "source": "Wamda",
+     "region": "ME",
+     "url": "https://www.wamda.com/2026/11/postefinances-senegal-selects-paysky-build-digital-banking-platform",
+     "importance": 64,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-01T12:00:00.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-29",
+     "isNew": true
+    },
+    {
+     "id": "4a397de29266820b",
+     "title": "Egypt’s Trella raises $22 million pre-Series C led by Beltone VC and VKAV",
+     "source": "Wamda",
+     "region": "ME",
+     "url": "https://www.wamda.com/2026/11/egypt-trella-raises-22-million-pre-series-c-led-beltone-vc-vkav",
+     "importance": 64,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-01T12:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-29",
+     "isNew": true
+    },
     {
      "id": "224cf4602bb86246",
      "title": "Arabic.AI joins UAE government's FedAI ecosystem as founding partner",
@@ -407,40 +445,6 @@
      ],
      "firstSeen": "2026-11-28",
      "isNew": false
-    },
-    {
-     "id": "df3e9186f19f42c5",
-     "title": "Saudi AI startup 009 raises $1.4 million pre-seed led by Outliers Venture Capital",
-     "source": "Wamda",
-     "region": "ME",
-     "url": "https://www.wamda.com/2026/11/saudi-ai-startup-009-raises-1-4-million-pre-seed-led-outliers-venture-capital",
-     "importance": 52,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-01T12:00:00.000Z",
-     "topics": [
-      "资本与市场",
-      "产品与应用"
-     ],
-     "entities": [],
-     "firstSeen": "2026-11-28",
-     "isNew": false
-    },
-    {
-     "id": "5ece1eb4b4fb38ad",
-     "title": "UAE's Sooner raises $20 million to expand home financing solutions",
-     "source": "Wamda",
-     "region": "ME",
-     "url": "https://www.wamda.com/2026/11/uae-sooner-raises-20-million-expand-home-financing-solutions",
-     "importance": 52,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-01T12:00:00.000Z",
-     "topics": [
-      "资本与市场",
-      "产业与生态"
-     ],
-     "entities": [],
-     "firstSeen": "2026-11-28",
-     "isNew": false
     }
    ]
   },
@@ -451,6 +455,22 @@
    "flag": "🗾",
    "count": 12,
    "top": [
+    {
+     "id": "474df86a8acdf749",
+     "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+     "importance": 62,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-29T17:47:35.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-28",
+     "isNew": false
+    },
     {
      "id": "0d9448a73e3ee678",
      "title": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
@@ -464,20 +484,6 @@
      "entities": [],
      "firstSeen": "2026-11-29",
      "isNew": true
-    },
-    {
-     "id": "6863e03194c124a4",
-     "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
-     "source": "AI타임스",
-     "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217909",
-     "importance": 50,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-29T16:12:49.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-11-28",
-     "isNew": false
     },
     {
      "id": "e82730e2965af4a8",
@@ -503,12 +509,28 @@
    "count": 24,
    "top": [
     {
+     "id": "02a7342979313d30",
+     "title": "'Never say never': US fintech giant Ramp on more European acquisitions",
+     "source": "Sifted",
+     "region": "EU",
+     "url": "https://sifted.eu/articles/ramp-europe-expansion-interview/",
+     "importance": 39,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-27T05:00:58.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-28",
+     "isNew": false
+    },
+    {
      "id": "355271c05d4a282c",
      "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
      "source": "Sifted",
      "region": "EU",
      "url": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-     "importance": 52,
+     "importance": 39,
      "difficulty": "入门",
      "publishedAt": "2026-11-26T10:48:32.000Z",
      "topics": [
@@ -521,33 +543,16 @@
      "isNew": false
     },
     {
-     "id": "8662167503ae28e3",
-     "title": "How medical devices can aid the Irish population and health system",
+     "id": "79009a22bfd048d2",
+     "title": "Reuters: Hackers breach US Air Force’s cloud computing platform",
      "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/innovation/how-medical-devices-can-aid-the-irish-population-and-health-system",
-     "importance": 39,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-27T12:30:17.000Z",
-     "topics": [
-      "资本与市场",
-      "政策与治理"
-     ],
-     "entities": [],
-     "firstSeen": "2026-11-28",
-     "isNew": false
-    },
-    {
-     "id": "02a7342979313d30",
-     "title": "'Never say never': US fintech giant Ramp on more European acquisitions",
-     "source": "Sifted",
-     "region": "EU",
-     "url": "https://sifted.eu/articles/ramp-europe-expansion-interview/",
-     "importance": 39,
+     "url": "https://www.siliconrepublic.com/enterprise/hackers-breach-us-air-force-flagship-cloud-computing-platform",
+     "importance": 36,
      "difficulty": "进阶",
-     "publishedAt": "2026-11-27T05:00:58.000Z",
+     "publishedAt": "2026-11-27T15:30:37.000Z",
      "topics": [
-      "资本与市场"
+      "算力与基建"
      ],
      "entities": [],
      "firstSeen": "2026-11-28",
@@ -568,7 +573,7 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "importance": 80,
+     "importance": 75,
      "difficulty": "进阶",
      "publishedAt": "2026-11-28T20:45:00.000Z",
      "topics": [
@@ -626,6 +631,38 @@
    "count": 24,
    "top": [
     {
+     "id": "a0ecd82c47c2f802",
+     "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+     "source": "YourStory",
+     "region": "OTHER",
+     "url": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-",
+     "importance": 73,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-29T12:17:12.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-29",
+     "isNew": true
+    },
+    {
+     "id": "68fa71011771497d",
+     "title": "AI app builder Rocket.new to shut down on December 31",
+     "source": "YourStory",
+     "region": "OTHER",
+     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-29T12:05:29.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-29",
+     "isNew": true
+    },
+    {
      "id": "68b2832bdd8769d6",
      "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
      "source": "Inc42",
@@ -640,43 +677,9 @@
      "entities": [],
      "firstSeen": "2026-11-29",
      "isNew": true
-    },
-    {
-     "id": "fd28200e1cd3b2a3",
-     "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
-     "importance": 68,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-28T07:46:51.000Z",
-     "topics": [
-      "产品与应用",
-      "政策与治理"
-     ],
-     "entities": [
-      "OpenAI",
-      "Meta"
-     ],
-     "firstSeen": "2026-11-28",
-     "isNew": false
-    },
-    {
-     "id": "c5451bf86c99b049",
-     "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-29T05:30:38.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-11-29",
-     "isNew": true
     }
    ]
   }
  ],
- "overview": "11 月 29 日，共从 25 个信息源抓取 393 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 54 条发布于 24 小时内。其中 50 条是此前未出现过的新增内容，另有 106 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」40 条、「资本与市场」39 条。值得优先关注的几条：「2026中美创投：狂热与冷酷」（钛媒体）、「全球半导体TOP10，Q3纷争开始」（钛媒体）、「阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人」（钛媒体）。"
+ "overview": "11 月 29 日，共从 26 个信息源抓取 413 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 54 条发布于 24 小时内。其中 60 条是此前未出现过的新增内容，另有 96 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」42 条、「资本与市场」39 条。值得优先关注的几条：「全球半导体TOP10，Q3纷争开始」（钛媒体）、「2026中美创投：狂热与冷酷」（钛媒体）、「阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人」（钛媒体）。"
 }
