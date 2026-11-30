@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T09:09:17.193Z",
+ "generatedAt": "2026-11-30T15:06:29.280Z",
  "mode": "rule",
  "counts": {
-  "crawled": 411,
+  "crawled": 412,
   "published": 155,
-  "newCount": 79,
-  "repeatCount": 76,
+  "newCount": 108,
+  "repeatCount": 47,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,22 +22,22 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 80,
-  "withinFresh": 111,
+  "within24h": 107,
+  "withinFresh": 118,
   "freshHours": 72,
-  "monthPrecision": 19,
+  "monthPrecision": 14,
   "undated": 0,
-  "staleDropped": 51,
-  "newestAt": "2026-11-30T17:45:00.000Z"
+  "staleDropped": 47,
+  "newestAt": "2026-11-30T17:45:16.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 40
+   "n": 44
   },
   {
    "name": "资本与市场",
-   "n": 33
+   "n": 43
   },
   {
    "name": "产业与生态",
@@ -45,205 +45,208 @@
   },
   {
    "name": "算力与基建",
-   "n": 21
-  },
-  {
-   "name": "模型与能力",
-   "n": 14
+   "n": 20
   },
   {
    "name": "政策与治理",
-   "n": 10
+   "n": 18
+  },
+  {
+   "name": "模型与能力",
+   "n": 17
   }
  ],
  "entities": [
   {
-   "name": "NVIDIA",
+   "name": "OpenAI",
    "n": 8
   },
   {
    "name": "Amazon",
-   "n": 6
+   "n": 5
   },
   {
-   "name": "Anthropic",
-   "n": 6
+   "name": "NVIDIA",
+   "n": 5
   },
   {
-   "name": "OpenAI",
+   "name": "Apple",
    "n": 4
   },
   {
-   "name": "腾讯",
-   "n": 3
+   "name": "Anthropic",
+   "n": 4
   },
   {
-   "name": "字节跳动",
-   "n": 3
+   "name": "Google",
+   "n": 4
+  },
+  {
+   "name": "Microsoft",
+   "n": 4
   },
   {
    "name": "DeepSeek",
-   "n": 3
-  },
-  {
-   "name": "三星",
-   "n": 3
+   "n": 4
   }
  ],
  "topOverall": [
   {
-   "id": "1bb69a27a9fd28d5",
-   "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8222619.html",
-   "importance": 99,
-   "difficulty": "进阶",
-   "publishedAt": "2026-11-30T04:54:42.000Z",
-   "topics": [
-    "资本与市场",
-    "模型与能力"
-   ],
-   "entities": [
-    "月之暗面",
-    "智谱AI",
-    "MiniMax"
-   ],
-   "firstSeen": "2026-11-30",
-   "isNew": true
-  },
-  {
-   "id": "8ba544de3a8a3fcd",
-   "title": "大厂争抢AI购物入口，先被订单泼了一盆冷水",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8222558.html",
+   "id": "4499f1166015f2d3",
+   "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+   "source": "Ars Technica AI",
+   "region": "NA",
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
    "importance": 99,
    "difficulty": "入门",
-   "publishedAt": "2026-11-30T04:54:38.000Z",
+   "publishedAt": "2026-11-30T14:40:03.000Z",
    "topics": [
+    "政策与治理",
     "产品与应用"
    ],
    "entities": [
-    "腾讯",
-    "字节跳动"
+    "OpenAI",
+    "Apple"
    ],
    "firstSeen": "2026-11-30",
    "isNew": true
   },
   {
-   "id": "fa1c9623abb5c045",
-   "title": "个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局",
-   "source": "钛媒体",
+   "id": "1d5b2667bd99b701",
+   "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+   "source": "极客公园",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8222474.html",
+   "url": "http://www.geekpark.net/news/374701",
    "importance": 99,
    "difficulty": "入门",
-   "publishedAt": "2026-11-30T04:54:15.000Z",
-   "topics": [
-    "产品与应用",
-    "产业与生态"
-   ],
-   "entities": [
-    "阿里巴巴",
-    "腾讯",
-    "字节跳动"
-   ],
-   "firstSeen": "2026-11-30",
-   "isNew": true
-  },
-  {
-   "id": "e78a91505c5590fc",
-   "title": "红果的下一块屏：2亿日活能复制进客厅吗",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8221060.html",
-   "importance": 92,
-   "difficulty": "入门",
-   "publishedAt": "2026-11-30T03:35:00.000Z",
-   "topics": [
-    "产业与生态",
-    "产品与应用"
-   ],
-   "entities": [
-    "腾讯",
-    "字节跳动"
-   ],
-   "firstSeen": "2026-11-30",
-   "isNew": true
-  },
-  {
-   "id": "5ff231fd9a227102",
-   "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-   "source": "Sifted",
-   "region": "EU",
-   "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-   "importance": 90,
-   "difficulty": "进阶",
-   "publishedAt": "2026-11-30T09:00:15.000Z",
-   "topics": [
-    "算力与基建"
-   ],
-   "entities": [
-    "NVIDIA",
-    "AMD"
-   ],
-   "firstSeen": "2026-11-30",
-   "isNew": true
-  },
-  {
-   "id": "955a6ecd34991748",
-   "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/p/4091496292416134?f=rss",
-   "importance": 90,
-   "difficulty": "入门",
-   "publishedAt": "2026-11-30T00:07:32.000Z",
+   "publishedAt": "2026-11-30T14:05:53.000Z",
    "topics": [
     "产品与应用",
     "模型与能力"
    ],
    "entities": [
-    "月之暗面",
-    "DeepSeek",
-    "摩尔线程"
+    "OpenAI",
+    "Anthropic",
+    "Meta",
+    "xAI"
    ],
    "firstSeen": "2026-11-30",
    "isNew": true
   },
   {
-   "id": "3e0c308c99e4a5e1",
-   "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
-   "importance": 89,
+   "id": "379aeb567130b53a",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "importance": 99,
    "difficulty": "入门",
-   "publishedAt": "2026-11-30T04:13:48.000Z",
+   "publishedAt": "2026-11-30T13:47:50.000Z",
    "topics": [
-    "资本与市场",
-    "产业与生态"
+    "产品与应用"
    ],
-   "entities": [],
+   "entities": [
+    "Google",
+    "Microsoft",
+    "Amazon"
+   ],
    "firstSeen": "2026-11-30",
    "isNew": true
   },
   {
-   "id": "bb7a935ac5ac0e68",
-   "title": "造 HBM 的，开始给台积电交租",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8222469.html",
-   "importance": 89,
+   "id": "cd8128b24db50e84",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "source": "The Verge AI",
+   "region": "NA",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "importance": 95,
    "difficulty": "进阶",
-   "publishedAt": "2026-11-30T04:01:00.000Z",
+   "publishedAt": "2026-11-30T13:14:30.000Z",
    "topics": [
+    "产品与应用",
     "算力与基建"
    ],
    "entities": [
-    "台积电",
-    "三星"
+    "Google",
+    "Microsoft",
+    "Amazon"
+   ],
+   "firstSeen": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "id": "f43e399528bbdb62",
+   "title": "腾讯发布语音助手，AI下半场，大家都不敲键盘了？",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8222934.html",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-11-30T12:17:50.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "腾讯",
+    "字节跳动",
+    "科大讯飞"
+   ],
+   "firstSeen": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "id": "db9629bf81c55a49",
+   "title": "腾讯Chatterfly：语音助手只落一格，清醒的边界还是天花板？",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8222773.html",
+   "importance": 94,
+   "difficulty": "入门",
+   "publishedAt": "2026-11-30T12:06:59.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "腾讯"
+   ],
+   "firstSeen": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "id": "2ec2fd67ce04e80c",
+   "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+   "source": "极客公园",
+   "region": "CN",
+   "url": "http://www.geekpark.net/news/374703",
+   "importance": 91,
+   "difficulty": "高级",
+   "publishedAt": "2026-11-30T14:10:44.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "智谱AI"
+   ],
+   "firstSeen": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "id": "092a560458242fa6",
+   "title": "慧博云通走出20cm两连板，“蛇吞象”式并购切入华为算力遭问询",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8223389.html",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2026-11-30T11:32:17.000Z",
+   "topics": [
+    "资本与市场",
+    "算力与基建"
+   ],
+   "entities": [
+    "华为"
    ],
    "firstSeen": "2026-11-30",
    "isNew": true
@@ -258,62 +261,62 @@
    "count": 24,
    "top": [
     {
-     "id": "1bb69a27a9fd28d5",
-     "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
-     "source": "钛媒体",
+     "id": "1d5b2667bd99b701",
+     "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+     "source": "极客公园",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8222619.html",
+     "url": "http://www.geekpark.net/news/374701",
      "importance": 99,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-30T04:54:42.000Z",
+     "difficulty": "入门",
+     "publishedAt": "2026-11-30T14:05:53.000Z",
      "topics": [
-      "资本与市场",
+      "产品与应用",
       "模型与能力"
      ],
      "entities": [
-      "月之暗面",
-      "智谱AI",
-      "MiniMax"
+      "OpenAI",
+      "Anthropic",
+      "Meta",
+      "xAI"
      ],
      "firstSeen": "2026-11-30",
      "isNew": true
     },
     {
-     "id": "8ba544de3a8a3fcd",
-     "title": "大厂争抢AI购物入口，先被订单泼了一盆冷水",
+     "id": "f43e399528bbdb62",
+     "title": "腾讯发布语音助手，AI下半场，大家都不敲键盘了？",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8222558.html",
-     "importance": 99,
+     "url": "https://www.tmtpost.com/8222934.html",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-30T12:17:50.000Z",
+     "topics": [
+      "产品与应用",
+      "模型与能力"
+     ],
+     "entities": [
+      "腾讯",
+      "字节跳动",
+      "科大讯飞"
+     ],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
+     "id": "db9629bf81c55a49",
+     "title": "腾讯Chatterfly：语音助手只落一格，清醒的边界还是天花板？",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8222773.html",
+     "importance": 94,
      "difficulty": "入门",
-     "publishedAt": "2026-11-30T04:54:38.000Z",
+     "publishedAt": "2026-11-30T12:06:59.000Z",
      "topics": [
       "产品与应用"
      ],
      "entities": [
-      "腾讯",
-      "字节跳动"
-     ],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
-    {
-     "id": "fa1c9623abb5c045",
-     "title": "个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8222474.html",
-     "importance": 99,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-30T04:54:15.000Z",
-     "topics": [
-      "产品与应用",
-      "产业与生态"
-     ],
-     "entities": [
-      "阿里巴巴",
-      "腾讯",
-      "字节跳动"
+      "腾讯"
      ],
      "firstSeen": "2026-11-30",
      "isNew": true
@@ -328,12 +331,48 @@
    "count": 24,
    "top": [
     {
+     "id": "5127c114b0964de8",
+     "title": "OpenAI says Indian copyright law cannot cover overseas AI training",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/openai-indian-copyright-law-cover-overseas-ai-training",
+     "importance": 84,
+     "difficulty": "高级",
+     "publishedAt": "2026-11-30T10:17:32.000Z",
+     "topics": [
+      "政策与治理",
+      "产业与生态"
+     ],
+     "entities": [
+      "OpenAI"
+     ],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
+     "id": "dc42017d3220be56",
+     "title": "Indian AI startup Ripik.ai raises $14m to expand factory platform",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/indian-ai-startup-ripikai-raises-14m-expand-factory-platform",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-30T09:41:12.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
      "id": "e7d7c4e4ac253bb3",
      "title": "Amazon takes on Nvidia with plans to sell AI chips",
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/amazon-takes-nvidia-plans-sell-ai-chips",
-     "importance": 86,
+     "importance": 81,
      "difficulty": "进阶",
      "publishedAt": "2026-11-30T01:17:59.000Z",
      "topics": [
@@ -342,42 +381,6 @@
      "entities": [
       "Amazon",
       "NVIDIA"
-     ],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
-    {
-     "id": "161641753565be69",
-     "title": "Google, TNB to explore clean power for Malaysia data centers",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/google-tnb-explore-clean-power-malaysia-data-centers",
-     "importance": 84,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-30T07:10:42.000Z",
-     "topics": [
-      "算力与基建"
-     ],
-     "entities": [
-      "Google"
-     ],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
-    {
-     "id": "2eab44e0ebe44fbb",
-     "title": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/cars24-unveils-32-ai-tools-replaces-salesforce-zendesk",
-     "importance": 84,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-30T06:42:31.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "Salesforce"
      ],
      "firstSeen": "2026-11-30",
      "isNew": true
@@ -391,25 +394,6 @@
    "flag": "🕌",
    "count": 24,
    "top": [
-    {
-     "id": "673251743983b374",
-     "title": "Cisco and OpenAI launch Shirudo, A new project to safeguard agentic AI",
-     "source": "TahawulTech",
-     "region": "ME",
-     "url": "https://www.tahawultech.com/channel/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai/",
-     "importance": 78,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-30T08:55:08.000Z",
-     "topics": [
-      "产品与应用",
-      "产业与生态"
-     ],
-     "entities": [
-      "OpenAI"
-     ],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
     {
      "id": "4647bc06d0479815",
      "title": "Ziina raises $52 million Series B after growing recurring revenue 18-fold",
@@ -428,18 +412,38 @@
      "isNew": true
     },
     {
-     "id": "876dd1d4121c5f62",
-     "title": "D-Link addresses 5G and Wi-Fi 7 priorities",
+     "id": "ad57258addcf083c",
+     "title": "OpenAI expands regional leadership team to support the next phase of AI adoption across MENA",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/features/d-link-addresses-5g-and-wi-fi-7-priorities/",
-     "importance": 72,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-30T07:48:01.000Z",
+     "url": "https://www.tahawultech.com/enterprise/corporate/openai-expands-regional-leadership-team-to-support-the-next-phase-of-ai-adoption-across-mena/",
+     "importance": 75,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-30T11:32:12.000Z",
      "topics": [
-      "产品与应用"
+      "产业与生态"
      ],
-     "entities": [],
+     "entities": [
+      "OpenAI"
+     ],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
+     "id": "064a5ca143ea03af",
+     "title": "Sovereign, agentic and AI-ready data: the world’s largest tech show maps the biggest infrastructure shifts",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/enterprise/sovereign-agentic-and-ai-ready-data-the-worlds-largest-tech-show-maps-the-biggest-infrastructure-shifts/",
+     "importance": 75,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-30T11:10:51.000Z",
+     "topics": [
+      "政策与治理"
+     ],
+     "entities": [
+      "Scale AI"
+     ],
      "firstSeen": "2026-11-30",
      "isNew": true
     }
@@ -513,7 +517,7 @@
      "source": "Sifted",
      "region": "EU",
      "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-     "importance": 90,
+     "importance": 86,
      "difficulty": "进阶",
      "publishedAt": "2026-11-30T09:00:15.000Z",
      "topics": [
@@ -527,31 +531,34 @@
      "isNew": true
     },
     {
-     "id": "199c0417a75d8905",
-     "title": "CIO role shifts from running technology to leading transformation",
+     "id": "e75185c36ef9928f",
+     "title": "Ascential Medical and Life Sciences expands Limerick operations",
      "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/enterprise/cio-role-shifts-from-running-technology-to-leading-transformation",
-     "importance": 69,
-     "difficulty": "进阶",
-     "publishedAt": "2026-11-30T08:46:10.000Z",
+     "url": "https://www.siliconrepublic.com/business/ascential-medical-life-sciences-expands-limerick-operations",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-30T09:16:06.000Z",
      "topics": [
-      "产业与生态"
+      "资本与市场",
+      "政策与治理"
      ],
      "entities": [],
      "firstSeen": "2026-11-30",
      "isNew": true
     },
     {
-     "id": "7aaeb32538f07713",
-     "title": "AI has solved maths' greatest problem. What next?",
-     "source": "Sifted",
+     "id": "a9b5afea8d91bb3f",
+     "title": "DIAS publishes five-year strategy on Irish research and discovery",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-     "importance": 66,
+     "url": "https://www.siliconrepublic.com/innovation/dias-publishes-five-year-strategy-on-irish-research-and-discovery",
+     "importance": 69,
      "difficulty": "进阶",
-     "publishedAt": "2026-11-30T05:00:18.000Z",
-     "topics": [],
+     "publishedAt": "2026-11-30T14:44:05.000Z",
+     "topics": [
+      "产业与生态"
+     ],
      "entities": [],
      "firstSeen": "2026-11-30",
      "isNew": true
@@ -566,55 +573,62 @@
    "count": 24,
    "top": [
     {
-     "id": "57cef332e8066996",
-     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+     "id": "4499f1166015f2d3",
+     "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+     "source": "Ars Technica AI",
+     "region": "NA",
+     "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+     "importance": 99,
+     "difficulty": "入门",
+     "publishedAt": "2026-11-30T14:40:03.000Z",
+     "topics": [
+      "政策与治理",
+      "产品与应用"
+     ],
+     "entities": [
+      "OpenAI",
+      "Apple"
+     ],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
+     "id": "379aeb567130b53a",
+     "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
      "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-     "importance": 83,
+     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+     "importance": 99,
      "difficulty": "入门",
-     "publishedAt": "2026-11-29T21:29:31.000Z",
+     "publishedAt": "2026-11-30T13:47:50.000Z",
      "topics": [
       "产品与应用"
      ],
      "entities": [
-      "Anthropic"
+      "Google",
+      "Microsoft",
+      "Amazon"
      ],
      "firstSeen": "2026-11-30",
      "isNew": true
     },
     {
-     "id": "c5bf6c678a97cfa9",
-     "title": "Riverlane joins the quantum unicorn club with $140M in funding at a $1.2B valuation",
-     "source": "SiliconANGLE",
+     "id": "cd8128b24db50e84",
+     "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+     "source": "The Verge AI",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
-     "importance": 82,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-30T09:00:16.000Z",
+     "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-30T13:14:30.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用",
+      "算力与基建"
      ],
      "entities": [
-      "AMD"
-     ],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
-    {
-     "id": "b417fcb2d3731bcf",
-     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-     "source": "TechCrunch AI",
-     "region": "NA",
-     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-     "importance": 78,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-29T15:36:00.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [
-      "Salesforce"
+      "Google",
+      "Microsoft",
+      "Amazon"
      ],
      "firstSeen": "2026-11-30",
      "isNew": true
@@ -629,31 +643,14 @@
    "count": 24,
    "top": [
     {
-     "id": "3e0c308c99e4a5e1",
-     "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+     "id": "cc94f5fe24315d14",
+     "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+     "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
      "importance": 89,
      "difficulty": "入门",
-     "publishedAt": "2026-11-30T04:13:48.000Z",
-     "topics": [
-      "资本与市场",
-      "产业与生态"
-     ],
-     "entities": [],
-     "firstSeen": "2026-11-30",
-     "isNew": true
-    },
-    {
-     "id": "5daf91e20cfe7b6a",
-     "title": "Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-30T05:13:10.000Z",
+     "publishedAt": "2026-11-30T09:24:12.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -662,14 +659,33 @@
      "isNew": true
     },
     {
-     "id": "276569126289d635",
-     "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-     "source": "YourStory",
+     "id": "54216fbfb9e09bbd",
+     "title": "OpenAI Challenges India’s Copyright Jurisdiction In ANI Case",
+     "source": "Inc42",
      "region": "OTHER",
-     "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
-     "importance": 80,
+     "url": "https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case/",
+     "importance": 88,
+     "difficulty": "高级",
+     "publishedAt": "2026-11-30T13:09:49.000Z",
+     "topics": [
+      "政策与治理",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI"
+     ],
+     "firstSeen": "2026-11-30",
+     "isNew": true
+    },
+    {
+     "id": "3e0c308c99e4a5e1",
+     "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+     "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-11-30T05:06:28.000Z",
+     "publishedAt": "2026-11-30T04:13:48.000Z",
      "topics": [
       "资本与市场",
       "产业与生态"
@@ -681,5 +697,5 @@
    ]
   }
  ],
- "overview": "11 月 30 日，共从 26 个信息源抓取 411 条 AI 产业动态，其中 155 条进入当日精选，覆盖 7 个区域。其中有 80 条发布于 24 小时内。其中 79 条是此前未出现过的新增内容，另有 76 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」40 条、「资本与市场」33 条。值得优先关注的几条：「“AI六小虎”三年考，谁在领跑？谁在掉队的路上？」（钛媒体）、「大厂争抢AI购物入口，先被订单泼了一盆冷水」（钛媒体）、「个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局」（钛媒体）。"
+ "overview": "11 月 30 日，共从 26 个信息源抓取 412 条 AI 产业动态，其中 155 条进入当日精选，覆盖 7 个区域。其中有 107 条发布于 24 小时内。其中 108 条是此前未出现过的新增内容，另有 47 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」44 条、「资本与市场」43 条。值得优先关注的几条：「体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新」（极客公园）、「腾讯发布语音助手，AI下半场，大家都不敲键盘了？」（钛媒体）、「腾讯Chatterfly：语音助手只落一格，清醒的边界还是天花板？」（钛媒体）。"
 }
