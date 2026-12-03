@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-03",
- "generatedAt": "2026-12-02T22:09:41.885Z",
+ "generatedAt": "2026-12-03T03:36:33.400Z",
  "mode": "rule",
  "counts": {
-  "crawled": 410,
+  "crawled": 412,
   "published": 156,
-  "newCount": 113,
-  "repeatCount": 43,
+  "newCount": 114,
+  "repeatCount": 42,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -17,87 +17,107 @@
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 26,
+  "sourceOk": 25,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
   "within24h": 111,
-  "withinFresh": 134,
+  "withinFresh": 135,
   "freshHours": 72,
   "monthPrecision": 19,
   "undated": 0,
-  "staleDropped": 51,
-  "newestAt": "2026-12-03T07:00:00.000Z"
+  "staleDropped": 69,
+  "newestAt": "2026-12-03T12:20:12.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 48
+   "n": 51
   },
   {
    "name": "资本与市场",
-   "n": 38
+   "n": 40
   },
   {
    "name": "产业与生态",
-   "n": 30
+   "n": 25
   },
   {
    "name": "算力与基建",
-   "n": 23
+   "n": 20
   },
   {
    "name": "模型与能力",
-   "n": 16
+   "n": 19
   },
   {
    "name": "政策与治理",
-   "n": 11
+   "n": 10
   }
  ],
  "entities": [
   {
-   "name": "NVIDIA",
-   "n": 14
+   "name": "Google",
+   "n": 10
   },
   {
    "name": "OpenAI",
    "n": 9
   },
   {
-   "name": "Anthropic",
-   "n": 9
-  },
-  {
-   "name": "Amazon",
+   "name": "NVIDIA",
    "n": 7
   },
   {
    "name": "Meta",
+   "n": 6
+  },
+  {
+   "name": "Amazon",
+   "n": 6
+  },
+  {
+   "name": "Anthropic",
    "n": 5
   },
   {
-   "name": "Google",
+   "name": "华为",
    "n": 4
   },
   {
-   "name": "Apple",
-   "n": 3
-  },
-  {
-   "name": "Oracle",
+   "name": "阿里巴巴",
    "n": 3
   }
  ],
  "topOverall": [
+  {
+   "id": "d4e5397a093655a0",
+   "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 99,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-03T01:46:47.000Z",
+   "topics": [
+    "资本与市场",
+    "模型与能力"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "firstSeen": "2026-12-03",
+   "isNew": true
+  },
   {
    "id": "69d7ac1a60f4e476",
    "title": "刘强东不下牌桌",
    "source": "钛媒体",
    "region": "CN",
    "url": "https://www.tmtpost.com/8225024.html",
-   "importance": 99,
+   "importance": 97,
    "difficulty": "入门",
    "publishedAt": "2026-12-02T10:20:40.000Z",
    "topics": [
@@ -112,12 +132,95 @@
    "isNew": true
   },
   {
+   "id": "1638355bb995c38e",
+   "title": "从万亿参数到养鸡，互联网大佬们的AI三年",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8226308.html",
+   "importance": 93,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-03T02:54:45.000Z",
+   "topics": [
+    "模型与能力",
+    "产品与应用"
+   ],
+   "entities": [
+    "百度",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "id": "b1a41299a6021af2",
+   "title": "After Axis Bank, HSBC Goes Live On Apple Pay India",
+   "source": "Inc42",
+   "region": "OTHER",
+   "url": "https://inc42.com/buzz/after-axis-bank-hsbc-goes-live-on-apple-pay-india/",
+   "importance": 93,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-02T21:34:03.000Z",
+   "topics": [
+    "产业与生态",
+    "产品与应用"
+   ],
+   "entities": [
+    "Apple",
+    "Arm"
+   ],
+   "firstSeen": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "id": "d6e898d9e7ed62f9",
+   "title": "硬件差 5.7 倍，实测只差 2.7 倍",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8225434.html",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-03T01:53:59.000Z",
+   "topics": [
+    "算力与基建",
+    "模型与能力"
+   ],
+   "entities": [
+    "NVIDIA",
+    "华为",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-03",
+   "isNew": true
+  },
+  {
+   "id": "31bab26bc1b1785e",
+   "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-03T00:08:57.000Z",
+   "topics": [
+    "算力与基建",
+    "政策与治理"
+   ],
+   "entities": [
+    "NVIDIA",
+    "三星",
+    "阿里巴巴",
+    "腾讯"
+   ],
+   "firstSeen": "2026-12-03",
+   "isNew": true
+  },
+  {
    "id": "3bc89a82d2cc6758",
    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
    "source": "TechCrunch AI",
    "region": "NA",
    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "importance": 96,
+   "importance": 91,
    "difficulty": "进阶",
    "publishedAt": "2026-12-02T13:00:00.000Z",
    "topics": [
@@ -133,119 +236,21 @@
    "isNew": true
   },
   {
-   "id": "2cfce02d3f8251b3",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "importance": 91,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-02T14:35:00.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "firstSeen": "2026-12-03",
-   "isNew": true
-  },
-  {
-   "id": "70b41b3113f7b351",
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "importance": 88,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-01T23:25:16.000Z",
-   "topics": [
-    "产品与应用",
-    "模型与能力"
-   ],
-   "entities": [
-    "Anthropic",
-    "Apple"
-   ],
-   "firstSeen": "2026-12-03",
-   "isNew": true
-  },
-  {
-   "id": "82aa9b88b6839a06",
-   "title": "China tech giants cut planned Nvidia spending: sources",
+   "id": "463a3d923ede2b8d",
+   "title": "Meta nears AI chip, cloud deals worth billions: sources",
    "source": "Tech in Asia",
    "region": "SEA",
-   "url": "https://www.techinasia.com/news/china-tech-giants-cut-planned-nvidia-spending-sources",
-   "importance": 87,
+   "url": "https://www.techinasia.com/news/meta-nears-deals-worth-tens-billions-google-ai-chips",
+   "importance": 90,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-02T06:50:31.000Z",
+   "publishedAt": "2026-12-03T01:49:12.000Z",
    "topics": [
     "算力与基建"
    ],
    "entities": [
-    "NVIDIA",
-    "阿里巴巴",
-    "腾讯",
-    "字节跳动"
+    "Google",
+    "Meta"
    ],
-   "firstSeen": "2026-12-03",
-   "isNew": true
-  },
-  {
-   "id": "cf0dbb9774fd98d8",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "importance": 86,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-02T14:00:00.000Z",
-   "topics": [
-    "模型与能力",
-    "算力与基建"
-   ],
-   "entities": [
-    "Anthropic",
-    "Amazon"
-   ],
-   "firstSeen": "2026-12-03",
-   "isNew": true
-  },
-  {
-   "id": "3df575d807bd78b5",
-   "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 86,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-01T23:51:55.000Z",
-   "topics": [
-    "算力与基建",
-    "资本与市场"
-   ],
-   "entities": [
-    "NVIDIA",
-    "三星",
-    "小米"
-   ],
-   "firstSeen": "2026-12-03",
-   "isNew": true
-  },
-  {
-   "id": "70b5f0960b9873a1",
-   "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
-   "source": "雷峰网",
-   "region": "CN",
-   "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
-   "importance": 85,
-   "difficulty": "高级",
-   "publishedAt": "2026-12-02T18:08:00.000Z",
-   "topics": [
-    "产品与应用",
-    "算力与基建"
-   ],
-   "entities": [],
    "firstSeen": "2026-12-03",
    "isNew": true
   }
@@ -259,12 +264,32 @@
    "count": 24,
    "top": [
     {
+     "id": "d4e5397a093655a0",
+     "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+     "source": "爱范儿",
+     "region": "CN",
+     "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+     "importance": 99,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-03T01:46:47.000Z",
+     "topics": [
+      "资本与市场",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic"
+     ],
+     "firstSeen": "2026-12-03",
+     "isNew": true
+    },
+    {
      "id": "69d7ac1a60f4e476",
      "title": "刘强东不下牌桌",
      "source": "钛媒体",
      "region": "CN",
      "url": "https://www.tmtpost.com/8225024.html",
-     "importance": 99,
+     "importance": 97,
      "difficulty": "入门",
      "publishedAt": "2026-12-02T10:20:40.000Z",
      "topics": [
@@ -279,40 +304,22 @@
      "isNew": true
     },
     {
-     "id": "3df575d807bd78b5",
-     "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
-     "source": "爱范儿",
+     "id": "1638355bb995c38e",
+     "title": "从万亿参数到养鸡，互联网大佬们的AI三年",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
-     "importance": 86,
+     "url": "https://www.tmtpost.com/8226308.html",
+     "importance": 93,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-01T23:51:55.000Z",
+     "publishedAt": "2026-12-03T02:54:45.000Z",
      "topics": [
-      "算力与基建",
-      "资本与市场"
+      "模型与能力",
+      "产品与应用"
      ],
      "entities": [
-      "NVIDIA",
-      "三星",
-      "小米"
+      "百度",
+      "DeepSeek"
      ],
-     "firstSeen": "2026-12-03",
-     "isNew": true
-    },
-    {
-     "id": "70b5f0960b9873a1",
-     "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
-     "source": "雷峰网",
-     "region": "CN",
-     "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
-     "importance": 85,
-     "difficulty": "高级",
-     "publishedAt": "2026-12-02T18:08:00.000Z",
-     "topics": [
-      "产品与应用",
-      "算力与基建"
-     ],
-     "entities": [],
      "firstSeen": "2026-12-03",
      "isNew": true
     }
@@ -326,59 +333,58 @@
    "count": 24,
    "top": [
     {
-     "id": "82aa9b88b6839a06",
-     "title": "China tech giants cut planned Nvidia spending: sources",
+     "id": "463a3d923ede2b8d",
+     "title": "Meta nears AI chip, cloud deals worth billions: sources",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/china-tech-giants-cut-planned-nvidia-spending-sources",
-     "importance": 87,
+     "url": "https://www.techinasia.com/news/meta-nears-deals-worth-tens-billions-google-ai-chips",
+     "importance": 90,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-02T06:50:31.000Z",
+     "publishedAt": "2026-12-03T01:49:12.000Z",
      "topics": [
       "算力与基建"
      ],
      "entities": [
-      "NVIDIA",
-      "阿里巴巴",
-      "腾讯",
-      "字节跳动"
+      "Google",
+      "Meta"
      ],
      "firstSeen": "2026-12-03",
      "isNew": true
     },
     {
-     "id": "27184e4174ecd6a6",
-     "title": "Nokia wins Indian AI cloud Neysa deal to network AMD chips",
+     "id": "3afa57d6b2c74518",
+     "title": "OpenAI, Salesforce bring CRM data into ChatGPT via plugin",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/nokia-wins-indian-ai-cloud-neysa-deal-network-amd-chips",
-     "importance": 79,
+     "url": "https://www.techinasia.com/news/openai-salesforce-bring-crm-data-chatgpt-plugin",
+     "importance": 90,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-02T02:30:11.000Z",
+     "publishedAt": "2026-12-03T00:22:07.000Z",
      "topics": [
-      "算力与基建"
+      "产品与应用"
      ],
      "entities": [
-      "AMD"
+      "OpenAI",
+      "Salesforce"
      ],
      "firstSeen": "2026-12-03",
      "isNew": true
     },
     {
-     "id": "8d926aeb582fda6d",
-     "title": "OpenAI expands AWS partnership with cyber models, AI tools",
+     "id": "7f829e2baed5e191",
+     "title": "Groq appoints former Google Cloud executive as CEO",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/openai-expands-aws-partnership-cyber-models-ai-tools",
-     "importance": 78,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-02T02:31:14.000Z",
+     "url": "https://www.techinasia.com/news/groq-appoints-google-cloud-executive-ceo",
+     "importance": 90,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-03T00:16:31.000Z",
      "topics": [
-      "产品与应用",
-      "产业与生态"
+      "算力与基建"
      ],
      "entities": [
-      "OpenAI"
+      "Google",
+      "Groq"
      ],
      "firstSeen": "2026-12-03",
      "isNew": true
@@ -457,32 +463,34 @@
    "count": 12,
    "top": [
     {
+     "id": "ac2f19e7dc546a99",
+     "title": "오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218058",
+     "importance": 62,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-03T12:20:12.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-02",
+     "isNew": false
+    },
+    {
      "id": "3523efb6dcec5c4b",
      "title": "소문 무성했던 ‘AI발 암호 붕괴설’…앤트로픽 발표에 한숨 돌렸다",
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ec%95%a4%ed%8a%b8%eb%a1%9c%ed%94%bd-%ec%96%91%ec%9e%90%eb%82%b4%ec%84%b1%ec%95%94%ed%98%b8-%ec%97%b0%ea%b5%ac%ec%84%9c-%ec%9d%b4%eb%a1%a0%ec%a0%81-%eb%8f%8c%ed%8c%8c%ea%b5%ac/",
-     "importance": 66,
+     "importance": 62,
      "difficulty": "进阶",
      "publishedAt": "2026-12-02T21:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-03",
      "isNew": true
-    },
-    {
-     "id": "361d7db30cdfacf3",
-     "title": "[12월2일] 앤트로픽의 속도 조절, 구글에 추격할 시간 벌어줄까",
-     "source": "AI타임스",
-     "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218012",
-     "importance": 50,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-03T07:00:00.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-02",
-     "isNew": false
     },
     {
      "id": "ace455f0daf8da49",
@@ -575,7 +583,7 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-     "importance": 96,
+     "importance": 91,
      "difficulty": "进阶",
      "publishedAt": "2026-12-02T13:00:00.000Z",
      "topics": [
@@ -591,12 +599,31 @@
      "isNew": true
     },
     {
+     "id": "1fb35c0622140f57",
+     "title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+     "source": "SiliconANGLE",
+     "region": "NA",
+     "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+     "importance": 86,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-03T00:10:51.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [
+      "Google"
+     ],
+     "firstSeen": "2026-12-03",
+     "isNew": true
+    },
+    {
      "id": "2cfce02d3f8251b3",
      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-     "importance": 91,
+     "importance": 86,
      "difficulty": "入门",
      "publishedAt": "2026-12-02T14:35:00.000Z",
      "topics": [
@@ -604,26 +631,6 @@
      ],
      "entities": [
       "OpenAI"
-     ],
-     "firstSeen": "2026-12-03",
-     "isNew": true
-    },
-    {
-     "id": "70b41b3113f7b351",
-     "title": "You can now use Claude by talking to your Apple Watch",
-     "source": "TechCrunch AI",
-     "region": "NA",
-     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-     "importance": 88,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T23:25:16.000Z",
-     "topics": [
-      "产品与应用",
-      "模型与能力"
-     ],
-     "entities": [
-      "Anthropic",
-      "Apple"
      ],
      "firstSeen": "2026-12-03",
      "isNew": true
@@ -638,46 +645,52 @@
    "count": 24,
    "top": [
     {
-     "id": "c1157c04c2e6f015",
-     "title": "Student Accommodation Startup EzStays Nets $2 Mn Ahead Of SME IPO",
+     "id": "b1a41299a6021af2",
+     "title": "After Axis Bank, HSBC Goes Live On Apple Pay India",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/student-accommodation-startup-ezstays-nets-2-mn-ahead-of-sme-ipo/",
-     "importance": 85,
+     "url": "https://inc42.com/buzz/after-axis-bank-hsbc-goes-live-on-apple-pay-india/",
+     "importance": 93,
      "difficulty": "入门",
-     "publishedAt": "2026-12-02T14:56:34.000Z",
+     "publishedAt": "2026-12-02T21:34:03.000Z",
      "topics": [
-      "资本与市场"
+      "产业与生态",
+      "产品与应用"
      ],
-     "entities": [],
+     "entities": [
+      "Apple",
+      "Arm"
+     ],
      "firstSeen": "2026-12-03",
      "isNew": true
     },
     {
-     "id": "f096af934c669119",
-     "title": "Spinny Lays Off 50 Employees Amid Automation Push",
+     "id": "241dddbdaa957e0d",
+     "title": "FarMart Nets $35 Mn To Scale AI Stack",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-02T16:40:57.000Z",
+     "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-03T00:30:52.000Z",
      "topics": [
       "资本与市场"
      ],
-     "entities": [],
+     "entities": [
+      "Scale AI"
+     ],
      "firstSeen": "2026-12-03",
      "isNew": true
     },
     {
-     "id": "501392937711c3b0",
-     "title": "Eternal Launches Enterprise AI Platform Ether",
+     "id": "2f3f7e8323835539",
+     "title": "Eternal And Jio’s Enterprise AI Bets, VC Exits In 2026 & More",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+     "url": "https://inc42.com/buzz/eternal-and-jios-enterprise-ai-bets-vc-exits-in-2026-more/",
      "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2026-12-02T15:50:35.000Z",
+     "publishedAt": "2026-12-03T02:30:07.000Z",
      "topics": [
       "产品与应用"
      ],
@@ -688,5 +701,5 @@
    ]
   }
  ],
- "overview": "12 月 3 日，共从 26 个信息源抓取 410 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 111 条发布于 24 小时内。其中 113 条是此前未出现过的新增内容，另有 43 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」48 条、「资本与市场」38 条。值得优先关注的几条：「刘强东不下牌桌」（钛媒体）、「早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月」（爱范儿）、「PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验」（雷峰网）。"
+ "overview": "12 月 3 日，共从 25 个信息源抓取 412 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 111 条发布于 24 小时内。其中 114 条是此前未出现过的新增内容，另有 42 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」51 条、「资本与市场」40 条。值得优先关注的几条：「ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年」（爱范儿）、「刘强东不下牌桌」（钛媒体）、「从万亿参数到养鸡，互联网大佬们的AI三年」（钛媒体）。"
 }
