@@ -1,96 +1,118 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T01:33:22.549Z",
+ "generatedAt": "2026-12-04T05:04:31.345Z",
  "mode": "rule",
  "counts": {
-  "crawled": 417,
-  "published": 157,
-  "newCount": 117,
-  "repeatCount": 40,
+  "crawled": 477,
+  "published": 158,
+  "newCount": 143,
+  "repeatCount": 15,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
    "ME": 24,
-   "JPKR": 13,
+   "JPKR": 14,
    "EU": 24,
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 25,
+  "sourceOk": 28,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 117,
-  "withinFresh": 139,
+  "within24h": 140,
+  "withinFresh": 148,
   "freshHours": 72,
-  "monthPrecision": 19,
+  "monthPrecision": 8,
   "undated": 0,
-  "staleDropped": 61,
-  "newestAt": "2026-12-04T09:00:00.000Z"
+  "staleDropped": 75,
+  "newestAt": "2026-12-04T13:00:00.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 50
+   "n": 48
   },
   {
    "name": "产品与应用",
-   "n": 45
+   "n": 38
   },
   {
    "name": "算力与基建",
-   "n": 29
+   "n": 30
   },
   {
    "name": "产业与生态",
-   "n": 24
+   "n": 23
   },
   {
    "name": "政策与治理",
-   "n": 16
+   "n": 19
   },
   {
    "name": "模型与能力",
-   "n": 12
+   "n": 16
   }
  ],
  "entities": [
   {
    "name": "NVIDIA",
-   "n": 12
+   "n": 15
+  },
+  {
+   "name": "Google",
+   "n": 10
+  },
+  {
+   "name": "OpenAI",
+   "n": 9
   },
   {
    "name": "Anthropic",
    "n": 9
   },
   {
-   "name": "Google",
-   "n": 9
-  },
-  {
-   "name": "OpenAI",
-   "n": 5
-  },
-  {
-   "name": "Meta",
-   "n": 5
+   "name": "Microsoft",
+   "n": 7
   },
   {
    "name": "Amazon",
+   "n": 6
+  },
+  {
+   "name": "腾讯",
    "n": 5
   },
   {
-   "name": "Microsoft",
-   "n": 5
-  },
-  {
-   "name": "MiniMax",
+   "name": "华为",
    "n": 4
   }
  ],
  "topOverall": [
+  {
+   "id": "bfb52f4ae949ca3f",
+   "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8228490.html",
+   "importance": 99,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-04T03:21:43.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "NVIDIA",
+    "阿里巴巴",
+    "华为",
+    "MiniMax"
+   ],
+   "firstSeen": "2026-12-04",
+   "isNew": true
+  },
   {
    "id": "027f12020fe2c5e0",
    "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
@@ -156,12 +178,74 @@
    "isNew": true
   },
   {
+   "id": "9b4b4056e39196ea",
+   "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
+   "importance": 94,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-04T02:12:00.000Z",
+   "topics": [
+    "产品与应用",
+    "政策与治理"
+   ],
+   "entities": [
+    "月之暗面",
+    "MiniMax",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-04",
+   "isNew": true
+  },
+  {
+   "id": "cc7ff782fac30778",
+   "title": "中美互动剧分野：Netflix砍掉20部互动特辑，中国大厂却在密集下场",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8228299.html",
+   "importance": 90,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-04T02:55:00.000Z",
+   "topics": [
+    "产品与应用",
+    "政策与治理"
+   ],
+   "entities": [
+    "腾讯",
+    "字节跳动",
+    "百度"
+   ],
+   "firstSeen": "2026-12-04",
+   "isNew": true
+  },
+  {
+   "id": "9c31865e9f3a67c0",
+   "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4097308810003457?f=rss",
+   "importance": 88,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-04T02:39:13.000Z",
+   "topics": [
+    "资本与市场",
+    "产业与生态"
+   ],
+   "entities": [
+    "腾讯",
+    "华为"
+   ],
+   "firstSeen": "2026-12-04",
+   "isNew": true
+  },
+  {
    "id": "bce2d8c1333d23cd",
    "title": "The most important indicator in AI hasn’t turned red yet",
    "source": "TechCrunch AI",
    "region": "NA",
    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "importance": 92,
+   "importance": 88,
    "difficulty": "进阶",
    "publishedAt": "2026-12-03T19:59:55.000Z",
    "topics": [
@@ -169,82 +253,6 @@
    ],
    "entities": [
     "NVIDIA"
-   ],
-   "firstSeen": "2026-12-04",
-   "isNew": true
-  },
-  {
-   "id": "e77b94052bb1f477",
-   "title": "90后华人女首富做VC，意外赚走Anthropic上亿美元",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8227813.html",
-   "importance": 91,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-04T00:43:27.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [
-    "Anthropic",
-    "Meta",
-    "Scale AI"
-   ],
-   "firstSeen": "2026-12-04",
-   "isNew": true
-  },
-  {
-   "id": "551dc554852229c4",
-   "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 90,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-03T16:11:51.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "Apple"
-   ],
-   "firstSeen": "2026-12-04",
-   "isNew": true
-  },
-  {
-   "id": "bf6acbd96d61e747",
-   "title": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8227960.html",
-   "importance": 89,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-03T23:20:00.000Z",
-   "topics": [
-    "政策与治理",
-    "产业与生态"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "firstSeen": "2026-12-04",
-   "isNew": true
-  },
-  {
-   "id": "28fb5787ae7846b5",
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "source": "Ars Technica AI",
-   "region": "NA",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "importance": 88,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-03T21:38:30.000Z",
-   "topics": [
-    "政策与治理"
-   ],
-   "entities": [
-    "Amazon"
    ],
    "firstSeen": "2026-12-04",
    "isNew": true
@@ -258,6 +266,28 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
+    {
+     "id": "bfb52f4ae949ca3f",
+     "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8228490.html",
+     "importance": 99,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-04T03:21:43.000Z",
+     "topics": [
+      "模型与能力",
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA",
+      "阿里巴巴",
+      "华为",
+      "MiniMax"
+     ],
+     "firstSeen": "2026-12-04",
+     "isNew": true
+    },
     {
      "id": "027f12020fe2c5e0",
      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
@@ -297,26 +327,6 @@
       "Meta",
       "阿里巴巴",
       "字节跳动"
-     ],
-     "firstSeen": "2026-12-04",
-     "isNew": true
-    },
-    {
-     "id": "e77b94052bb1f477",
-     "title": "90后华人女首富做VC，意外赚走Anthropic上亿美元",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8227813.html",
-     "importance": 91,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-04T00:43:27.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [
-      "Anthropic",
-      "Meta",
-      "Scale AI"
      ],
      "firstSeen": "2026-12-04",
      "isNew": true
@@ -398,58 +408,56 @@
    "count": 24,
    "top": [
     {
-     "id": "224cf4602bb86246",
-     "title": "Arabic.AI joins UAE government's FedAI ecosystem as founding partner",
-     "source": "Wamda",
+     "id": "13b6bf662fabb469",
+     "title": "Bitcoin crashes nearly 14% as quantum computing fears wipe $200bn off crypto market",
+     "source": "Arabian Business",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/11/arabicai-joins-uae-governments-fedai-ecosystem-founding-partner",
-     "importance": 63,
+     "url": "https://www.arabianbusiness.com/finance/bitcoin-crashes-nearly-14-as-quantum-computing-fears-wipe-200bn-off-crypto-market",
+     "importance": 71,
      "difficulty": "进阶",
-     "publishedAt": "2026-11-01T12:00:00.000Z",
-     "topics": [
-      "算力与基建",
-      "产业与生态"
-     ],
+     "publishedAt": "2026-12-03T21:30:08.000Z",
+     "topics": [],
      "entities": [
+      "OpenAI",
       "Google",
-      "Microsoft",
-      "Oracle"
+      "Microsoft"
      ],
-     "firstSeen": "2026-12-03",
-     "isNew": false
+     "firstSeen": "2026-12-04",
+     "isNew": true
     },
     {
-     "id": "552843cdb56e66ef",
-     "title": "Three Egyptian startups graduate from Visa Africa Fintech Accelerator",
-     "source": "Wamda",
+     "id": "c5f8ef2787a2688d",
+     "title": "UAE Central Bank identifies money laundering compliance violations at United Bank Limited",
+     "source": "Arabian Business",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/egyptian-startups-graduate-visa-africa-fintech-accelerator",
-     "importance": 61,
+     "url": "https://www.arabianbusiness.com/finance/banking/uae-central-bank-identifies-money-laundering-compliance-violations-at-united-bank-limited",
+     "importance": 69,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "publishedAt": "2026-12-03T17:41:12.000Z",
      "topics": [
-      "算力与基建"
+      "政策与治理"
      ],
      "entities": [],
      "firstSeen": "2026-12-04",
      "isNew": true
     },
     {
-     "id": "4647bc06d0479815",
-     "title": "Ziina raises $52 million Series B after growing recurring revenue 18-fold",
-     "source": "Wamda",
+     "id": "5411dc96a9e52482",
+     "title": "Nvidia CEO hauled before US lawmakers over spying scandal",
+     "source": "Arabian Business",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold",
-     "importance": 60,
-     "difficulty": "入门",
-     "publishedAt": "2026-11-01T12:00:00.000Z",
+     "url": "https://www.arabianbusiness.com/abnews/nvidia-ceo-hauled-before-us-lawmakers-over-spying-scandal",
+     "importance": 66,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-03T16:08:34.000Z",
      "topics": [
-      "资本与市场",
-      "产业与生态"
+      "算力与基建"
      ],
-     "entities": [],
-     "firstSeen": "2026-12-03",
-     "isNew": false
+     "entities": [
+      "NVIDIA"
+     ],
+     "firstSeen": "2026-12-04",
+     "isNew": true
     }
    ]
   },
@@ -458,7 +466,7 @@
    "name": "日韩",
    "short": "日韩",
    "flag": "🗾",
-   "count": 13,
+   "count": 14,
    "top": [
     {
      "id": "0173c0a792bad634",
@@ -466,7 +474,7 @@
      "source": "AINOW",
      "region": "JPKR",
      "url": "https://ainow.ai/2026/12/04/278623/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e6%259b%25b8%25e9%25a1%259e%25e9%2581%25b8%25e8%2580%2583%25e3%2581%25a7%25e6%258e%25a1%25e7%2594%25a8%25e3%2582%2592%25e5%258a%25b9%25e7%258e%2587%25e5%258c%2596%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%2595%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8",
-     "importance": 74,
+     "importance": 69,
      "difficulty": "进阶",
      "publishedAt": "2026-12-03T16:50:21.000Z",
      "topics": [
@@ -482,7 +490,7 @@
      "source": "AINOW",
      "region": "JPKR",
      "url": "https://ainow.ai/2026/12/04/278611/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e6%259d%2590%25e8%2582%25b2%25e6%2588%2590%25e3%2581%25ae%25e9%2580%25b2%25e3%2582%2581%25e6%2596%25b9%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e9%259a%258e%25e5%25b1%25a4%25e5%2588%25a5%25e3%2581%25ae",
-     "importance": 74,
+     "importance": 69,
      "difficulty": "进阶",
      "publishedAt": "2026-12-03T16:12:06.000Z",
      "topics": [
@@ -498,7 +506,7 @@
      "source": "AINOW",
      "region": "JPKR",
      "url": "https://ainow.ai/2026/12/04/278589/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e8%25a9%2595%25e4%25be%25a1%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e5%25b7%25a5%25e7%25a8%258b%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f",
-     "importance": 74,
+     "importance": 69,
      "difficulty": "进阶",
      "publishedAt": "2026-12-03T16:02:59.000Z",
      "topics": [
@@ -518,32 +526,35 @@
    "count": 24,
    "top": [
     {
-     "id": "6e817649f479a976",
-     "title": "Celtic Interconnector station connects to Irish grid ahead of 2028 launch",
-     "source": "Silicon Republic",
+     "id": "f2c2a7e17cf40386",
+     "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/machines/celtic-interconnector-supporting-irish-grid-2028-launch-sustainability",
-     "importance": 74,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-03T15:53:13.000Z",
+     "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+     "importance": 87,
+     "difficulty": "高级",
+     "publishedAt": "2026-12-03T14:00:00.000Z",
      "topics": [
+      "算力与基建",
       "产品与应用"
      ],
      "entities": [
-      "Stability AI"
+      "Google",
+      "DeepMind",
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-04",
      "isNew": true
     },
     {
-     "id": "a4c3dd4193de988b",
-     "title": "AI detection start-up Pangram raises $50m in round led by A16z",
-     "source": "Silicon Republic",
+     "id": "d4914d25531c71bf",
+     "title": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
-     "importance": 72,
+     "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/",
+     "importance": 80,
      "difficulty": "入门",
-     "publishedAt": "2026-12-03T15:33:42.000Z",
+     "publishedAt": "2026-12-03T11:00:00.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -552,14 +563,14 @@
      "isNew": true
     },
     {
-     "id": "5a1d023f8af457f7",
-     "title": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
-     "source": "Silicon Republic",
+     "id": "004c7719402213cc",
+     "title": "Aikido Security’s valuation quadruples to $4BN as raises $370M",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/start-ups/robotic-cells-start-up-sunrise-raises-40m-ai-automation",
-     "importance": 71,
+     "url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/",
+     "importance": 80,
      "difficulty": "入门",
-     "publishedAt": "2026-12-03T09:08:49.000Z",
+     "publishedAt": "2026-12-03T09:30:00.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -582,7 +593,7 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-     "importance": 92,
+     "importance": 88,
      "difficulty": "进阶",
      "publishedAt": "2026-12-03T19:59:55.000Z",
      "topics": [
@@ -595,41 +606,38 @@
      "isNew": true
     },
     {
-     "id": "28fb5787ae7846b5",
-     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-     "source": "Ars Technica AI",
+     "id": "0b2bb33cae6a5f9e",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-     "importance": 88,
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "importance": 84,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-03T21:38:30.000Z",
+     "publishedAt": "2026-12-04T00:35:52.000Z",
      "topics": [
+      "算力与基建",
       "政策与治理"
      ],
      "entities": [
-      "Amazon"
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-04",
      "isNew": true
     },
     {
-     "id": "0d060e00b5415769",
-     "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption",
+     "id": "27e6de3059d20c84",
+     "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
      "source": "SiliconANGLE",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
-     "importance": 87,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-03T21:06:40.000Z",
+     "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+     "importance": 84,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-03T23:46:33.000Z",
      "topics": [
-      "产业与生态"
+      "资本与市场",
+      "产品与应用"
      ],
-     "entities": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "Microsoft"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-04",
      "isNew": true
     }
@@ -643,50 +651,55 @@
    "count": 24,
    "top": [
     {
-     "id": "8209b854066b8c33",
-     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+     "id": "593f5ae9a12f3b8b",
+     "title": "Quantum Crisis: Why Are Big Tech Giants Panicking Over Encryption?",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
-     "importance": 85,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-03T15:06:49.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-04",
-     "isNew": true
-    },
-    {
-     "id": "b2bd4999a11db8c6",
-     "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+     "url": "https://inc42.com/buzz/quantum-crisis-why-are-big-tech-giants-panicking-over-encryption/",
      "importance": 84,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-03T13:49:21.000Z",
-     "topics": [
-      "产业与生态"
-     ],
+     "publishedAt": "2026-12-04T01:41:41.000Z",
+     "topics": [],
      "entities": [
-      "Anthropic"
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Microsoft"
      ],
      "firstSeen": "2026-12-04",
      "isNew": true
     },
     {
-     "id": "b785c8ab0d856ae7",
-     "title": "Centre Asks Social Media Platforms To Notify Users Of Takedown Notices",
+     "id": "55e973c64ad04376",
+     "title": "When Sarvam Became The Poster Child Of Sovereign AI",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/centre-asks-social-media-platforms-to-inform-users-of-content-block-orders/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-03T14:25:43.000Z",
+     "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
+     "importance": 84,
+     "difficulty": "高级",
+     "publishedAt": "2026-12-04T01:30:52.000Z",
      "topics": [
+      "模型与能力",
       "政策与治理"
+     ],
+     "entities": [
+      "DeepSeek"
+     ],
+     "firstSeen": "2026-12-04",
+     "isNew": true
+    },
+    {
+     "id": "24b90ee6933923cf",
+     "title": "Sarvam In 2026, Change Of Guard At Flipkart & More",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/sarvam-in-2026-change-of-guard-at-flipkart-more/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-04T02:30:52.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2026-12-04",
@@ -695,5 +708,5 @@
    ]
   }
  ],
- "overview": "12 月 4 日，共从 25 个信息源抓取 417 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 117 条发布于 24 小时内。其中 117 条是此前未出现过的新增内容，另有 40 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」50 条、「产品与应用」45 条。值得优先关注的几条：「MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道」（极客公园）、「早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机」（爱范儿）、「90后华人女首富做VC，意外赚走Anthropic上亿美元」（钛媒体）。"
+ "overview": "12 月 4 日，共从 28 个信息源抓取 477 条 AI 产业动态，其中 158 条进入当日精选，覆盖 7 个区域。其中有 140 条发布于 24 小时内。其中 143 条是此前未出现过的新增内容，另有 15 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」48 条、「产品与应用」38 条。值得优先关注的几条：「算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾」（钛媒体）、「MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道」（极客公园）、「早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机」（爱范儿）。"
 }
