@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T08:33:06.997Z",
+ "generatedAt": "2026-12-05T13:09:32.064Z",
  "mode": "rule",
  "counts": {
-  "crawled": 473,
+  "crawled": 422,
   "published": 157,
-  "newCount": 126,
-  "repeatCount": 31,
+  "newCount": 113,
+  "repeatCount": 44,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -17,77 +17,77 @@
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 29,
+  "sourceOk": 26,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 118,
-  "withinFresh": 145,
+  "within24h": 88,
+  "withinFresh": 133,
   "freshHours": 72,
-  "monthPrecision": 7,
+  "monthPrecision": 19,
   "undated": 0,
-  "staleDropped": 53,
-  "newestAt": "2026-12-05T15:33:25.000Z"
+  "staleDropped": 36,
+  "newestAt": "2026-12-05T18:36:44.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 53
+   "n": 45
   },
   {
    "name": "产品与应用",
-   "n": 42
+   "n": 34
+  },
+  {
+   "name": "产业与生态",
+   "n": 28
   },
   {
    "name": "算力与基建",
    "n": 28
   },
   {
-   "name": "产业与生态",
-   "n": 26
-  },
-  {
    "name": "模型与能力",
-   "n": 14
+   "n": 12
   },
   {
    "name": "政策与治理",
-   "n": 4
+   "n": 7
   }
  ],
  "entities": [
   {
+   "name": "Anthropic",
+   "n": 10
+  },
+  {
    "name": "OpenAI",
-   "n": 12
+   "n": 10
   },
   {
    "name": "NVIDIA",
-   "n": 11
+   "n": 8
   },
   {
-   "name": "Anthropic",
-   "n": 8
+   "name": "Amazon",
+   "n": 4
   },
   {
    "name": "Google",
    "n": 4
   },
   {
+   "name": "Apple",
+   "n": 3
+  },
+  {
+   "name": "Microsoft",
+   "n": 3
+  },
+  {
    "name": "腾讯",
-   "n": 3
-  },
-  {
-   "name": "台积电",
-   "n": 3
-  },
-  {
-   "name": "三星",
-   "n": 3
-  },
-  {
-   "name": "Amazon",
-   "n": 3
+   "n": 2
   }
  ],
  "topOverall": [
@@ -114,38 +114,19 @@
    "isNew": true
   },
   {
-   "id": "3a76466f583f54d9",
-   "title": "OpenAI被困在增长里",
-   "source": "钛媒体",
+   "id": "c5254feab8bf43b5",
+   "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+   "source": "极客公园",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8230054.html",
+   "url": "http://www.geekpark.net/news/374935",
    "importance": 94,
    "difficulty": "入门",
-   "publishedAt": "2026-12-05T07:14:20.000Z",
+   "publishedAt": "2026-12-05T08:38:28.000Z",
    "topics": [
-    "资本与市场"
+    "产品与应用",
+    "模型与能力"
    ],
    "entities": [
-    "OpenAI"
-   ],
-   "firstSeen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "id": "3fe3bceb57c5a881",
-   "title": "OpenAI, Anthropic face EU scrutiny over AI testing incidents",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/openai-anthropic-face-eu-scrutiny-testing-incidents",
-   "importance": 93,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-05T03:26:14.000Z",
-   "topics": [
-    "模型与能力",
-    "政策与治理"
-   ],
-   "entities": [
-    "OpenAI",
     "Anthropic"
    ],
    "firstSeen": "2026-12-05",
@@ -171,6 +152,80 @@
    "isNew": true
   },
   {
+   "id": "3fe3bceb57c5a881",
+   "title": "OpenAI, Anthropic face EU scrutiny over AI testing incidents",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/openai-anthropic-face-eu-scrutiny-testing-incidents",
+   "importance": 89,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-05T03:26:14.000Z",
+   "topics": [
+    "模型与能力",
+    "政策与治理"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "firstSeen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "id": "294d86a11c7f1be3",
+   "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4096018274468613?f=rss",
+   "importance": 88,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-05T12:20:02.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "id": "0af26fc912daa056",
+   "title": "云厂商和芯片厂商，开始互换身份",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8229993.html",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-05T10:38:32.000Z",
+   "topics": [
+    "算力与基建",
+    "产业与生态"
+   ],
+   "entities": [
+    "AMD"
+   ],
+   "firstSeen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "id": "ba64476ebcc2ebc2",
+   "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+   "source": "极客公园",
+   "region": "CN",
+   "url": "http://www.geekpark.net/news/374937",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-05T08:44:58.000Z",
+   "topics": [
+    "算力与基建",
+    "产品与应用"
+   ],
+   "entities": [
+    "Amazon"
+   ],
+   "firstSeen": "2026-12-05",
+   "isNew": true
+  },
+  {
    "id": "1c4800ff9d51f2d9",
    "title": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
    "source": "36氪",
@@ -187,66 +242,6 @@
     "OpenAI",
     "NVIDIA",
     "月之暗面"
-   ],
-   "firstSeen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "id": "4720a8edefe29b69",
-   "title": "Tencent launches CarbonX 3.0 to back AI climate solutions",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions",
-   "importance": 87,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-05T02:59:17.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "腾讯"
-   ],
-   "firstSeen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "id": "f3a805dfeaabfc71",
-   "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 87,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-05T00:28:37.000Z",
-   "topics": [
-    "资本与市场",
-    "产业与生态"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic",
-    "Apple",
-    "阿里巴巴"
-   ],
-   "firstSeen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "id": "9d83df8bc7744a65",
-   "title": "地平线硬扛BIS新规",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8229521.html",
-   "importance": 85,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-05T07:28:09.000Z",
-   "topics": [
-    "算力与基建",
-    "产品与应用"
-   ],
-   "entities": [
-    "台积电",
-    "三星"
    ],
    "firstSeen": "2026-12-05",
    "isNew": true
@@ -283,19 +278,20 @@
      "isNew": true
     },
     {
-     "id": "3a76466f583f54d9",
-     "title": "OpenAI被困在增长里",
-     "source": "钛媒体",
+     "id": "c5254feab8bf43b5",
+     "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+     "source": "极客公园",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8230054.html",
+     "url": "http://www.geekpark.net/news/374935",
      "importance": 94,
      "difficulty": "入门",
-     "publishedAt": "2026-12-05T07:14:20.000Z",
+     "publishedAt": "2026-12-05T08:38:28.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用",
+      "模型与能力"
      ],
      "entities": [
-      "OpenAI"
+      "Anthropic"
      ],
      "firstSeen": "2026-12-05",
      "isNew": true
@@ -334,7 +330,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/openai-anthropic-face-eu-scrutiny-testing-incidents",
-     "importance": 93,
+     "importance": 89,
      "difficulty": "入门",
      "publishedAt": "2026-12-05T03:26:14.000Z",
      "topics": [
@@ -344,24 +340,6 @@
      "entities": [
       "OpenAI",
       "Anthropic"
-     ],
-     "firstSeen": "2026-12-05",
-     "isNew": true
-    },
-    {
-     "id": "4720a8edefe29b69",
-     "title": "Tencent launches CarbonX 3.0 to back AI climate solutions",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions",
-     "importance": 87,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-05T02:59:17.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "腾讯"
      ],
      "firstSeen": "2026-12-05",
      "isNew": true
@@ -380,6 +358,24 @@
      ],
      "entities": [
       "NVIDIA"
+     ],
+     "firstSeen": "2026-12-05",
+     "isNew": true
+    },
+    {
+     "id": "4720a8edefe29b69",
+     "title": "Tencent launches CarbonX 3.0 to back AI climate solutions",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions",
+     "importance": 83,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-05T02:59:17.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "腾讯"
      ],
      "firstSeen": "2026-12-05",
      "isNew": true
@@ -413,34 +409,41 @@
      "isNew": true
     },
     {
-     "id": "83f140b75ccab1c7",
-     "title": "Ingram Micro outlines evolving channel strategies",
-     "source": "TahawulTech",
+     "id": "224cf4602bb86246",
+     "title": "Arabic.AI joins UAE government's FedAI ecosystem as founding partner",
+     "source": "Wamda",
      "region": "ME",
-     "url": "https://www.tahawultech.com/features/ingram-micro-outlines-evolving-channel-strategies/",
+     "url": "https://www.wamda.com/2026/11/arabicai-joins-uae-governments-fedai-ecosystem-founding-partner",
      "importance": 63,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-04T12:53:51.000Z",
+     "difficulty": "进阶",
+     "publishedAt": "2026-11-01T12:00:00.000Z",
      "topics": [
-      "产品与应用"
+      "算力与基建",
+      "产业与生态"
      ],
-     "entities": [],
-     "firstSeen": "2026-12-05",
-     "isNew": true
+     "entities": [
+      "Google",
+      "Microsoft",
+      "Oracle"
+     ],
+     "firstSeen": "2026-12-04",
+     "isNew": false
     },
     {
-     "id": "cb97924c72c1901f",
-     "title": "HCLSoftware urges organisations to be proactive, prepared and resilient",
+     "id": "f5fc1d5cd9071da9",
+     "title": "Nexthink remains committed to advancing the Digital Employee Experience",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/features/hclsoftware-urges-organisations-to-be-proactive-prepared-and-resilient/",
-     "importance": 63,
+     "url": "https://www.tahawultech.com/features/nexthink-remains-committed-to-advancing-the-digital-employee-experience/",
+     "importance": 61,
      "difficulty": "入门",
-     "publishedAt": "2026-12-04T12:21:21.000Z",
+     "publishedAt": "2026-12-04T07:45:48.000Z",
      "topics": [
       "产品与应用"
      ],
-     "entities": [],
+     "entities": [
+      "Meta"
+     ],
      "firstSeen": "2026-12-05",
      "isNew": true
     }
@@ -454,14 +457,14 @@
    "count": 13,
    "top": [
     {
-     "id": "0f3ce7c452cfe19e",
-     "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+     "id": "3ac38381036140d5",
+     "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218143",
      "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-05T15:33:25.000Z",
+     "publishedAt": "2026-12-05T18:36:44.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-04",
@@ -509,14 +512,14 @@
    "count": 24,
    "top": [
     {
-     "id": "7b0f2c6257f7415b",
-     "title": "Aikido Security’s valuation quadruples to $4BN, Vilnius takes on Paris, and UK unlock s£500M for defencetech scaleups",
-     "source": "Tech.eu",
+     "id": "c6794afbc31f72e1",
+     "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/",
-     "importance": 76,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-04T17:57:12.000Z",
+     "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+     "importance": 61,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-04T08:45:57.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -525,34 +528,32 @@
      "isNew": true
     },
     {
-     "id": "55e4d92b6f91eb62",
-     "title": "Machina Games raises $5.25M to develop new puzzle game experiences",
-     "source": "Tech.eu",
+     "id": "a1bf5857c9d64747",
+     "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/04/machina-games-raises-525m-to-develop-new-puzzle-game-experiences/",
-     "importance": 76,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-04T12:06:16.000Z",
+     "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+     "importance": 61,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-04T05:00:46.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-05",
      "isNew": true
     },
     {
-     "id": "a030ded8dbe396d4",
-     "title": "European tech funding nearly doubles to €11.9B in November",
-     "source": "Tech.eu",
+     "id": "43b9369b655b4a10",
+     "title": "In a tough year for VC funding, which Irish start-ups raised big?",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/",
-     "importance": 72,
+     "url": "https://www.siliconrepublic.com/start-ups/in-a-tough-year-for-vc-funding-which-irish-start-ups-earned-big",
+     "importance": 59,
      "difficulty": "入门",
-     "publishedAt": "2026-12-04T12:51:50.000Z",
+     "publishedAt": "2026-12-04T07:00:31.000Z",
      "topics": [
-      "资本与市场",
-      "产业与生态"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-05",
@@ -568,59 +569,55 @@
    "count": 24,
    "top": [
     {
-     "id": "cec71f89766e87f5",
-     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-     "source": "TechCrunch AI",
+     "id": "04b626c533f5ce7f",
+     "title": "TSMC to invest $100B more in US chip infrastructure",
+     "source": "SiliconANGLE",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-     "importance": 84,
+     "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+     "importance": 81,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-04T21:02:42.000Z",
+     "publishedAt": "2026-12-05T01:40:02.000Z",
      "topics": [
-      "产业与生态"
+      "算力与基建"
      ],
      "entities": [
-      "OpenAI"
+      "Apple",
+      "台积电"
      ],
      "firstSeen": "2026-12-05",
      "isNew": true
     },
     {
-     "id": "a71baefa2665afe8",
-     "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-     "source": "SiliconANGLE",
+     "id": "1e747a5ecd6bbf44",
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-     "importance": 83,
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "importance": 80,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-04T21:19:50.000Z",
+     "publishedAt": "2026-12-05T01:29:08.000Z",
      "topics": [
       "算力与基建"
      ],
      "entities": [
-      "OpenAI",
-      "Anthropic",
       "NVIDIA"
      ],
      "firstSeen": "2026-12-05",
      "isNew": true
     },
     {
-     "id": "34e97ba8a0e39992",
-     "title": "Here’s how AI is hijacking the drug industry from the inside",
-     "source": "MIT Technology Review",
+     "id": "c4eee7a3e6183326",
+     "title": "Ars Live: How to make sure AI benefits society",
+     "source": "Ars Technica AI",
      "region": "NA",
-     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-     "importance": 82,
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "importance": 80,
      "difficulty": "入门",
-     "publishedAt": "2026-12-04T10:00:00.000Z",
+     "publishedAt": "2026-12-04T19:48:39.000Z",
      "topics": [
-      "产业与生态",
-      "产品与应用"
+      "政策与治理"
      ],
-     "entities": [
-      "Anthropic"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-05",
      "isNew": true
     }
@@ -634,14 +631,14 @@
    "count": 24,
    "top": [
     {
-     "id": "ce597d66ce3e1efb",
-     "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+     "id": "734eaadc1184a79f",
+     "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-05T03:30:05.000Z",
+     "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/",
+     "importance": 86,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-05T10:14:55.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -650,34 +647,35 @@
      "isNew": true
     },
     {
-     "id": "5ee341fcbfe911fc",
-     "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
-     "source": "Inc42",
+     "id": "9b8fbd442b99bc07",
+     "title": "We Asked AI to Find Nigeria's Cheapest Tech Deals. Could We Buy Them?",
+     "source": "Techloy",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
-     "importance": 80,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-04T09:56:31.000Z",
+     "url": "https://www.techloy.com/ai-shopping-test-nigeria/",
+     "importance": 79,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-05T10:40:00.000Z",
      "topics": [
-      "资本与市场",
-      "产业与生态"
+      "产品与应用",
+      "模型与能力"
      ],
-     "entities": [],
+     "entities": [
+      "Adobe"
+     ],
      "firstSeen": "2026-12-05",
      "isNew": true
     },
     {
-     "id": "1e2eb220b9d0ba98",
-     "title": "OYO Parent PRISM To Launch IPO Next Week",
+     "id": "9de1510c8b387c5a",
+     "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/",
-     "importance": 76,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-04T08:52:28.000Z",
+     "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+     "importance": 78,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-05T11:18:42.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
+      "算力与基建"
      ],
      "entities": [],
      "firstSeen": "2026-12-05",
@@ -686,5 +684,5 @@
    ]
   }
  ],
- "overview": "12 月 5 日，共从 29 个信息源抓取 473 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 118 条发布于 24 小时内。其中 126 条是此前未出现过的新增内容，另有 31 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」53 条、「产品与应用」42 条。值得优先关注的几条：「大模型越强，机器人的“大脑”越不值钱」（钛媒体）、「OpenAI被困在增长里」（钛媒体）、「豆包开始卖AI同事：字节想让AI真正进入企业」（钛媒体）。"
+ "overview": "12 月 5 日，共从 26 个信息源抓取 422 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 88 条发布于 24 小时内。其中 113 条是此前未出现过的新增内容，另有 44 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」45 条、「产品与应用」34 条。值得优先关注的几条：「大模型越强，机器人的“大脑”越不值钱」（钛媒体）、「豆包工作 AI 同事发布：Agent 进企业，换了一种方式」（极客公园）、「豆包开始卖AI同事：字节想让AI真正进入企业」（钛媒体）。"
 }
