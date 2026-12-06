@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T08:20:14.579Z",
+ "generatedAt": "2026-12-06T13:07:40.089Z",
  "mode": "rule",
  "counts": {
-  "crawled": 423,
+  "crawled": 424,
   "published": 156,
-  "newCount": 68,
-  "repeatCount": 88,
+  "newCount": 74,
+  "repeatCount": 82,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -17,43 +17,43 @@
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 25,
+  "sourceOk": 26,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 56,
-  "withinFresh": 128,
+  "within24h": 53,
+  "withinFresh": 121,
   "freshHours": 72,
   "monthPrecision": 19,
   "undated": 0,
-  "staleDropped": 27,
-  "newestAt": "2026-12-06T17:09:53.000Z"
+  "staleDropped": 36,
+  "newestAt": "2026-12-06T17:30:09.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 50
+   "n": 55
   },
   {
    "name": "产品与应用",
-   "n": 39
+   "n": 38
   },
   {
    "name": "产业与生态",
-   "n": 32
+   "n": 26
   },
   {
    "name": "算力与基建",
-   "n": 21
+   "n": 22
   },
   {
    "name": "政策与治理",
-   "n": 13
+   "n": 14
   },
   {
    "name": "模型与能力",
-   "n": 12
+   "n": 13
   }
  ],
  "entities": [
@@ -67,70 +67,129 @@
   },
   {
    "name": "NVIDIA",
-   "n": 9
+   "n": 8
   },
   {
    "name": "Google",
-   "n": 6
+   "n": 5
+  },
+  {
+   "name": "台积电",
+   "n": 4
+  },
+  {
+   "name": "腾讯",
+   "n": 3
   },
   {
    "name": "Apple",
    "n": 3
   },
   {
-   "name": "Microsoft",
+   "name": "Amazon",
    "n": 3
-  },
-  {
-   "name": "DeepSeek",
-   "n": 2
-  },
-  {
-   "name": "华为",
-   "n": 2
   }
  ],
  "topOverall": [
   {
-   "id": "76554291a63bdab9",
-   "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+   "id": "cc9be62978b9f126",
+   "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8230262.html",
-   "importance": 95,
+   "url": "https://www.tmtpost.com/8230850.html",
+   "importance": 99,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-06T01:25:38.000Z",
-   "topics": [
-    "模型与能力",
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic",
-    "Google",
-    "DeepSeek"
-   ],
-   "firstSeen": "2026-12-06",
-   "isNew": true
-  },
-  {
-   "id": "954581e187bbf6d4",
-   "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8230067.html",
-   "importance": 91,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-06T07:30:11.000Z",
+   "publishedAt": "2026-12-06T11:55:03.000Z",
    "topics": [
     "模型与能力",
     "算力与基建"
    ],
    "entities": [
-    "Anthropic",
     "NVIDIA",
+    "阿里巴巴",
     "华为",
-    "DeepSeek"
+    "MiniMax"
+   ],
+   "firstSeen": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "id": "47738d3c70e8ee1b",
+   "title": "从台积电手中抢单的最好时机，来了？",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8230416.html",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-06T10:41:06.000Z",
+   "topics": [
+    "算力与基建"
+   ],
+   "entities": [
+    "台积电",
+    "三星",
+    "Arm"
+   ],
+   "firstSeen": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "id": "3eb5fb754be2a975",
+   "title": "AI巨头发现加密漏洞：密码信任崩塌",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8230414.html",
+   "importance": 92,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-06T10:35:59.000Z",
+   "topics": [
+    "政策与治理",
+    "模型与能力"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "firstSeen": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "id": "fe79b7d5051660f7",
+   "title": "2027年，AI办公广告战才真正打响",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8228425.html",
+   "importance": 90,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-06T10:39:50.000Z",
+   "topics": [
+    "资本与市场",
+    "产品与应用"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "腾讯",
+    "字节跳动",
+    "智谱AI"
+   ],
+   "firstSeen": "2026-12-06",
+   "isNew": true
+  },
+  {
+   "id": "0a0e4623660adc86",
+   "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/newsflashes/4100539372061957?f=rss",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-06T09:24:21.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "摩尔线程"
    ],
    "firstSeen": "2026-12-06",
    "isNew": true
@@ -141,7 +200,7 @@
    "source": "爱范儿",
    "region": "CN",
    "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 90,
+   "importance": 86,
    "difficulty": "入门",
    "publishedAt": "2026-12-06T07:00:05.000Z",
    "topics": [
@@ -159,72 +218,13 @@
    "source": "Inc42",
    "region": "OTHER",
    "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
-   "importance": 89,
+   "importance": 85,
    "difficulty": "入门",
    "publishedAt": "2026-12-06T05:30:08.000Z",
    "topics": [
     "资本与市场"
    ],
    "entities": [],
-   "firstSeen": "2026-12-06",
-   "isNew": true
-  },
-  {
-   "id": "13452c225d30cb7c",
-   "title": "TSMC commits another $100b to US chip operations",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/tsmc-commits-100b-chip-operations",
-   "importance": 88,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-06T02:51:03.000Z",
-   "topics": [
-    "算力与基建"
-   ],
-   "entities": [
-    "台积电"
-   ],
-   "firstSeen": "2026-12-06",
-   "isNew": true
-  },
-  {
-   "id": "0f85dc29b49b32f2",
-   "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
-   "source": "极客公园",
-   "region": "CN",
-   "url": "http://www.geekpark.net/news/374941",
-   "importance": 87,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-06T00:38:58.000Z",
-   "topics": [
-    "政策与治理",
-    "产业与生态"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic",
-    "华为"
-   ],
-   "firstSeen": "2026-12-06",
-   "isNew": true
-  },
-  {
-   "id": "fdc3f6b07914f10a",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "importance": 86,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-05T20:22:40.000Z",
-   "topics": [
-    "政策与治理",
-    "产业与生态"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
    "firstSeen": "2026-12-06",
    "isNew": true
   },
@@ -257,63 +257,63 @@
    "count": 24,
    "top": [
     {
-     "id": "76554291a63bdab9",
-     "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+     "id": "cc9be62978b9f126",
+     "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8230262.html",
-     "importance": 95,
+     "url": "https://www.tmtpost.com/8230850.html",
+     "importance": 99,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-06T01:25:38.000Z",
-     "topics": [
-      "模型与能力",
-      "产品与应用"
-     ],
-     "entities": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "DeepSeek"
-     ],
-     "firstSeen": "2026-12-06",
-     "isNew": true
-    },
-    {
-     "id": "954581e187bbf6d4",
-     "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8230067.html",
-     "importance": 91,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-06T07:30:11.000Z",
+     "publishedAt": "2026-12-06T11:55:03.000Z",
      "topics": [
       "模型与能力",
       "算力与基建"
      ],
      "entities": [
-      "Anthropic",
       "NVIDIA",
+      "阿里巴巴",
       "华为",
-      "DeepSeek"
+      "MiniMax"
      ],
      "firstSeen": "2026-12-06",
      "isNew": true
     },
     {
-     "id": "342aad71b476ac1a",
-     "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
-     "source": "爱范儿",
+     "id": "47738d3c70e8ee1b",
+     "title": "从台积电手中抢单的最好时机，来了？",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
-     "importance": 90,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-06T07:00:05.000Z",
+     "url": "https://www.tmtpost.com/8230416.html",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-06T10:41:06.000Z",
      "topics": [
-      "产品与应用"
+      "算力与基建"
      ],
      "entities": [
-      "Apple"
+      "台积电",
+      "三星",
+      "Arm"
+     ],
+     "firstSeen": "2026-12-06",
+     "isNew": true
+    },
+    {
+     "id": "3eb5fb754be2a975",
+     "title": "AI巨头发现加密漏洞：密码信任崩塌",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8230414.html",
+     "importance": 92,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-06T10:35:59.000Z",
+     "topics": [
+      "政策与治理",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic"
      ],
      "firstSeen": "2026-12-06",
      "isNew": true
@@ -333,7 +333,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/tsmc-commits-100b-chip-operations",
-     "importance": 88,
+     "importance": 84,
      "difficulty": "进阶",
      "publishedAt": "2026-12-06T02:51:03.000Z",
      "topics": [
@@ -346,16 +346,17 @@
      "isNew": true
     },
     {
-     "id": "775a1b1ad8467911",
-     "title": "50 rising startups in Japan",
+     "id": "5243a6b3b0b14796",
+     "title": "Meet the 50 top-funded startups and tech companies in Japan",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/50-rising-startups-japan",
+     "url": "https://www.techinasia.com/top-funded-startups-tech-companies-japan",
      "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2026-12-06T07:00:00.000Z",
+     "publishedAt": "2026-12-06T09:00:00.000Z",
      "topics": [
-      "资本与市场"
+      "资本与市场",
+      "产业与生态"
      ],
      "entities": [],
      "firstSeen": "2026-12-06",
@@ -367,7 +368,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/openai-anthropic-move-encryption-upgrade-2027",
-     "importance": 78,
+     "importance": 74,
      "difficulty": "进阶",
      "publishedAt": "2026-12-06T03:04:16.000Z",
      "topics": [],
@@ -453,16 +454,20 @@
    "count": 12,
    "top": [
     {
-     "id": "e1b126128143e14c",
-     "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
+     "id": "5bb0835dee17ace5",
+     "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218153",
-     "importance": 50,
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+     "importance": 68,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-06T17:09:53.000Z",
-     "topics": [],
-     "entities": [],
+     "publishedAt": "2026-12-06T17:30:09.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [
+      "通义千问"
+     ],
      "firstSeen": "2026-12-05",
      "isNew": false
     },
@@ -513,7 +518,7 @@
      "source": "Sifted",
      "region": "EU",
      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
-     "importance": 45,
+     "importance": 39,
      "difficulty": "进阶",
      "publishedAt": "2026-12-04T08:45:57.000Z",
      "topics": [
@@ -524,14 +529,14 @@
      "isNew": false
     },
     {
-     "id": "5a1d023f8af457f7",
-     "title": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
-     "source": "Silicon Republic",
+     "id": "a1bf5857c9d64747",
+     "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/start-ups/robotic-cells-start-up-sunrise-raises-40m-ai-automation",
-     "importance": 41,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-03T09:08:49.000Z",
+     "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+     "importance": 39,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-04T05:00:46.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -540,19 +545,20 @@
      "isNew": false
     },
     {
-     "id": "65cdeade330b90f5",
-     "title": "European Research Council to receive additional €700m in funds",
+     "id": "6e817649f479a976",
+     "title": "Celtic Interconnector station connects to Irish grid ahead of 2028 launch",
      "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/innovation/european-research-council-additional-funding-investment",
+     "url": "https://www.siliconrepublic.com/machines/celtic-interconnector-supporting-irish-grid-2028-launch-sustainability",
      "importance": 39,
      "difficulty": "入门",
-     "publishedAt": "2026-12-04T09:30:25.000Z",
+     "publishedAt": "2026-12-03T15:53:13.000Z",
      "topics": [
-      "资本与市场",
-      "产业与生态"
+      "产品与应用"
      ],
-     "entities": [],
+     "entities": [
+      "Stability AI"
+     ],
      "firstSeen": "2026-12-05",
      "isNew": false
     }
@@ -571,7 +577,7 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "importance": 86,
+     "importance": 81,
      "difficulty": "进阶",
      "publishedAt": "2026-12-05T20:22:40.000Z",
      "topics": [
@@ -605,18 +611,20 @@
      "isNew": true
     },
     {
-     "id": "bd8ca1b442aa9435",
-     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-     "source": "OpenAI 官方",
+     "id": "6ba96ec006036362",
+     "title": "Cloud 2.0 builds AI primitives as agents become developers",
+     "source": "SiliconANGLE",
      "region": "NA",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "importance": 69,
+     "url": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
+     "importance": 66,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-05T09:00:00.000Z",
-     "topics": [],
+     "publishedAt": "2026-12-05T14:28:41.000Z",
+     "topics": [
+      "算力与基建",
+      "产品与应用"
+     ],
      "entities": [
-      "OpenAI",
-      "Anthropic"
+      "Amazon"
      ],
      "firstSeen": "2026-12-06",
      "isNew": true
@@ -636,7 +644,7 @@
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
-     "importance": 89,
+     "importance": 85,
      "difficulty": "入门",
      "publishedAt": "2026-12-06T05:30:08.000Z",
      "topics": [
@@ -647,16 +655,15 @@
      "isNew": true
     },
     {
-     "id": "705d6cfb58c6addc",
-     "title": "Seven IPOs to hit primary market next week to raise Rs 6,000 Cr",
+     "id": "8d05ab0629a2910e",
+     "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
      "source": "YourStory",
      "region": "OTHER",
-     "url": "https://yourstory.com/2026/12/seven-ipos-to-hit-primary-market-next-week-to-raise-rs-6000-cr",
+     "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
      "importance": 76,
      "difficulty": "入门",
-     "publishedAt": "2026-12-06T06:30:19.000Z",
+     "publishedAt": "2026-12-06T09:00:35.000Z",
      "topics": [
-      "资本与市场",
       "产品与应用"
      ],
      "entities": [],
@@ -664,23 +671,23 @@
      "isNew": true
     },
     {
-     "id": "5be4cbf76f906921",
-     "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
-     "source": "Inc42",
+     "id": "feb9eca28cdd5bb8",
+     "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+     "source": "YourStory",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
-     "importance": 72,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-06T02:30:06.000Z",
-     "topics": [],
-     "entities": [
-      "Adobe"
+     "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr",
+     "importance": 76,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-06T08:34:14.000Z",
+     "topics": [
+      "资本与市场"
      ],
+     "entities": [],
      "firstSeen": "2026-12-06",
      "isNew": true
     }
    ]
   }
  ],
- "overview": "12 月 6 日，共从 25 个信息源抓取 423 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 56 条发布于 24 小时内。其中 68 条是此前未出现过的新增内容，另有 88 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」50 条、「产品与应用」39 条。值得优先关注的几条：「美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段」（钛媒体）、「【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练」（钛媒体）、「你的音乐年度报告，怎么越来越有 AI 味了？」（爱范儿）。"
+ "overview": "12 月 6 日，共从 26 个信息源抓取 424 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 53 条发布于 24 小时内。其中 74 条是此前未出现过的新增内容，另有 82 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」55 条、「产品与应用」38 条。值得优先关注的几条：「MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化」（钛媒体）、「从台积电手中抢单的最好时机，来了？」（钛媒体）、「AI巨头发现加密漏洞：密码信任崩塌」（钛媒体）。"
 }
