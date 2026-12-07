@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T09:07:19.518Z",
+ "generatedAt": "2026-12-07T14:57:21.596Z",
  "mode": "rule",
  "counts": {
-  "crawled": 426,
+  "crawled": 420,
   "published": 157,
-  "newCount": 92,
-  "repeatCount": 65,
+  "newCount": 114,
+  "repeatCount": 43,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,68 +22,68 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 91,
-  "withinFresh": 113,
+  "within24h": 111,
+  "withinFresh": 118,
   "freshHours": 72,
-  "monthPrecision": 19,
+  "monthPrecision": 16,
   "undated": 0,
-  "staleDropped": 37,
-  "newestAt": "2026-12-07T17:50:00.000Z"
+  "staleDropped": 39,
+  "newestAt": "2026-12-07T19:00:32.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 51
+   "n": 53
   },
   {
    "name": "产品与应用",
-   "n": 46
-  },
-  {
-   "name": "算力与基建",
-   "n": 29
+   "n": 44
   },
   {
    "name": "产业与生态",
    "n": 27
   },
   {
-   "name": "政策与治理",
-   "n": 15
+   "name": "算力与基建",
+   "n": 20
   },
   {
    "name": "模型与能力",
    "n": 11
+  },
+  {
+   "name": "政策与治理",
+   "n": 10
   }
  ],
  "entities": [
+  {
+   "name": "OpenAI",
+   "n": 12
+  },
   {
    "name": "NVIDIA",
    "n": 11
   },
   {
-   "name": "OpenAI",
-   "n": 8
-  },
-  {
    "name": "Anthropic",
-   "n": 7
+   "n": 9
   },
   {
    "name": "Google",
-   "n": 7
-  },
-  {
-   "name": "Amazon",
-   "n": 4
+   "n": 9
   },
   {
    "name": "Meta",
-   "n": 3
+   "n": 5
   },
   {
    "name": "Arm",
-   "n": 3
+   "n": 4
+  },
+  {
+   "name": "华为",
+   "n": 2
   },
   {
    "name": "MiniMax",
@@ -92,107 +92,141 @@
  ],
  "topOverall": [
   {
-   "id": "c3dbcb85c8a39352",
-   "title": "今年投出11个IPO，雷军换了打法",
-   "source": "钛媒体",
+   "id": "3da1b4fffedf3457",
+   "title": "国产大模型，出了一口恶气",
+   "source": "极客公园",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8231087.html",
+   "url": "http://www.geekpark.net/news/375027",
    "importance": 99,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-07T05:16:07.000Z",
+   "difficulty": "高级",
+   "publishedAt": "2026-12-07T14:19:00.000Z",
    "topics": [
-    "资本与市场",
-    "产品与应用"
-   ],
-   "entities": [
-    "小米",
-    "智谱AI",
-    "MiniMax",
-    "宇树科技"
-   ],
-   "firstSeen": "2026-12-07",
-   "isNew": true
-  },
-  {
-   "id": "6279248ed8e759dd",
-   "title": "实测字节Seed Audio 1.5与TTS 3.0：暂且给个“人上人”",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8231109.html",
-   "importance": 98,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-07T05:16:08.000Z",
-   "topics": [
-    "产品与应用",
+    "算力与基建",
     "模型与能力"
-   ],
-   "entities": [
-    "腾讯",
-    "字节跳动",
-    "ElevenLabs"
-   ],
-   "firstSeen": "2026-12-07",
-   "isNew": true
-  },
-  {
-   "id": "f95305ce385b0620",
-   "title": "谁在爆炒九阳股份？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8231038.html",
-   "importance": 95,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-07T07:59:06.000Z",
-   "topics": [
-    "资本与市场",
-    "算力与基建"
-   ],
-   "entities": [
-    "阿里巴巴",
-    "腾讯",
-    "华为"
-   ],
-   "firstSeen": "2026-12-07",
-   "isNew": true
-  },
-  {
-   "id": "9ec9b854d663ff0c",
-   "title": "密码学的量子倒计时",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8231307.html",
-   "importance": 94,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-07T07:59:04.000Z",
-   "topics": [
-    "政策与治理",
-    "产品与应用"
    ],
    "entities": [
     "OpenAI",
     "Anthropic",
-    "Meta",
-    "Oracle"
+    "NVIDIA"
    ],
    "firstSeen": "2026-12-07",
    "isNew": true
   },
   {
-   "id": "84aa8e0a5dfc0944",
-   "title": "阶跃星辰困在期权诉讼里",
+   "id": "c460c6f8f5cd201d",
+   "title": "国产大模型的天花板，不该由英伟达决定",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 99,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-07T10:47:24.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "NVIDIA",
+    "华为",
+    "MiniMax",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "id": "587b448a7ccd4db6",
+   "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8231159.html",
-   "importance": 92,
+   "url": "https://www.tmtpost.com/8231521.html",
+   "importance": 99,
    "difficulty": "入门",
-   "publishedAt": "2026-12-07T05:59:14.000Z",
+   "publishedAt": "2026-12-07T10:43:48.000Z",
+   "topics": [
+    "资本与市场",
+    "产业与生态"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "firstSeen": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "id": "aaa4db7ada4a6773",
+   "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-07T10:12:00.000Z",
+   "topics": [
+    "产业与生态",
+    "模型与能力"
+   ],
+   "entities": [
+    "Google",
+    "腾讯",
+    "Adobe"
+   ],
+   "firstSeen": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "id": "52c2663c13e64ba6",
+   "title": "MiniMax不是慕容复",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8231542.html",
+   "importance": 89,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-07T10:43:41.000Z",
    "topics": [
     "资本与市场",
     "模型与能力"
    ],
    "entities": [
-    "旷视",
-    "阶跃星辰"
+    "智谱AI",
+    "MiniMax"
+   ],
+   "firstSeen": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "id": "3f20e62a6289ed25",
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "importance": 87,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-07T14:00:00.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "Cohere"
+   ],
+   "firstSeen": "2026-12-07",
+   "isNew": true
+  },
+  {
+   "id": "cfb7743382f8d611",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "source": "MIT Technology Review",
+   "region": "NA",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "importance": 87,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-07T11:21:08.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "OpenAI"
    ],
    "firstSeen": "2026-12-07",
    "isNew": true
@@ -203,7 +237,7 @@
    "source": "Inc42",
    "region": "OTHER",
    "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
-   "importance": 91,
+   "importance": 87,
    "difficulty": "入门",
    "publishedAt": "2026-12-07T06:55:14.000Z",
    "topics": [
@@ -211,47 +245,6 @@
    ],
    "entities": [
     "Arm"
-   ],
-   "firstSeen": "2026-12-07",
-   "isNew": true
-  },
-  {
-   "id": "aa00540f98013e4b",
-   "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 91,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-07T00:00:09.000Z",
-   "topics": [
-    "产品与应用",
-    "算力与基建"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic",
-    "Google",
-    "NVIDIA"
-   ],
-   "firstSeen": "2026-12-07",
-   "isNew": true
-  },
-  {
-   "id": "cc88904aa2f7ba85",
-   "title": "三星电机硬刚苹果压价，果链真的不香了吗？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8231209.html",
-   "importance": 87,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-07T05:00:57.000Z",
-   "topics": [
-    "算力与基建",
-    "资本与市场"
-   ],
-   "entities": [
-    "三星"
    ],
    "firstSeen": "2026-12-07",
    "isNew": true
@@ -266,65 +259,64 @@
    "count": 24,
    "top": [
     {
-     "id": "c3dbcb85c8a39352",
-     "title": "今年投出11个IPO，雷军换了打法",
-     "source": "钛媒体",
+     "id": "3da1b4fffedf3457",
+     "title": "国产大模型，出了一口恶气",
+     "source": "极客公园",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8231087.html",
+     "url": "http://www.geekpark.net/news/375027",
      "importance": 99,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-07T05:16:07.000Z",
+     "difficulty": "高级",
+     "publishedAt": "2026-12-07T14:19:00.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
-     ],
-     "entities": [
-      "小米",
-      "智谱AI",
-      "MiniMax",
-      "宇树科技"
-     ],
-     "firstSeen": "2026-12-07",
-     "isNew": true
-    },
-    {
-     "id": "6279248ed8e759dd",
-     "title": "实测字节Seed Audio 1.5与TTS 3.0：暂且给个“人上人”",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8231109.html",
-     "importance": 98,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-07T05:16:08.000Z",
-     "topics": [
-      "产品与应用",
+      "算力与基建",
       "模型与能力"
      ],
      "entities": [
-      "腾讯",
-      "字节跳动",
-      "ElevenLabs"
+      "OpenAI",
+      "Anthropic",
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-07",
      "isNew": true
     },
     {
-     "id": "f95305ce385b0620",
-     "title": "谁在爆炒九阳股份？",
-     "source": "钛媒体",
+     "id": "c460c6f8f5cd201d",
+     "title": "国产大模型的天花板，不该由英伟达决定",
+     "source": "爱范儿",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8231038.html",
-     "importance": 95,
+     "url": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+     "importance": 99,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T07:59:06.000Z",
+     "publishedAt": "2026-12-07T10:47:24.000Z",
      "topics": [
-      "资本与市场",
+      "模型与能力",
       "算力与基建"
      ],
      "entities": [
-      "阿里巴巴",
-      "腾讯",
-      "华为"
+      "NVIDIA",
+      "华为",
+      "MiniMax",
+      "DeepSeek"
+     ],
+     "firstSeen": "2026-12-07",
+     "isNew": true
+    },
+    {
+     "id": "587b448a7ccd4db6",
+     "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8231521.html",
+     "importance": 99,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-07T10:43:48.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic"
      ],
      "firstSeen": "2026-12-07",
      "isNew": true
@@ -339,52 +331,47 @@
    "count": 24,
    "top": [
     {
-     "id": "ae708f008367cd8a",
-     "title": "US NSA weighs security clearances for AI cryptography research",
+     "id": "a760eda3ce88bf3a",
+     "title": "SG software firm AI Account launches AI Bookkeeping in 2 markets",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/nsa-weighs-security-clearances-ai-cryptography-research",
-     "importance": 86,
+     "url": "https://www.techinasia.com/news/sg-software-firm-ai-account-launches-ai-bookkeeping-in-2-markets",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-07T10:10:27.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-07",
+     "isNew": true
+    },
+    {
+     "id": "ae9d189bb9ca8ec9",
+     "title": "XTransfer, Standard Chartered partner on cross-border payments",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/xtransfer-standard-chartered-partner-on-cross-border-payments",
+     "importance": 82,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T02:20:32.000Z",
+     "publishedAt": "2026-12-07T09:32:15.000Z",
      "topics": [
       "产业与生态"
      ],
-     "entities": [
-      "Anthropic",
-      "Google"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-07",
      "isNew": true
     },
     {
-     "id": "c710876a7c18916f",
-     "title": "Huawei could be SEA’s bargaining chip",
+     "id": "7927dd60619403ee",
+     "title": "Indian health VC HealthKois secure $80m first close",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/huawei-seas-bargaining-chip",
-     "importance": 86,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-07T02:00:40.000Z",
-     "topics": [
-      "算力与基建"
-     ],
-     "entities": [
-      "NVIDIA",
-      "华为"
-     ],
-     "firstSeen": "2026-12-07",
-     "isNew": true
-    },
-    {
-     "id": "d1d00c194b74bf07",
-     "title": "Japan’s software firm WHI may delay IPO pricing over hack",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/japans-software-firm-whi-delay-ipo-pricing-hack",
-     "importance": 85,
+     "url": "https://www.techinasia.com/news/indian-health-vc-healthkois-secure-80m-first-close",
+     "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2026-12-07T04:10:09.000Z",
+     "publishedAt": "2026-12-07T09:50:36.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -407,7 +394,7 @@
      "source": "TahawulTech",
      "region": "ME",
      "url": "https://www.tahawultech.com/enterprise/linkshadow-aisp-brings-shadow-ai-into-the-light/",
-     "importance": 80,
+     "importance": 76,
      "difficulty": "入门",
      "publishedAt": "2026-12-07T07:27:01.000Z",
      "topics": [
@@ -418,15 +405,16 @@
      "isNew": true
     },
     {
-     "id": "e4a7ca66b1460148",
-     "title": "D-Link returns to GITEX GLOBAL 2026 celebrating 40 years of innovation",
+     "id": "474e93339cb2a0f2",
+     "title": "Digital Okta drives enterprise transformation through cloud and AI, says Eqbal Ahmed",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/enterprise/d-link-returns-to-gitex-global-2026-celebrating-40-years-of-innovation/",
+     "url": "https://www.tahawultech.com/region/uae/digital-okta-drives-enterprise-transformation-through-cloud-and-ai-says-eqbal-ahmed/",
      "importance": 69,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T08:13:28.000Z",
+     "publishedAt": "2026-12-07T12:55:08.000Z",
      "topics": [
+      "算力与基建",
       "产业与生态"
      ],
      "entities": [],
@@ -434,16 +422,16 @@
      "isNew": true
     },
     {
-     "id": "ea38529bd3db808f",
-     "title": "MENA startup funding surges to $681 million as Saudi Arabia drives recovery",
-     "source": "Wamda",
+     "id": "eb0541c3d79d8d16",
+     "title": "Retail Trends 2027: The QR code and AI agent era is here",
+     "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery",
-     "importance": 64,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "url": "https://www.tahawultech.com/insight/retail-trends-2027-the-qr-code-and-ai-agent-era-is-here/",
+     "importance": 69,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-07T09:57:38.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2026-12-07",
@@ -464,7 +452,7 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ed%92%8d%eb%a0%a5%c2%b7%ed%83%9c%ec%96%91%ea%b4%91-%ed%95%a8%ea%bb%98-%ec%93%b0%eb%a9%b4-%ec%a0%84%eb%a0%a5%eb%a7%9d-%eb%b9%84%ec%9a%a9-%eb%82%ae%ec%b6%98%eb%8b%a4%ea%b4%80%ea%b1%b4%ec%9d%80/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-07T00:22:06.000Z",
      "topics": [],
@@ -512,14 +500,34 @@
    "count": 24,
    "top": [
     {
-     "id": "846c312094bd6f45",
-     "title": "Exclusive: Early-stage deeptech valuations soar more than 50% this year, report finds",
+     "id": "d3efa7e04d563c69",
+     "title": "OpenAI, Nvidia back Blue Origin’s $10bn raise at $140bn valuation",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/business/openai-nvidia-back-blue-origins-10bn-raise-at-140bn-valuation",
+     "importance": 85,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-07T12:21:12.000Z",
+     "topics": [
+      "资本与市场",
+      "算力与基建"
+     ],
+     "entities": [
+      "OpenAI",
+      "NVIDIA"
+     ],
+     "firstSeen": "2026-12-07",
+     "isNew": true
+    },
+    {
+     "id": "4d8437f5c27113ec",
+     "title": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
      "source": "Sifted",
      "region": "EU",
-     "url": "https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report/",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-07T05:00:04.000Z",
+     "url": "https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-07T12:56:34.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -528,30 +536,21 @@
      "isNew": true
     },
     {
-     "id": "2b42715d3e23d720",
-     "title": "Introducing Sifted Spinouts",
-     "source": "Sifted",
+     "id": "1de3b68247096223",
+     "title": "Anthropic, OpenAI attempt to ease security disquiet via joint statement",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/introducing-sifted-spinouts/",
-     "importance": 66,
+     "url": "https://www.siliconrepublic.com/enterprise/anthropic-openai-attempt-to-ease-security-disquiet-via-joint-statement",
+     "importance": 81,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T05:00:59.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-07",
-     "isNew": true
-    },
-    {
-     "id": "dd2a082aacaed1b0",
-     "title": "Europe’s EU Inc fiasco is proving its American critics rights",
-     "source": "Sifted",
-     "region": "EU",
-     "url": "https://sifted.eu/articles/eu-inc-fiasco/",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-07T05:00:27.000Z",
-     "topics": [],
-     "entities": [],
+     "publishedAt": "2026-12-07T09:27:22.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic"
+     ],
      "firstSeen": "2026-12-07",
      "isNew": true
     }
@@ -565,56 +564,54 @@
    "count": 24,
    "top": [
     {
-     "id": "cceb780d38128852",
-     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "id": "3f20e62a6289ed25",
+     "title": "Cohere updates its open-source transcription model, launches a nano version",
      "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-     "importance": 77,
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "importance": 87,
      "difficulty": "入门",
-     "publishedAt": "2026-12-06T21:42:49.000Z",
+     "publishedAt": "2026-12-07T14:00:00.000Z",
      "topics": [
-      "资本与市场",
       "产品与应用"
+     ],
+     "entities": [
+      "Cohere"
+     ],
+     "firstSeen": "2026-12-07",
+     "isNew": true
+    },
+    {
+     "id": "cfb7743382f8d611",
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "source": "MIT Technology Review",
+     "region": "NA",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-07T11:21:08.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "OpenAI"
+     ],
+     "firstSeen": "2026-12-07",
+     "isNew": true
+    },
+    {
+     "id": "1fd8f69ada1cecb9",
+     "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+     "source": "TechCrunch AI",
+     "region": "NA",
+     "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-07T13:00:00.000Z",
+     "topics": [
+      "资本与市场"
      ],
      "entities": [],
-     "firstSeen": "2026-12-07",
-     "isNew": true
-    },
-    {
-     "id": "505a4cf61fed8c0c",
-     "title": "Apple could build an App Store for AI agents",
-     "source": "The Verge AI",
-     "region": "NA",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-     "importance": 77,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-06T19:11:59.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "Apple"
-     ],
-     "firstSeen": "2026-12-07",
-     "isNew": true
-    },
-    {
-     "id": "6fc64b2facdc7d31",
-     "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-     "source": "TechCrunch AI",
-     "region": "NA",
-     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-     "importance": 75,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-06T21:03:40.000Z",
-     "topics": [
-      "算力与基建",
-      "政策与治理"
-     ],
-     "entities": [
-      "NVIDIA"
-     ],
      "firstSeen": "2026-12-07",
      "isNew": true
     }
@@ -633,7 +630,7 @@
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
-     "importance": 91,
+     "importance": 87,
      "difficulty": "入门",
      "publishedAt": "2026-12-07T06:55:14.000Z",
      "topics": [
@@ -646,14 +643,14 @@
      "isNew": true
     },
     {
-     "id": "9aa1503a5250d71d",
-     "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+     "id": "9c9ecde2ce7f3a4f",
+     "title": "IPO-Bound Fibe’s H1 FY27 Profit Surges 79% YoY To ₹225 Cr, Revenue Up 58%",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
+     "url": "https://inc42.com/buzz/ipo-bound-fibes-h1-fy27-profit-surges-79-yoy-to-%e2%82%b9225-cr-revenue-up-58/",
      "importance": 86,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T04:19:28.000Z",
+     "publishedAt": "2026-12-07T11:51:27.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -662,14 +659,14 @@
      "isNew": true
     },
     {
-     "id": "cde1ef1fc8e8fd80",
-     "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+     "id": "1f022cf654102e5a",
+     "title": "[Update] Travelstack IPO Subscribed 26% On Day 2, QIBs Lead Demand",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
-     "importance": 86,
+     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/",
+     "importance": 82,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-07T03:49:28.000Z",
+     "publishedAt": "2026-12-07T13:46:25.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -680,5 +677,5 @@
    ]
   }
  ],
- "overview": "12 月 7 日，共从 26 个信息源抓取 426 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 91 条发布于 24 小时内。其中 92 条是此前未出现过的新增内容，另有 65 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」51 条、「产品与应用」46 条。值得优先关注的几条：「今年投出11个IPO，雷军换了打法」（钛媒体）、「实测字节Seed Audio 1.5与TTS 3.0：暂且给个“人上人”」（钛媒体）、「谁在爆炒九阳股份？」（钛媒体）。"
+ "overview": "12 月 7 日，共从 26 个信息源抓取 420 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 111 条发布于 24 小时内。其中 114 条是此前未出现过的新增内容，另有 43 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」53 条、「产品与应用」44 条。值得优先关注的几条：「国产大模型，出了一口恶气」（极客公园）、「国产大模型的天花板，不该由英伟达决定」（爱范儿）、「OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药」（钛媒体）。"
 }
