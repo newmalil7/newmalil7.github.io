@@ -1,239 +1,256 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-11",
- "generatedAt": "2026-12-10T19:26:12.618Z",
+ "generatedAt": "2026-12-11T15:53:42.848Z",
  "mode": "rule",
  "counts": {
-  "crawled": 426,
-  "published": 157,
-  "newCount": 71,
-  "repeatCount": 86,
+  "crawled": 476,
+  "published": 155,
+  "newCount": 144,
+  "repeatCount": 11,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
    "ME": 24,
-   "JPKR": 13,
+   "JPKR": 11,
    "EU": 24,
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 26,
+  "sourceOk": 28,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 118,
-  "withinFresh": 131,
+  "within24h": 132,
+  "withinFresh": 147,
   "freshHours": 72,
-  "monthPrecision": 20,
+  "monthPrecision": 4,
   "undated": 0,
-  "staleDropped": 36,
-  "newestAt": "2026-12-10T21:39:39.000Z"
+  "staleDropped": 39,
+  "newestAt": "2026-12-11T16:28:03.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 45
+   "n": 56
   },
   {
    "name": "产品与应用",
-   "n": 41
+   "n": 38
   },
   {
    "name": "产业与生态",
-   "n": 27
+   "n": 22
   },
   {
    "name": "算力与基建",
-   "n": 20
+   "n": 22
   },
   {
    "name": "模型与能力",
-   "n": 16
+   "n": 18
   },
   {
    "name": "政策与治理",
-   "n": 11
+   "n": 12
   }
  ],
  "entities": [
   {
-   "name": "Anthropic",
-   "n": 7
+   "name": "NVIDIA",
+   "n": 14
   },
   {
    "name": "Google",
-   "n": 6
+   "n": 8
   },
   {
-   "name": "NVIDIA",
-   "n": 5
-  },
-  {
-   "name": "OpenAI",
-   "n": 5
-  },
-  {
-   "name": "华为",
-   "n": 4
-  },
-  {
-   "name": "Adobe",
-   "n": 2
+   "name": "Meta",
+   "n": 7
   },
   {
    "name": "DeepSeek",
-   "n": 2
+   "n": 5
   },
   {
-   "name": "AMD",
-   "n": 2
+   "name": "MiniMax",
+   "n": 3
+  },
+  {
+   "name": "华为",
+   "n": 3
+  },
+  {
+   "name": "百度",
+   "n": 3
+  },
+  {
+   "name": "Adobe",
+   "n": 3
   }
  ],
  "topOverall": [
   {
-   "id": "490cb070d283ecf4",
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "importance": 95,
+   "id": "ab14a50de4e9a510",
+   "title": "机器人赛道，突然挤满了大模型公司",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8237183.html",
+   "importance": 98,
    "difficulty": "入门",
-   "publishedAt": "2026-12-10T16:39:55.000Z",
+   "publishedAt": "2026-12-11T10:03:12.000Z",
    "topics": [
-    "产品与应用",
+    "模型与能力",
     "产业与生态"
    ],
    "entities": [
-    "Google"
+    "OpenAI",
+    "MiniMax",
+    "DeepSeek",
+    "阶跃星辰"
    ],
    "firstSeen": "2026-12-11",
    "isNew": true
   },
   {
-   "id": "a338d1afde2d1a91",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "importance": 94,
+   "id": "087d79808e77a4ef",
+   "title": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8237260.html",
+   "importance": 97,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-10T14:58:02.000Z",
+   "publishedAt": "2026-12-11T09:54:41.000Z",
    "topics": [
-    "算力与基建"
-   ],
-   "entities": [
-    "Anthropic",
-    "NVIDIA"
-   ],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "012b1b4baddf8ce6",
-   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "importance": 93,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-10T16:00:00.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "Meta",
-    "Adobe"
-   ],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "0b57c86ecc99be4e",
-   "title": "Reuters: China’s DeepSeek eyes $250bn valuation in IPO",
-   "source": "Silicon Republic",
-   "region": "EU",
-   "url": "https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february",
-   "importance": 90,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-10T15:22:47.000Z",
-   "topics": [
-    "资本与市场",
+    "算力与基建",
     "模型与能力"
    ],
    "entities": [
+    "NVIDIA",
+    "Nebius"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "9963b8bad19bb72f",
+   "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+   "importance": 93,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-11T10:42:00.000Z",
+   "topics": [
+    "模型与能力",
+    "产品与应用"
+   ],
+   "entities": [
+    "商汤",
     "DeepSeek"
    ],
    "firstSeen": "2026-12-11",
    "isNew": true
   },
   {
-   "id": "222275a355c49254",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "source": "TechCrunch AI",
-   "region": "NA",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "importance": 87,
+   "id": "c52ec7dd9839b0f5",
+   "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+   "importance": 91,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-11T07:24:00.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "NVIDIA",
+    "字节跳动",
+    "华为",
+    "沐曦"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "f9227dc2339284c8",
+   "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+   "source": "Inc42",
+   "region": "OTHER",
+   "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
+   "importance": 91,
    "difficulty": "入门",
-   "publishedAt": "2026-12-10T18:49:39.000Z",
+   "publishedAt": "2026-12-11T05:44:33.000Z",
+   "topics": [
+    "资本与市场",
+    "产业与生态"
+   ],
+   "entities": [
+    "Scale AI"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "9d78df1235b8d7c9",
+   "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+   "importance": 90,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-11T01:15:00.000Z",
+   "topics": [
+    "资本与市场",
+    "算力与基建"
+   ],
+   "entities": [
+    "百度",
+    "华为",
+    "月之暗面",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-11",
+   "isNew": true
+  },
+  {
+   "id": "378a302a0cfdb2bd",
+   "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+   "source": "极客公园",
+   "region": "CN",
+   "url": "http://www.geekpark.net/news/375287",
+   "importance": 89,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-11T11:44:46.000Z",
    "topics": [
     "模型与能力",
     "产品与应用"
    ],
    "entities": [
-    "Google"
+    "DeepMind",
+    "Physical Intelligence"
    ],
    "firstSeen": "2026-12-11",
    "isNew": true
   },
   {
-   "id": "c9c27f8cf87e30d0",
-   "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
-   "importance": 85,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-10T14:34:16.000Z",
+   "id": "3614ab3d148b7e7f",
+   "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+   "importance": 89,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-11T08:56:00.000Z",
    "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "39849a0b750d48d4",
-   "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
-   "importance": 85,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-10T14:18:56.000Z",
-   "topics": [
-    "资本与市场",
-    "产业与生态"
-   ],
-   "entities": [],
-   "firstSeen": "2026-12-11",
-   "isNew": true
-  },
-  {
-   "id": "c598b833fed700cb",
-   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "source": "Ars Technica AI",
-   "region": "NA",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "importance": 84,
-   "difficulty": "高级",
-   "publishedAt": "2026-12-10T17:25:57.000Z",
-   "topics": [
-    "模型与能力",
-    "产业与生态"
+    "模型与能力"
    ],
    "entities": [
-    "Google"
+    "MiniMax",
+    "DeepSeek"
    ],
    "firstSeen": "2026-12-11",
    "isNew": true
@@ -248,50 +265,64 @@
    "count": 24,
    "top": [
     {
-     "id": "fdff17e8e6b4173e",
-     "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
-     "source": "InfoQ 中国",
+     "id": "ab14a50de4e9a510",
+     "title": "机器人赛道，突然挤满了大模型公司",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-10T21:39:39.000Z",
+     "url": "https://www.tmtpost.com/8237183.html",
+     "importance": 98,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T10:03:12.000Z",
      "topics": [
+      "模型与能力",
       "产业与生态"
      ],
-     "entities": [],
+     "entities": [
+      "OpenAI",
+      "MiniMax",
+      "DeepSeek",
+      "阶跃星辰"
+     ],
      "firstSeen": "2026-12-11",
      "isNew": true
     },
     {
-     "id": "5b34dc6d1e69663f",
-     "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
-     "source": "InfoQ 中国",
+     "id": "087d79808e77a4ef",
+     "title": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
-     "importance": 78,
+     "url": "https://www.tmtpost.com/8237260.html",
+     "importance": 97,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T18:41:51.000Z",
+     "publishedAt": "2026-12-11T09:54:41.000Z",
      "topics": [
+      "算力与基建",
       "模型与能力"
      ],
-     "entities": [],
+     "entities": [
+      "NVIDIA",
+      "Nebius"
+     ],
      "firstSeen": "2026-12-11",
      "isNew": true
     },
     {
-     "id": "9036576112f9dac0",
-     "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-     "source": "InfoQ 中国",
+     "id": "9963b8bad19bb72f",
+     "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+     "source": "雷峰网",
      "region": "CN",
-     "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
-     "importance": 78,
+     "url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+     "importance": 93,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T14:57:25.000Z",
+     "publishedAt": "2026-12-11T10:42:00.000Z",
      "topics": [
-      "模型与能力"
+      "模型与能力",
+      "产品与应用"
      ],
-     "entities": [],
+     "entities": [
+      "商汤",
+      "DeepSeek"
+     ],
      "firstSeen": "2026-12-11",
      "isNew": true
     }
@@ -305,60 +336,58 @@
    "count": 24,
    "top": [
     {
-     "id": "44d6511285d7de06",
-     "title": "Huawei Cloud launches AI agent platforms for APAC market",
+     "id": "f353c1a46c814a42",
+     "title": "Meta links small-business AI Muse to Adobe, HubSpot, Xero",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/huawei-cloud-launches-ai-agent-platforms-apac-market",
-     "importance": 74,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-10T09:30:01.000Z",
+     "url": "https://www.techinasia.com/news/meta-links-smallbusiness-ai-muse-adobe-hubspot-xero",
+     "importance": 89,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T06:56:21.000Z",
      "topics": [
-      "算力与基建",
       "产品与应用"
      ],
      "entities": [
-      "华为",
-      "华为云"
+      "Meta",
+      "Adobe"
      ],
-     "firstSeen": "2026-12-10",
-     "isNew": false
+     "firstSeen": "2026-12-11",
+     "isNew": true
     },
     {
-     "id": "8e513c490cd39971",
-     "title": "DeepSeek targets $250b valuation for Shanghai IPO: sources",
+     "id": "6bc7568f2fc5af54",
+     "title": "Huawei spinoff IPO could value UAE fund’s stake at $500m",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/deepseek-targets-250b-valuation-shanghai-ipo-sources",
-     "importance": 72,
+     "url": "https://www.techinasia.com/news/huawei-spinoff-ipo-uae-funds-stake-500m",
+     "importance": 89,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T09:33:34.000Z",
+     "publishedAt": "2026-12-11T00:22:17.000Z",
      "topics": [
-      "资本与市场",
-      "模型与能力"
+      "资本与市场"
      ],
      "entities": [
-      "DeepSeek"
+      "华为",
+      "G42"
      ],
-     "firstSeen": "2026-12-10",
-     "isNew": false
+     "firstSeen": "2026-12-11",
+     "isNew": true
     },
     {
-     "id": "230df0674cda54bd",
-     "title": "Dubai super app Careem launches in-app agent",
+     "id": "d1214c5443912096",
+     "title": "India’s Ninjacart seeks $6.19m from Flipkart at $700m valuation",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/dubai-super-app-careem-launches-inapp-agent",
-     "importance": 69,
+     "url": "https://www.techinasia.com/news/indias-ninjacart-seeks-6-19m-from-flipkart-at-700m-valuation",
+     "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-10T09:09:15.000Z",
+     "publishedAt": "2026-12-11T10:24:46.000Z",
      "topics": [
-      "产品与应用",
-      "模型与能力"
+      "资本与市场"
      ],
      "entities": [],
-     "firstSeen": "2026-12-10",
-     "isNew": false
+     "firstSeen": "2026-12-11",
+     "isNew": true
     }
    ]
   },
@@ -370,55 +399,59 @@
    "count": 24,
    "top": [
     {
-     "id": "4647bc06d0479815",
-     "title": "Ziina raises $52 million Series B after growing recurring revenue 18-fold",
-     "source": "Wamda",
+     "id": "88a5491ed537512b",
+     "title": "Meta launches Muse personal AI agent in UAE that can order groceries and book rides",
+     "source": "ITP.net",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold",
-     "importance": 60,
+     "url": "https://www.itp.net/news/meta-launches-muse-personal-ai-agent-in-uae-that-can-order-groceries-and-book-rides",
+     "importance": 82,
      "difficulty": "入门",
-     "publishedAt": "2026-11-01T12:00:00.000Z",
+     "publishedAt": "2026-12-11T05:09:10.000Z",
      "topics": [
-      "资本与市场",
+      "产品与应用",
       "产业与生态"
      ],
-     "entities": [],
-     "firstSeen": "2026-12-10",
-     "isNew": false
+     "entities": [
+      "Meta"
+     ],
+     "firstSeen": "2026-12-11",
+     "isNew": true
     },
     {
-     "id": "4abbbf76d2f5d34b",
-     "title": "Saudi Arabia’s Nitx secures $4 million seed round",
-     "source": "Wamda",
+     "id": "eada9e1e63b377d0",
+     "title": "VAST Data says the Gulf’s next AI test is putting agents to work",
+     "source": "ITP.net",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/saudi-arabia-nitx-secures-4-million-seed-round",
-     "importance": 58,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "url": "https://www.itp.net/news/vast-data-says-the-gulfs-next-ai-test-is-putting-agents-to-work",
+     "importance": 75,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-11T11:42:56.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "VAST Data"
+     ],
+     "firstSeen": "2026-12-11",
+     "isNew": true
+    },
+    {
+     "id": "0e8a4cae98275a0b",
+     "title": "Qualcomm says AI needs to bring in money and not just answers",
+     "source": "ITP.net",
+     "region": "ME",
+     "url": "https://www.itp.net/ai-automation/qualcomm-says-ai-needs-to-bring-in-money-and-not-just-answers",
+     "importance": 75,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-11T11:37:09.000Z",
      "topics": [
       "资本与市场"
      ],
      "entities": [
-      "Arm"
+      "高通"
      ],
-     "firstSeen": "2026-12-10",
-     "isNew": false
-    },
-    {
-     "id": "79eef8165a638569",
-     "title": "UAE’s Retailhub raises $1.2 million in seed funding",
-     "source": "Wamda",
-     "region": "ME",
-     "url": "https://www.wamda.com/2026/12/uae-retailhub-raises-1-2-million-seed-funding",
-     "importance": 56,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-10",
-     "isNew": false
+     "firstSeen": "2026-12-11",
+     "isNew": true
     }
    ]
   },
@@ -427,7 +460,7 @@
    "name": "日韩",
    "short": "日韩",
    "flag": "🗾",
-   "count": 13,
+   "count": 11,
    "top": [
     {
      "id": "0707f001ed7267fa",
@@ -435,7 +468,7 @@
      "source": "AINOW",
      "region": "JPKR",
      "url": "https://ainow.ai/2026/12/11/278666/?utm_source=rss&utm_medium=rss&utm_campaign=copilot%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593%25e3%2581%25a8%25e3%2583%25bb%25e4%25bd%259c%25e3%2582%258a%25e6%2596%25b9%25e3%2583%25bb%25e6%2596%2599%25e9%2587%2591",
-     "importance": 82,
+     "importance": 65,
      "difficulty": "进阶",
      "publishedAt": "2026-12-10T15:18:13.000Z",
      "topics": [
@@ -446,28 +479,28 @@
      "isNew": true
     },
     {
-     "id": "eb05663ad103a883",
-     "title": "エージェンティックAIとは？AIエージェントとの違いや仕組み、具体例をわかりやすく解説！",
-     "source": "AINOW",
+     "id": "9f97d5f8b406e53b",
+     "title": "‘포켓몬 고’ 개발사의 진화…현실 세계 3D 지도로 재현하는 AI ‘베가’ 공개",
+     "source": "MIT Technology Review Korea",
      "region": "JPKR",
-     "url": "https://ainow.ai/2026/12/11/278654/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2586%25e3%2582%25a3%25e3%2583%2583%25e3%2582%25afai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595",
-     "importance": 66,
+     "url": "https://www.technologyreview.kr/%ed%8f%ac%ec%bc%93%eb%aa%ac-%ea%b3%a0-%ea%b0%9c%eb%b0%9c%ec%82%ac%ec%9d%98-%ec%a7%84%ed%99%94%ed%98%84%ec%8b%a4-%ec%84%b8%ea%b3%84-3d-%ec%a7%80%eb%8f%84%eb%a1%9c-%ec%9e%ac%ed%98%84/",
+     "importance": 57,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T15:12:14.000Z",
+     "publishedAt": "2026-12-10T21:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-11",
      "isNew": true
     },
     {
-     "id": "77bf3d4147bab17c",
-     "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+     "id": "8b858734b72869d7",
+     "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
      "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T18:44:34.000Z",
+     "publishedAt": "2026-12-11T16:28:03.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-10",
@@ -483,34 +516,33 @@
    "count": 24,
    "top": [
     {
-     "id": "0b57c86ecc99be4e",
-     "title": "Reuters: China’s DeepSeek eyes $250bn valuation in IPO",
-     "source": "Silicon Republic",
+     "id": "e0ea2f4473b4f822",
+     "title": "From guilds to GPUs, Ghent is getting its glow-up",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/business/reuters-deepseek-china-250bn-ai-us-2027-february",
-     "importance": 90,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-10T15:22:47.000Z",
+     "url": "https://tech.eu/2026/12/11/from-guilds-to-gpus-ghent-is-getting-its-glow-up/",
+     "importance": 86,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-11T13:50:00.000Z",
      "topics": [
       "资本与市场",
-      "模型与能力"
+      "算力与基建"
      ],
-     "entities": [
-      "DeepSeek"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-11",
      "isNew": true
     },
     {
-     "id": "670b0acc880d4ef3",
-     "title": "UK startups Inherent and Callosum team up on AI-led research",
-     "source": "Sifted",
+     "id": "4d97d924e3cae317",
+     "title": "ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics, and challenging an industry built on greenwashing",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-10T17:23:49.000Z",
+     "url": "https://tech.eu/2026/12/11/chaincraft-raises-158m-black-forest-labs-buys-mimic-robotics-and-challenging-an-industry-built-on-greenwashing/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T15:10:08.000Z",
      "topics": [
+      "资本与市场",
       "产业与生态"
      ],
      "entities": [],
@@ -518,15 +550,17 @@
      "isNew": true
     },
     {
-     "id": "86517039174c673a",
-     "title": "Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say",
-     "source": "Sifted",
+     "id": "5e514992f81dd2fa",
+     "title": "Dutch startup noew raises €400K for data-driven supplement personalisation",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://sifted.eu/articles/quantumlight-targets-1bn/",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-10T16:15:17.000Z",
-     "topics": [],
+     "url": "https://tech.eu/2026/12/11/dutch-startup-noew-raises-eur400k-for-data-driven-supplement-personalisation/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T07:15:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
      "entities": [],
      "firstSeen": "2026-12-11",
      "isNew": true
@@ -546,7 +580,7 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-     "importance": 95,
+     "importance": 86,
      "difficulty": "入门",
      "publishedAt": "2026-12-10T16:39:55.000Z",
      "topics": [
@@ -560,39 +594,35 @@
      "isNew": true
     },
     {
-     "id": "a338d1afde2d1a91",
-     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+     "id": "2da3bdf32ec7f010",
+     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
      "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-     "importance": 94,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-10T14:58:02.000Z",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T07:41:20.000Z",
      "topics": [
-      "算力与基建"
+      "产品与应用"
      ],
-     "entities": [
-      "Anthropic",
-      "NVIDIA"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-11",
      "isNew": true
     },
     {
-     "id": "012b1b4baddf8ce6",
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "source": "TechCrunch AI",
+     "id": "63946496e2801e68",
+     "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+     "source": "MIT Technology Review",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "importance": 93,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-10T16:00:00.000Z",
+     "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+     "importance": 84,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-11T13:10:00.000Z",
      "topics": [
-      "产品与应用"
+      "算力与基建"
      ],
      "entities": [
-      "Meta",
-      "Adobe"
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-11",
      "isNew": true
@@ -607,14 +637,33 @@
    "count": 24,
    "top": [
     {
-     "id": "c9c27f8cf87e30d0",
-     "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+     "id": "f9227dc2339284c8",
+     "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
+     "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
+     "importance": 91,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-11T05:44:33.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [
+      "Scale AI"
+     ],
+     "firstSeen": "2026-12-11",
+     "isNew": true
+    },
+    {
+     "id": "3b1d3a34486d12d9",
+     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
      "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-10T14:34:16.000Z",
+     "publishedAt": "2026-12-11T10:13:50.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -623,31 +672,14 @@
      "isNew": true
     },
     {
-     "id": "39849a0b750d48d4",
-     "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
+     "id": "83a337c2aea4b2b3",
+     "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
-     "importance": 85,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-10T14:18:56.000Z",
-     "topics": [
-      "资本与市场",
-      "产业与生态"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-11",
-     "isNew": true
-    },
-    {
-     "id": "018e34ce272efcb4",
-     "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/",
+     "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
      "importance": 82,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-10T17:25:14.000Z",
+     "publishedAt": "2026-12-11T14:40:56.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -658,5 +690,5 @@
    ]
   }
  ],
- "overview": "12 月 11 日，共从 26 个信息源抓取 426 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 118 条发布于 24 小时内。其中 71 条是此前未出现过的新增内容，另有 86 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」45 条、「产品与应用」41 条。值得优先关注的几条：「Instinct brings its AI agent to Google Messages with RCS support」（TechCrunch AI）、「Nscale’s Anthropic data center on hold as Nvidia’s austerity bites」（TechCrunch AI）、「Muse now integrates with Adobe, HubSpot, and more business platforms」（TechCrunch AI）。"
+ "overview": "12 月 11 日，共从 28 个信息源抓取 476 条 AI 产业动态，其中 155 条进入当日精选，覆盖 7 个区域。其中有 132 条发布于 24 小时内。其中 144 条是此前未出现过的新增内容，另有 11 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」56 条、「产品与应用」38 条。值得优先关注的几条：「机器人赛道，突然挤满了大模型公司」（钛媒体）、「GPU只租不卖，黄仁勋爆改向Neocloud供货模式」（钛媒体）、「颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM」（雷峰网）。"
 }
