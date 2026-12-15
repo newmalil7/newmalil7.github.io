@@ -1,0 +1,708 @@
+{
+ "schema": "ai-horizon/digest-v1",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T19:53:33.744Z",
+ "mode": "rule",
+ "counts": {
+  "crawled": 401,
+  "published": 156,
+  "newCount": 118,
+  "repeatCount": 38,
+  "byRegion": {
+   "CN": 24,
+   "SEA": 24,
+   "ME": 24,
+   "JPKR": 12,
+   "EU": 24,
+   "NA": 24,
+   "OTHER": 24
+  },
+  "sourceOk": 25,
+  "sourceTotal": 30,
+  "regions": 7
+ },
+ "freshness": {
+  "within24h": 119,
+  "withinFresh": 134,
+  "freshHours": 72,
+  "monthPrecision": 15,
+  "undated": 0,
+  "staleDropped": 34,
+  "newestAt": "2026-12-15T20:24:50.000Z"
+ },
+ "themes": [
+  {
+   "name": "产品与应用",
+   "n": 59
+  },
+  {
+   "name": "资本与市场",
+   "n": 53
+  },
+  {
+   "name": "算力与基建",
+   "n": 24
+  },
+  {
+   "name": "模型与能力",
+   "n": 20
+  },
+  {
+   "name": "产业与生态",
+   "n": 11
+  },
+  {
+   "name": "政策与治理",
+   "n": 6
+  }
+ ],
+ "entities": [
+  {
+   "name": "OpenAI",
+   "n": 15
+  },
+  {
+   "name": "NVIDIA",
+   "n": 10
+  },
+  {
+   "name": "Meta",
+   "n": 9
+  },
+  {
+   "name": "Google",
+   "n": 7
+  },
+  {
+   "name": "Anthropic",
+   "n": 6
+  },
+  {
+   "name": "阿里巴巴",
+   "n": 4
+  },
+  {
+   "name": "Apple",
+   "n": 4
+  },
+  {
+   "name": "Perplexity",
+   "n": 4
+  }
+ ],
+ "topOverall": [
+  {
+   "id": "7a0772dc71154577",
+   "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4113532254570243?f=rss",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-15T13:46:57.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "Google",
+    "Intel",
+    "AMD",
+    "阿里巴巴"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "4f49c4249cafc8dd",
+   "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4113227299129093?f=rss",
+   "importance": 94,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T10:08:02.000Z",
+   "topics": [
+    "资本与市场",
+    "产品与应用"
+   ],
+   "entities": [
+    "Figure AI",
+    "宇树科技",
+    "智元机器人"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "d6ad6b80e2e51831",
+   "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 94,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-15T00:04:35.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "OpenAI",
+    "Meta",
+    "Apple",
+    "华为"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "d09000e78a541a17",
+   "title": "Muse AI now has a Windows app",
+   "source": "The Verge AI",
+   "region": "NA",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "importance": 92,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T18:46:25.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "Microsoft",
+    "Meta"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "5d292b7874eb834f",
+   "title": "字节系创业者，想用AI做个游戏界的「抖音」",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4113224328201993?f=rss",
+   "importance": 92,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T10:06:12.000Z",
+   "topics": [
+    "产品与应用",
+    "资本与市场"
+   ],
+   "entities": [
+    "字节跳动",
+    "小米"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "829ffa4bfb5c0be4",
+   "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+   "importance": 91,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-15T09:32:00.000Z",
+   "topics": [
+    "产品与应用",
+    "算力与基建"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "华为",
+    "壁仞科技",
+    "沐曦"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "8e31609119466097",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "source": "Ars Technica AI",
+   "region": "NA",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "importance": 90,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-15T18:00:31.000Z",
+   "topics": [
+    "模型与能力"
+   ],
+   "entities": [
+    "Google",
+    "DeepMind"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "4ba2e182ea9c93db",
+   "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8239965.html",
+   "importance": 90,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T10:16:30.000Z",
+   "topics": [
+    "产品与应用",
+    "产业与生态"
+   ],
+   "entities": [
+    "字节跳动"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  }
+ ],
+ "regions": [
+  {
+   "code": "CN",
+   "name": "中国国内",
+   "short": "中国",
+   "flag": "🇨🇳",
+   "count": 24,
+   "top": [
+    {
+     "id": "7a0772dc71154577",
+     "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+     "source": "36氪",
+     "region": "CN",
+     "url": "https://36kr.com/p/4113532254570243?f=rss",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T13:46:57.000Z",
+     "topics": [
+      "产品与应用",
+      "模型与能力"
+     ],
+     "entities": [
+      "Google",
+      "Intel",
+      "AMD",
+      "阿里巴巴"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "4f49c4249cafc8dd",
+     "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+     "source": "36氪",
+     "region": "CN",
+     "url": "https://36kr.com/p/4113227299129093?f=rss",
+     "importance": 94,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T10:08:02.000Z",
+     "topics": [
+      "资本与市场",
+      "产品与应用"
+     ],
+     "entities": [
+      "Figure AI",
+      "宇树科技",
+      "智元机器人"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "d6ad6b80e2e51831",
+     "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
+     "source": "爱范儿",
+     "region": "CN",
+     "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
+     "importance": 94,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T00:04:35.000Z",
+     "topics": [
+      "产品与应用",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Meta",
+      "Apple",
+      "华为"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "SEA",
+   "name": "东南亚",
+   "short": "东南亚",
+   "flag": "🌏",
+   "count": 24,
+   "top": [
+    {
+     "id": "1ae3d89b4f6e7ca9",
+     "title": "Oracle Q2 revenue jumps 38% to $22b on cloud demand",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/oracle-q2-revenue-jumps-38-22b-cloud-demand",
+     "importance": 87,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T02:59:55.000Z",
+     "topics": [
+      "算力与基建",
+      "资本与市场"
+     ],
+     "entities": [
+      "Google",
+      "Meta",
+      "Oracle"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "8b675dc9ff394e87",
+     "title": "Google rolls out free Gemini Agent to run tasks across apps",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/google-rolls-free-gemini-agent-run-tasks-apps",
+     "importance": 86,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T03:35:03.000Z",
+     "topics": [
+      "产品与应用",
+      "模型与能力"
+     ],
+     "entities": [
+      "Google"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "d2512d31d0094f55",
+     "title": "Nvidia backs Perplexity’s funding round at $35b valuation",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/nvidia-backs-perplexitys-funding-35b-valuation",
+     "importance": 85,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T01:37:42.000Z",
+     "topics": [
+      "资本与市场",
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA",
+      "Perplexity"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "ME",
+   "name": "中东",
+   "short": "中东",
+   "flag": "🕌",
+   "count": 24,
+   "top": [
+    {
+     "id": "db1128cafec2201f",
+     "title": "Sustainability at the core of innovation",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/features/sustainability-at-the-core-of-innovation/",
+     "importance": 74,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T10:45:04.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Meta"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "71ac7fe317e91439",
+     "title": "The change-masters of AI governance",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/features/the-change-masters-of-ai-governance/",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T12:58:21.000Z",
+     "topics": [
+      "产品与应用",
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "b24dc4c34cd54baa",
+     "title": "Future Enterprise Awards 2026 celebrates technology leadership and innovation",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/enterprise/future-enterprise-awards-2026-celebrates-technology-leadership-and-innovation/",
+     "importance": 68,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T13:23:34.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "JPKR",
+   "name": "日韩",
+   "short": "日韩",
+   "flag": "🗾",
+   "count": 12,
+   "top": [
+    {
+     "id": "22586635c623ca36",
+     "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+     "importance": 62,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T18:56:17.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-15",
+     "isNew": false
+    },
+    {
+     "id": "ed50d03938ad192c",
+     "title": "2030년 AI 인류 멸망 경고한 보고서, 얼마나 맞았는지 따져보니",
+     "source": "MIT Technology Review Korea",
+     "region": "JPKR",
+     "url": "https://www.technologyreview.kr/2030%eb%85%84-ai%eb%a1%9c-%ec%9d%b8%ed%95%9c-%ec%9d%b8%eb%a5%98-%eb%a9%b8%eb%a7%9d%ec%9d%84-%ec%98%88%ec%b8%a1%ed%95%9c-%eb%b3%b4%ea%b3%a0%ec%84%9c-%ec%a7%80%ea%b8%88%ea%b9%8c%ec%a7%80-%ec%96%bc/",
+     "importance": 57,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "4af54df8407f66b8",
+     "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
+     "source": "AINOW",
+     "region": "JPKR",
+     "url": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
+     "importance": 45,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-13T16:53:39.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
+     ],
+     "entities": [
+      "Anthropic"
+     ],
+     "firstSeen": "2026-12-15",
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "code": "EU",
+   "name": "欧洲",
+   "short": "欧洲",
+   "flag": "🇪🇺",
+   "count": 24,
+   "top": [
+    {
+     "id": "4dde677554f92586",
+     "title": "AI start-up Perplexity hits $35bn valuation in latest round, says CEO",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/start-ups/perplexity-hits-35bn-valuation-in-latest-round-says-ceo-ai",
+     "importance": 81,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T09:21:13.000Z",
+     "topics": [
+      "资本与市场",
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA",
+      "Perplexity"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "6905bfe0ad7d53e5",
+     "title": "Apple delays new smartwatch AI listening features",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap",
+     "importance": 74,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T11:23:16.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Apple"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "01364064d5c87fcb",
+     "title": "In an increasingly risky landscape, how prepared are Irish companies?",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/enterprise/increasingly-risky-landscape-prepared-rish-companies-report",
+     "importance": 65,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T13:26:38.000Z",
+     "topics": [
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "NA",
+   "name": "北美",
+   "short": "北美",
+   "flag": "🌎",
+   "count": 24,
+   "top": [
+    {
+     "id": "d09000e78a541a17",
+     "title": "Muse AI now has a Windows app",
+     "source": "The Verge AI",
+     "region": "NA",
+     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "importance": 92,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T18:46:25.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Microsoft",
+      "Meta"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "8e31609119466097",
+     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+     "source": "Ars Technica AI",
+     "region": "NA",
+     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "importance": 90,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T18:00:31.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [
+      "Google",
+      "DeepMind"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "e6a5116fdfb6a21c",
+     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+     "source": "TechCrunch AI",
+     "region": "NA",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T12:41:58.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Meta"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "OTHER",
+   "name": "其他地区",
+   "short": "其他",
+   "flag": "🌐",
+   "count": 24,
+   "top": [
+    {
+     "id": "53d134afbaaac112",
+     "title": "[Update] OYO Parent PRISM’s IPO Closes With 1.74X Subscription",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
+     "importance": 82,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T14:50:27.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "6fd6faf0159c45de",
+     "title": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
+     "importance": 82,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T14:16:35.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "c476e15b0746ccfb",
+     "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/incred-holdings-ipo-kkr-books-loss-other-investors-fetch-up-to-4-72x-returns/",
+     "importance": 82,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-15T12:23:15.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    }
+   ]
+  }
+ ],
+ "overview": "12 月 16 日，共从 25 个信息源抓取 401 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 119 条发布于 24 小时内。其中 118 条是此前未出现过的新增内容，另有 38 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」59 条、「资本与市场」53 条。值得优先关注的几条：「对话开源社区魔搭：不止做中国的Hugging Face」（36氪）、「人形机器人的商业死穴：做得越像人，用户越不敢买」（36氪）、「早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线」（爱范儿）。"
+}
