@@ -1,18 +1,18 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T19:53:33.744Z",
+ "generatedAt": "2026-12-16T00:09:47.591Z",
  "mode": "rule",
  "counts": {
   "crawled": 401,
-  "published": 156,
-  "newCount": 118,
-  "repeatCount": 38,
+  "published": 157,
+  "newCount": 120,
+  "repeatCount": 37,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
    "ME": 24,
-   "JPKR": 12,
+   "JPKR": 13,
    "EU": 24,
    "NA": 24,
    "OTHER": 24
@@ -22,30 +22,30 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 119,
-  "withinFresh": 134,
+  "within24h": 120,
+  "withinFresh": 136,
   "freshHours": 72,
   "monthPrecision": 15,
   "undated": 0,
   "staleDropped": 34,
-  "newestAt": "2026-12-15T20:24:50.000Z"
+  "newestAt": "2026-12-16T08:00:00.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 59
+   "n": 58
   },
   {
    "name": "资本与市场",
-   "n": 53
+   "n": 55
   },
   {
    "name": "算力与基建",
-   "n": 24
+   "n": 23
   },
   {
    "name": "模型与能力",
-   "n": 20
+   "n": 18
   },
   {
    "name": "产业与生态",
@@ -53,32 +53,28 @@
   },
   {
    "name": "政策与治理",
-   "n": 6
+   "n": 8
   }
  ],
  "entities": [
   {
    "name": "OpenAI",
-   "n": 15
-  },
-  {
-   "name": "NVIDIA",
-   "n": 10
-  },
-  {
-   "name": "Meta",
-   "n": 9
+   "n": 16
   },
   {
    "name": "Google",
-   "n": 7
+   "n": 9
+  },
+  {
+   "name": "Meta",
+   "n": 8
+  },
+  {
+   "name": "NVIDIA",
+   "n": 8
   },
   {
    "name": "Anthropic",
-   "n": 6
-  },
-  {
-   "name": "阿里巴巴",
    "n": 4
   },
   {
@@ -86,8 +82,12 @@
    "n": 4
   },
   {
-   "name": "Perplexity",
-   "n": 4
+   "name": "阿里巴巴",
+   "n": 3
+  },
+  {
+   "name": "Microsoft",
+   "n": 3
   }
  ],
  "topOverall": [
@@ -114,49 +114,6 @@
    "isNew": true
   },
   {
-   "id": "4f49c4249cafc8dd",
-   "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/p/4113227299129093?f=rss",
-   "importance": 94,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-15T10:08:02.000Z",
-   "topics": [
-    "资本与市场",
-    "产品与应用"
-   ],
-   "entities": [
-    "Figure AI",
-    "宇树科技",
-    "智元机器人"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "d6ad6b80e2e51831",
-   "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 94,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-15T00:04:35.000Z",
-   "topics": [
-    "产品与应用",
-    "模型与能力"
-   ],
-   "entities": [
-    "OpenAI",
-    "Meta",
-    "Apple",
-    "华为"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
    "id": "d09000e78a541a17",
    "title": "Muse AI now has a Windows app",
    "source": "The Verge AI",
@@ -176,12 +133,110 @@
    "isNew": true
   },
   {
+   "id": "0aeafc9b7bd64cb4",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "importance": 91,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T23:35:00.000Z",
+   "topics": [
+    "资本与市场",
+    "产品与应用"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "4f49c4249cafc8dd",
+   "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/p/4113227299129093?f=rss",
+   "importance": 89,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T10:08:02.000Z",
+   "topics": [
+    "资本与市场",
+    "产品与应用"
+   ],
+   "entities": [
+    "Figure AI",
+    "宇树科技",
+    "智元机器人"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "4f9b9755f8b7be11",
+   "title": "Anthropic为Claude推出Salesforce插件",
+   "source": "36氪",
+   "region": "CN",
+   "url": "https://36kr.com/newsflashes/4114131775325958?f=rss",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-16T00:02:08.000Z",
+   "topics": [
+    "模型与能力",
+    "产业与生态"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Meta",
+    "Salesforce"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "56029f98efdef428",
+   "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+   "source": "InfoQ 中国",
+   "region": "CN",
+   "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+   "importance": 87,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T20:24:50.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "e6a5116fdfb6a21c",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "importance": 87,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-15T12:41:58.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "Meta"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
    "id": "5d292b7874eb834f",
    "title": "字节系创业者，想用AI做个游戏界的「抖音」",
    "source": "36氪",
    "region": "CN",
    "url": "https://36kr.com/p/4113224328201993?f=rss",
-   "importance": 92,
+   "importance": 87,
    "difficulty": "入门",
    "publishedAt": "2026-12-15T10:06:12.000Z",
    "topics": [
@@ -191,66 +246,6 @@
    "entities": [
     "字节跳动",
     "小米"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "829ffa4bfb5c0be4",
-   "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
-   "source": "雷峰网",
-   "region": "CN",
-   "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
-   "importance": 91,
-   "difficulty": "高级",
-   "publishedAt": "2026-12-15T09:32:00.000Z",
-   "topics": [
-    "产品与应用",
-    "算力与基建"
-   ],
-   "entities": [
-    "阿里巴巴",
-    "华为",
-    "壁仞科技",
-    "沐曦"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "8e31609119466097",
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "source": "Ars Technica AI",
-   "region": "NA",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "importance": 90,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-15T18:00:31.000Z",
-   "topics": [
-    "模型与能力"
-   ],
-   "entities": [
-    "Google",
-    "DeepMind"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "4ba2e182ea9c93db",
-   "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8239965.html",
-   "importance": 90,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-15T10:16:30.000Z",
-   "topics": [
-    "产品与应用",
-    "产业与生态"
-   ],
-   "entities": [
-    "字节跳动"
    ],
    "firstSeen": "2026-12-16",
    "isNew": true
@@ -292,7 +287,7 @@
      "source": "36氪",
      "region": "CN",
      "url": "https://36kr.com/p/4113227299129093?f=rss",
-     "importance": 94,
+     "importance": 89,
      "difficulty": "入门",
      "publishedAt": "2026-12-15T10:08:02.000Z",
      "topics": [
@@ -308,23 +303,23 @@
      "isNew": true
     },
     {
-     "id": "d6ad6b80e2e51831",
-     "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
-     "source": "爱范儿",
+     "id": "4f9b9755f8b7be11",
+     "title": "Anthropic为Claude推出Salesforce插件",
+     "source": "36氪",
      "region": "CN",
-     "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
-     "importance": 94,
+     "url": "https://36kr.com/newsflashes/4114131775325958?f=rss",
+     "importance": 87,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-15T00:04:35.000Z",
+     "publishedAt": "2026-12-16T00:02:08.000Z",
      "topics": [
-      "产品与应用",
-      "模型与能力"
+      "模型与能力",
+      "产业与生态"
      ],
      "entities": [
       "OpenAI",
+      "Anthropic",
       "Meta",
-      "Apple",
-      "华为"
+      "Salesforce"
      ],
      "firstSeen": "2026-12-16",
      "isNew": true
@@ -408,24 +403,6 @@
    "count": 24,
    "top": [
     {
-     "id": "db1128cafec2201f",
-     "title": "Sustainability at the core of innovation",
-     "source": "TahawulTech",
-     "region": "ME",
-     "url": "https://www.tahawultech.com/features/sustainability-at-the-core-of-innovation/",
-     "importance": 74,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-15T10:45:04.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "Meta"
-     ],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
      "id": "71ac7fe317e91439",
      "title": "The change-masters of AI governance",
      "source": "TahawulTech",
@@ -439,6 +416,24 @@
       "资本与市场"
      ],
      "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "db1128cafec2201f",
+     "title": "Sustainability at the core of innovation",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/features/sustainability-at-the-core-of-innovation/",
+     "importance": 69,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T10:45:04.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Meta"
+     ],
      "firstSeen": "2026-12-16",
      "isNew": true
     },
@@ -465,54 +460,47 @@
    "name": "日韩",
    "short": "日韩",
    "flag": "🗾",
-   "count": 12,
+   "count": 13,
    "top": [
     {
-     "id": "22586635c623ca36",
-     "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-     "source": "AI타임스",
-     "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
-     "importance": 62,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-15T18:56:17.000Z",
-     "topics": [
-      "模型与能力"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-15",
-     "isNew": false
-    },
-    {
-     "id": "ed50d03938ad192c",
-     "title": "2030년 AI 인류 멸망 경고한 보고서, 얼마나 맞았는지 따져보니",
+     "id": "f67cb27b57828c30",
+     "title": "전기차 시대 본격 도래…이제 주유소의 운명은?",
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
-     "url": "https://www.technologyreview.kr/2030%eb%85%84-ai%eb%a1%9c-%ec%9d%b8%ed%95%9c-%ec%9d%b8%eb%a5%98-%eb%a9%b8%eb%a7%9d%ec%9d%84-%ec%98%88%ec%b8%a1%ed%95%9c-%eb%b3%b4%ea%b3%a0%ec%84%9c-%ec%a7%80%ea%b8%88%ea%b9%8c%ec%a7%80-%ec%96%bc/",
-     "importance": 57,
+     "url": "https://www.technologyreview.kr/%ec%a0%84%ea%b8%b0%ec%b0%a8-%ec%8b%9c%eb%8c%80-%eb%b3%b8%ea%b2%a9-%eb%8f%84%eb%9e%98%ec%9d%b4%ec%a0%9c-%ec%a3%bc%ec%9c%a0%ec%86%8c%ec%9d%98-%ec%9a%b4%eb%aa%85%ec%9d%80/",
+     "importance": 66,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "publishedAt": "2026-12-15T21:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-16",
      "isNew": true
     },
     {
-     "id": "4af54df8407f66b8",
-     "title": "マルチエージェントとは？シングルとの違いや仕組み・事例・導入判断を解説",
-     "source": "AINOW",
+     "id": "d0bd6ee6e6189722",
+     "title": "[인터뷰] 스티브 치엔 NASA 박사 “화성 탐사차에 ‘자율 두뇌’ 심었다”…지구 밖 4억㎞서 스스로 탐사",
+     "source": "MIT Technology Review Korea",
      "region": "JPKR",
-     "url": "https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595",
-     "importance": 45,
+     "url": "https://www.technologyreview.kr/%ec%9d%b8%ed%84%b0%eb%b7%b0-%ec%8a%a4%ed%8b%b0%eb%b8%8c-%ec%b9%98%ec%97%94-nasa-%eb%b0%95%ec%82%ac-%ed%99%94%ec%84%b1-%ed%83%90%ec%82%ac%ec%b0%a8%ec%97%90-%ec%9e%90%ec%9c%a8/",
+     "importance": 66,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-13T16:53:39.000Z",
-     "topics": [
-      "模型与能力",
-      "产品与应用"
-     ],
-     "entities": [
-      "Anthropic"
-     ],
+     "publishedAt": "2026-12-15T21:00:00.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "561a75d12832a993",
+     "title": "[12월15일] 누가 AI 개발을 멈출 것인가...보험회사라는 새로운 대안",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218456",
+     "importance": 50,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-16T07:00:00.000Z",
+     "topics": [],
+     "entities": [],
      "firstSeen": "2026-12-15",
      "isNew": false
     }
@@ -531,7 +519,7 @@
      "source": "Silicon Republic",
      "region": "EU",
      "url": "https://www.siliconrepublic.com/start-ups/perplexity-hits-35bn-valuation-in-latest-round-says-ceo-ai",
-     "importance": 81,
+     "importance": 76,
      "difficulty": "进阶",
      "publishedAt": "2026-12-15T09:21:13.000Z",
      "topics": [
@@ -551,7 +539,7 @@
      "source": "Silicon Republic",
      "region": "EU",
      "url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap",
-     "importance": 74,
+     "importance": 69,
      "difficulty": "入门",
      "publishedAt": "2026-12-15T11:23:16.000Z",
      "topics": [
@@ -608,20 +596,20 @@
      "isNew": true
     },
     {
-     "id": "8e31609119466097",
-     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-     "source": "Ars Technica AI",
+     "id": "0aeafc9b7bd64cb4",
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "importance": 90,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-15T18:00:31.000Z",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "importance": 91,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T23:35:00.000Z",
      "topics": [
-      "模型与能力"
+      "资本与市场",
+      "产品与应用"
      ],
      "entities": [
-      "Google",
-      "DeepMind"
+      "OpenAI"
      ],
      "firstSeen": "2026-12-16",
      "isNew": true
@@ -654,38 +642,6 @@
    "count": 24,
    "top": [
     {
-     "id": "53d134afbaaac112",
-     "title": "[Update] OYO Parent PRISM’s IPO Closes With 1.74X Subscription",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-15T14:50:27.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
-     "id": "6fd6faf0159c45de",
-     "title": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-15T14:16:35.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
      "id": "c476e15b0746ccfb",
      "title": "InCred Holdings IPO: Early Investors Fetch Up To 4.72X Returns",
      "source": "Inc42",
@@ -700,9 +656,41 @@
      "entities": [],
      "firstSeen": "2026-12-16",
      "isNew": true
+    },
+    {
+     "id": "57c47a10425f685a",
+     "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T19:20:42.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "ae6ab680b3c8bd1a",
+     "title": "AI law firm Bonsai Legal raises $2 million Seed round",
+     "source": "Startup Daily",
+     "region": "OTHER",
+     "url": "https://www.startupdaily.net/topic/funding/ai-law-firm-bonsai-legal-raises-2-million-seed-round/",
+     "importance": 80,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-15T20:39:51.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": true
     }
    ]
   }
  ],
- "overview": "12 月 16 日，共从 25 个信息源抓取 401 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 119 条发布于 24 小时内。其中 118 条是此前未出现过的新增内容，另有 38 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」59 条、「资本与市场」53 条。值得优先关注的几条：「对话开源社区魔搭：不止做中国的Hugging Face」（36氪）、「人形机器人的商业死穴：做得越像人，用户越不敢买」（36氪）、「早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线」（爱范儿）。"
+ "overview": "12 月 16 日，共从 25 个信息源抓取 401 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 120 条发布于 24 小时内。其中 120 条是此前未出现过的新增内容，另有 37 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」58 条、「资本与市场」55 条。值得优先关注的几条：「对话开源社区魔搭：不止做中国的Hugging Face」（36氪）、「人形机器人的商业死穴：做得越像人，用户越不敢买」（36氪）、「Anthropic为Claude推出Salesforce插件」（36氪）。"
 }
