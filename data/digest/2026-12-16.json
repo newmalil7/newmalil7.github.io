@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T11:57:31.313Z",
+ "generatedAt": "2026-12-16T15:14:27.828Z",
  "mode": "rule",
  "counts": {
-  "crawled": 405,
+  "crawled": 406,
   "published": 156,
-  "newCount": 136,
-  "repeatCount": 20,
+  "newCount": 138,
+  "repeatCount": 18,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,18 +22,18 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 124,
-  "withinFresh": 142,
+  "within24h": 123,
+  "withinFresh": 140,
   "freshHours": 72,
-  "monthPrecision": 10,
+  "monthPrecision": 12,
   "undated": 0,
-  "staleDropped": 32,
+  "staleDropped": 31,
   "newestAt": "2026-12-16T18:02:12.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 61
+   "n": 56
   },
   {
    "name": "资本与市场",
@@ -41,25 +41,29 @@
   },
   {
    "name": "产业与生态",
-   "n": 25
+   "n": 20
+  },
+  {
+   "name": "模型与能力",
+   "n": 19
   },
   {
    "name": "算力与基建",
    "n": 19
   },
   {
-   "name": "模型与能力",
-   "n": 17
-  },
-  {
    "name": "政策与治理",
-   "n": 4
+   "n": 9
   }
  ],
  "entities": [
   {
    "name": "Meta",
-   "n": 9
+   "n": 11
+  },
+  {
+   "name": "OpenAI",
+   "n": 8
   },
   {
    "name": "NVIDIA",
@@ -70,70 +74,23 @@
    "n": 7
   },
   {
-   "name": "OpenAI",
+   "name": "Anthropic",
    "n": 6
   },
   {
    "name": "Google",
-   "n": 6
-  },
-  {
-   "name": "Anthropic",
    "n": 5
   },
   {
    "name": "DeepSeek",
-   "n": 5
+   "n": 4
   },
   {
    "name": "Apple",
-   "n": 4
+   "n": 3
   }
  ],
  "topOverall": [
-  {
-   "id": "6ae1281dfb494337",
-   "title": "豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8242037.html",
-   "importance": 99,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-16T09:38:58.000Z",
-   "topics": [
-    "产品与应用",
-    "产业与生态"
-   ],
-   "entities": [
-    "Apple",
-    "阿里巴巴",
-    "华为"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "23a2bf57e1044ba0",
-   "title": "6万家门店之后，蜜雪冰城5亿元押注AI",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8243256.html",
-   "importance": 99,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-16T09:32:37.000Z",
-   "topics": [
-    "资本与市场",
-    "算力与基建"
-   ],
-   "entities": [
-    "Anthropic",
-    "NVIDIA",
-    "华为",
-    "DeepSeek"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
   {
    "id": "d5a8b92c421706c5",
    "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
@@ -178,44 +135,6 @@
    "isNew": true
   },
   {
-   "id": "6f058f9115802fdd",
-   "title": "实测美团Tabbit：AI浏览器是不是伪命题？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8243047.html",
-   "importance": 94,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-16T09:38:52.000Z",
-   "topics": [
-    "产品与应用",
-    "产业与生态"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
-   "id": "e2a2d25f1d6b7536",
-   "title": "Oracle to refund $13b after canceling China-linked contracts",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/oracle-refund-13b-canceling-chinalinked-contracts",
-   "importance": 94,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-16T07:35:29.000Z",
-   "topics": [
-    "算力与基建"
-   ],
-   "entities": [
-    "字节跳动",
-    "Oracle"
-   ],
-   "firstSeen": "2026-12-16",
-   "isNew": true
-  },
-  {
    "id": "a5d4a271008f8111",
    "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
    "source": "钛媒体",
@@ -231,6 +150,28 @@
    "entities": [
     "DeepSeek",
     "Hugging Face"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "f6ace7e5532075e2",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "source": "The Verge AI",
+   "region": "NA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-16T13:13:06.000Z",
+   "topics": [
+    "政策与治理",
+    "模型与能力"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta"
    ],
    "firstSeen": "2026-12-16",
    "isNew": true
@@ -252,6 +193,63 @@
    ],
    "firstSeen": "2026-12-16",
    "isNew": true
+  },
+  {
+   "id": "fb2b3b4b007e1c01",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "importance": 91,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-16T03:42:00.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "Meta"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "e2a2d25f1d6b7536",
+   "title": "Oracle to refund $13b after canceling China-linked contracts",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/oracle-refund-13b-canceling-chinalinked-contracts",
+   "importance": 90,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-16T07:35:29.000Z",
+   "topics": [
+    "算力与基建"
+   ],
+   "entities": [
+    "字节跳动",
+    "Oracle"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
+  },
+  {
+   "id": "abc76897bbe4cf22",
+   "title": "张忠谋谈 AI：不是泡沫，但要控制",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8242853.html",
+   "importance": 89,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-16T14:07:56.000Z",
+   "topics": [
+    "算力与基建",
+    "模型与能力"
+   ],
+   "entities": [
+    "Meta",
+    "台积电"
+   ],
+   "firstSeen": "2026-12-16",
+   "isNew": true
   }
  ],
  "regions": [
@@ -262,49 +260,6 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
-    {
-     "id": "6ae1281dfb494337",
-     "title": "豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8242037.html",
-     "importance": 99,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-16T09:38:58.000Z",
-     "topics": [
-      "产品与应用",
-      "产业与生态"
-     ],
-     "entities": [
-      "Apple",
-      "阿里巴巴",
-      "华为"
-     ],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
-     "id": "23a2bf57e1044ba0",
-     "title": "6万家门店之后，蜜雪冰城5亿元押注AI",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8243256.html",
-     "importance": 99,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-16T09:32:37.000Z",
-     "topics": [
-      "资本与市场",
-      "算力与基建"
-     ],
-     "entities": [
-      "Anthropic",
-      "NVIDIA",
-      "华为",
-      "DeepSeek"
-     ],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
     {
      "id": "d5a8b92c421706c5",
      "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
@@ -325,6 +280,48 @@
      ],
      "firstSeen": "2026-12-16",
      "isNew": true
+    },
+    {
+     "id": "d444d3e0ed1b4afa",
+     "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+     "source": "雷峰网",
+     "region": "CN",
+     "url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-16T05:57:00.000Z",
+     "topics": [
+      "产品与应用",
+      "算力与基建"
+     ],
+     "entities": [
+      "Meta",
+      "Apple",
+      "NVIDIA",
+      "DeepSeek"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
+     "id": "a5d4a271008f8111",
+     "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8241887.html",
+     "importance": 92,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-16T09:55:16.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
+     ],
+     "entities": [
+      "DeepSeek",
+      "Hugging Face"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
     }
    ]
   },
@@ -341,7 +338,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/oracle-refund-13b-canceling-chinalinked-contracts",
-     "importance": 94,
+     "importance": 90,
      "difficulty": "进阶",
      "publishedAt": "2026-12-16T07:35:29.000Z",
      "topics": [
@@ -355,12 +352,31 @@
      "isNew": true
     },
     {
+     "id": "174ab1f427667b3a",
+     "title": "STMicroelectronics inks multibillion AWS laser chip deal",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/stmicroelectronics-inks-multibillion-aws-laser-chip-deal",
+     "importance": 84,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-16T09:52:48.000Z",
+     "topics": [
+      "算力与基建",
+      "资本与市场"
+     ],
+     "entities": [
+      "Amazon"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
+    {
      "id": "a1f84560b7cea4ea",
      "title": "Google is helping developers build better in-app ad experiences",
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/google-helping-developers-build-inapp-ad-experiences",
-     "importance": 87,
+     "importance": 83,
      "difficulty": "入门",
      "publishedAt": "2026-12-16T06:00:35.000Z",
      "topics": [
@@ -370,22 +386,6 @@
      "entities": [
       "Google"
      ],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
-     "id": "c1792ab7cc7d25b5",
-     "title": "Oyo parent Prism’s $360m IPO fully subscribes on final day",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/oyo-parent-prisms-360m-ipo-fully-subscribes-final-day",
-     "importance": 86,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-16T07:17:37.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
      "firstSeen": "2026-12-16",
      "isNew": true
     }
@@ -436,17 +436,16 @@
      "isNew": true
     },
     {
-     "id": "8f76d8ee70907b2a",
-     "title": "ACME drives outcome-led AI adoption and cybersecurity transformation",
+     "id": "f0575e859ebc0e35",
+     "title": "Citrix builds secure foundations for agentic enterprise",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/features/acme-drives-outcome-led-ai-adoption-and-cybersecurity-transformation/",
+     "url": "https://www.tahawultech.com/features/citrix-builds-secure-foundations-for-agentic-enterprise/",
      "importance": 72,
      "difficulty": "入门",
-     "publishedAt": "2026-12-16T11:48:24.000Z",
+     "publishedAt": "2026-12-16T11:59:53.000Z",
      "topics": [
-      "产品与应用",
-      "产业与生态"
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2026-12-16",
@@ -513,14 +512,14 @@
    "count": 24,
    "top": [
     {
-     "id": "86834c67cdbaaa4f",
-     "title": "Swiss-based Terra Quantum readies for $3.5bn US IPO in 2027",
-     "source": "Silicon Republic",
+     "id": "e360579135d9e391",
+     "title": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/business/swiss-based-terra-quantum-readies-for-3-5bn-us-ipo-in-2027",
-     "importance": 80,
+     "url": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+     "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-16T08:59:47.000Z",
+     "publishedAt": "2026-12-16T14:25:09.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -529,33 +528,35 @@
      "isNew": true
     },
     {
-     "id": "10712e2e69fdc6e3",
-     "title": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires",
-     "source": "Sifted",
+     "id": "62f45df3eeb5d7a1",
+     "title": "WSJ: Databricks raises €4bn at $236bn valuation",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/the-2027-burn-list/",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-16T10:40:07.000Z",
+     "url": "https://www.siliconrepublic.com/business/wsj-databricks-raises-e4bn-at-236bn-valuation",
+     "importance": 80,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-16T15:12:54.000Z",
      "topics": [
-      "模型与能力"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-16",
      "isNew": true
     },
     {
-     "id": "3725d4d22c4c72e5",
-     "title": "The DeepMind ethos reshaping London's tech scene",
-     "source": "Sifted",
+     "id": "b10e4924a1350756",
+     "title": "Nvidia reportedly halts more AI chip sales to China",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
-     "importance": 68,
+     "url": "https://www.siliconrepublic.com/business/nvidia-reportedly-halts-more-ai-chip-sales-to-china",
+     "importance": 79,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-16T05:00:37.000Z",
-     "topics": [],
+     "publishedAt": "2026-12-16T12:06:35.000Z",
+     "topics": [
+      "算力与基建"
+     ],
      "entities": [
-      "DeepMind"
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-16",
      "isNew": true
@@ -569,6 +570,28 @@
    "flag": "🌎",
    "count": 24,
    "top": [
+    {
+     "id": "f6ace7e5532075e2",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "source": "The Verge AI",
+     "region": "NA",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "importance": 91,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-16T13:13:06.000Z",
+     "topics": [
+      "政策与治理",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta"
+     ],
+     "firstSeen": "2026-12-16",
+     "isNew": true
+    },
     {
      "id": "fb2b3b4b007e1c01",
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -588,39 +611,19 @@
      "isNew": true
     },
     {
-     "id": "d09000e78a541a17",
-     "title": "Muse AI now has a Windows app",
-     "source": "The Verge AI",
-     "region": "NA",
-     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "importance": 83,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-15T18:46:25.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "Microsoft",
-      "Meta"
-     ],
-     "firstSeen": "2026-12-16",
-     "isNew": true
-    },
-    {
-     "id": "0aeafc9b7bd64cb4",
-     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "id": "3139f3704465c64c",
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
      "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "importance": 82,
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "importance": 87,
      "difficulty": "入门",
-     "publishedAt": "2026-12-15T23:35:00.000Z",
+     "publishedAt": "2026-12-16T14:00:00.000Z",
      "topics": [
-      "资本与市场",
       "产品与应用"
      ],
      "entities": [
-      "OpenAI"
+      "Adobe"
      ],
      "firstSeen": "2026-12-16",
      "isNew": true
@@ -653,14 +656,14 @@
      "isNew": true
     },
     {
-     "id": "c870fd88711fd003",
-     "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+     "id": "2cbae7db4a807ce0",
+     "title": "Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-     "importance": 89,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-16T07:54:04.000Z",
+     "url": "https://inc42.com/buzz/fibe-ipo-tpg-pockets-%e2%82%b9210-cr-chiratae-fetches-10-1x-returns/",
+     "importance": 86,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-16T13:14:38.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -669,17 +672,16 @@
      "isNew": true
     },
     {
-     "id": "4a95bb3c0512a454",
-     "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+     "id": "c870fd88711fd003",
+     "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+     "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
      "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-16T08:31:46.000Z",
+     "publishedAt": "2026-12-16T07:54:04.000Z",
      "topics": [
-      "资本与市场",
-      "产业与生态"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-16",
@@ -688,5 +690,5 @@
    ]
   }
  ],
- "overview": "12 月 16 日，共从 25 个信息源抓取 405 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 124 条发布于 24 小时内。其中 136 条是此前未出现过的新增内容，另有 20 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」61 条、「资本与市场」50 条。值得优先关注的几条：「豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？」（钛媒体）、「6万家门店之后，蜜雪冰城5亿元押注AI」（钛媒体）、「具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能」（雷峰网）。"
+ "overview": "12 月 16 日，共从 25 个信息源抓取 406 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 123 条发布于 24 小时内。其中 138 条是此前未出现过的新增内容，另有 18 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」56 条、「资本与市场」50 条。值得优先关注的几条：「具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能」（雷峰网）、「太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机」（雷峰网）、「梁文锋憋了两个月，用1214重新划定DeepSeek关键点」（钛媒体）。"
 }
