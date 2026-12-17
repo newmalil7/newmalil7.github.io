@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T06:43:16.118Z",
+ "generatedAt": "2026-12-17T10:52:18.345Z",
  "mode": "rule",
  "counts": {
   "crawled": 405,
   "published": 157,
-  "newCount": 100,
-  "repeatCount": 57,
+  "newCount": 114,
+  "repeatCount": 43,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -28,12 +28,12 @@
   "monthPrecision": 16,
   "undated": 0,
   "staleDropped": 31,
-  "newestAt": "2026-12-17T15:28:48.000Z"
+  "newestAt": "2026-12-17T18:23:59.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 66
+   "n": 64
   },
   {
    "name": "资本与市场",
@@ -41,15 +41,15 @@
   },
   {
    "name": "模型与能力",
-   "n": 21
-  },
-  {
-   "name": "算力与基建",
-   "n": 19
+   "n": 23
   },
   {
    "name": "产业与生态",
    "n": 16
+  },
+  {
+   "name": "算力与基建",
+   "n": 15
   },
   {
    "name": "政策与治理",
@@ -59,34 +59,34 @@
  "entities": [
   {
    "name": "Google",
-   "n": 15
+   "n": 16
   },
   {
    "name": "Anthropic",
    "n": 11
   },
   {
-   "name": "OpenAI",
-   "n": 10
-  },
-  {
    "name": "NVIDIA",
    "n": 9
   },
   {
-   "name": "Meta",
-   "n": 6
+   "name": "OpenAI",
+   "n": 9
   },
   {
-   "name": "腾讯",
+   "name": "Meta",
+   "n": 7
+  },
+  {
+   "name": "Apple",
    "n": 5
   },
   {
    "name": "阿里巴巴",
-   "n": 3
+   "n": 4
   },
   {
-   "name": "DeepMind",
+   "name": "腾讯",
    "n": 3
   }
  ],
@@ -97,7 +97,7 @@
    "source": "Tech in Asia",
    "region": "SEA",
    "url": "https://www.techinasia.com/news/tencent-alibaba-eye-us-data-centers-for-nvidia-computing-power",
-   "importance": 99,
+   "importance": 96,
    "difficulty": "进阶",
    "publishedAt": "2026-12-17T02:23:12.000Z",
    "topics": [
@@ -117,7 +117,7 @@
    "source": "Tech in Asia",
    "region": "SEA",
    "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
-   "importance": 99,
+   "importance": 96,
    "difficulty": "进阶",
    "publishedAt": "2026-12-17T01:24:28.000Z",
    "topics": [
@@ -150,6 +150,27 @@
     "Anthropic",
     "Google",
     "Meta"
+   ],
+   "firstSeen": "2026-12-17",
+   "isNew": true
+  },
+  {
+   "id": "83d5fa358141f382",
+   "title": "月薪13.5万！AI科学家微信被抢疯了",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8244507.html",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-17T09:40:30.000Z",
+   "topics": [
+    "模型与能力",
+    "产业与生态"
+   ],
+   "entities": [
+    "NVIDIA",
+    "DeepSeek",
+    "宇树科技"
    ],
    "firstSeen": "2026-12-17",
    "isNew": true
@@ -194,25 +215,6 @@
    "isNew": true
   },
   {
-   "id": "dc9b0596f693ffa5",
-   "title": "OpenAI faces bank pushback on bigger credit line before IPO",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/openai-faces-bank-pushback-bigger-credit-line-ipo",
-   "importance": 94,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-17T00:46:45.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [
-    "OpenAI",
-    "CoreWeave"
-   ],
-   "firstSeen": "2026-12-17",
-   "isNew": true
-  },
-  {
    "id": "e7c2efd28a1026f8",
    "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
    "source": "爱范儿",
@@ -235,21 +237,20 @@
    "isNew": true
   },
   {
-   "id": "1a583701748c5ded",
-   "title": "智源GEO携手深蓝智库",
+   "id": "a833b5becfb44367",
+   "title": "从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8244253.html",
-   "importance": 92,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-17T03:44:11.000Z",
+   "url": "https://www.tmtpost.com/8244443.html",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-17T06:28:12.000Z",
    "topics": [
-    "模型与能力",
+    "算力与基建",
     "产品与应用"
    ],
    "entities": [
-    "腾讯",
-    "DeepSeek"
+    "NVIDIA"
    ],
    "firstSeen": "2026-12-17",
    "isNew": true
@@ -263,6 +264,27 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
+    {
+     "id": "83d5fa358141f382",
+     "title": "月薪13.5万！AI科学家微信被抢疯了",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8244507.html",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-17T09:40:30.000Z",
+     "topics": [
+      "模型与能力",
+      "产业与生态"
+     ],
+     "entities": [
+      "NVIDIA",
+      "DeepSeek",
+      "宇树科技"
+     ],
+     "firstSeen": "2026-12-17",
+     "isNew": true
+    },
     {
      "id": "ea3ef291acf21d9e",
      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
@@ -304,26 +326,6 @@
      ],
      "firstSeen": "2026-12-17",
      "isNew": true
-    },
-    {
-     "id": "1a583701748c5ded",
-     "title": "智源GEO携手深蓝智库",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8244253.html",
-     "importance": 92,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-17T03:44:11.000Z",
-     "topics": [
-      "模型与能力",
-      "产品与应用"
-     ],
-     "entities": [
-      "腾讯",
-      "DeepSeek"
-     ],
-     "firstSeen": "2026-12-17",
-     "isNew": true
     }
    ]
   },
@@ -340,7 +342,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/tencent-alibaba-eye-us-data-centers-for-nvidia-computing-power",
-     "importance": 99,
+     "importance": 96,
      "difficulty": "进阶",
      "publishedAt": "2026-12-17T02:23:12.000Z",
      "topics": [
@@ -360,7 +362,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
-     "importance": 99,
+     "importance": 96,
      "difficulty": "进阶",
      "publishedAt": "2026-12-17T01:24:28.000Z",
      "topics": [
@@ -407,14 +409,32 @@
    "count": 24,
    "top": [
     {
-     "id": "a0eadb6a7de5169e",
-     "title": "The UAE’s next AI imperative is decision sovereignty",
+     "id": "940b80f52b84b3d6",
+     "title": "Nexthink advances autonomous IT with AI-powered employee experiences",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/features/the-uaes-next-ai-imperative-is-decision-sovereignty/",
-     "importance": 72,
+     "url": "https://www.tahawultech.com/features/nexthink-advances-autonomous-it-with-ai-powered-employee-experiences/",
+     "importance": 82,
      "difficulty": "入门",
-     "publishedAt": "2026-12-17T06:35:33.000Z",
+     "publishedAt": "2026-12-17T09:01:58.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Meta"
+     ],
+     "firstSeen": "2026-12-17",
+     "isNew": true
+    },
+    {
+     "id": "ca52ab567c7bfd74",
+     "title": "Dell Technologies – Supporting the change-makers",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/features/dell-technologies-supporting-the-change-makers/",
+     "importance": 76,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-17T08:22:00.000Z",
      "topics": [
       "产品与应用",
       "政策与治理"
@@ -424,36 +444,20 @@
      "isNew": true
     },
     {
-     "id": "57aa03e5364280c3",
-     "title": "Codebase Technologies secures $5 million to accelerate AI adoption in banking",
-     "source": "Wamda",
+     "id": "7dd019d67f8358d0",
+     "title": "Tenable’s exposure management blocks the attack path",
+     "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/codebase-technologies-secures-5-million-accelerate-ai-adoption-banking",
-     "importance": 61,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "url": "https://www.tahawultech.com/features/tenables-exposure-management-blocks-the-attack-path/",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-17T10:40:49.000Z",
      "topics": [
-      "算力与基建"
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2026-12-17",
      "isNew": true
-    },
-    {
-     "id": "dfaabe4bdc288d2b",
-     "title": "Axis raises $34.5 million Series A to scale its digital financial services",
-     "source": "Wamda",
-     "region": "ME",
-     "url": "https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services",
-     "importance": 56,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-16",
-     "isNew": false
     }
    ]
   },
@@ -465,12 +469,28 @@
    "count": 13,
    "top": [
     {
+     "id": "0d7f909a96f83db4",
+     "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+     "importance": 62,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-17T18:23:59.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-16",
+     "isNew": false
+    },
+    {
      "id": "d91aa780143fcca8",
      "title": "[테크 디코드 ①] 월드모델 이해하기… AI는 현실 세계의 변화를 어떻게 예측하나",
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ed%85%8c%ed%81%ac-%eb%94%94%ec%bd%94%eb%93%9c-%e2%91%a0-%ec%9b%94%eb%93%9c%eb%aa%a8%eb%8d%b8-%ec%9d%b4%ed%95%b4%ed%95%98%ea%b8%b0-ai%eb%8a%94-%ed%98%84%ec%8b%a4-%ec%84%b8%ea%b3%84%ec%9d%98/",
-     "importance": 66,
+     "importance": 62,
      "difficulty": "进阶",
      "publishedAt": "2026-12-17T02:25:49.000Z",
      "topics": [],
@@ -484,27 +504,13 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%eb%82%9c%ec%9e%84-%ec%8b%9c%ec%88%a0-%ed%8c%8c%ea%b3%a0%eb%93%9c%eb%8a%94-ai-%ec%9e%90%eb%8f%99%ed%99%94-%ed%9a%a8%ea%b3%bc%eb%8a%94-%eb%ac%bc%ec%9d%8c%ed%91%9c/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-16T21:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-17",
      "isNew": true
-    },
-    {
-     "id": "6f6fccc38e7e423e",
-     "title": "\"공격자는 AI 무기·방어자는 재래식...제2 LG엔솔 사태 막아야\"",
-     "source": "AI타임스",
-     "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218560",
-     "importance": 50,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-17T15:28:48.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-16",
-     "isNew": false
     }
    ]
   },
@@ -548,17 +554,17 @@
      "isNew": true
     },
     {
-     "id": "0aa80c572822db15",
-     "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
-     "source": "Sifted",
+     "id": "85a92149e3f571fe",
+     "title": "The Leaders’ Room: LinkedIn’s Cara O’Leary on human leadership in an AI era",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+     "url": "https://www.siliconrepublic.com/business/the-leaders-room-linkedins-cara-oleary-on-human-leadership-in-an-ai-era",
      "importance": 72,
      "difficulty": "入门",
-     "publishedAt": "2026-12-16T15:53:23.000Z",
+     "publishedAt": "2026-12-17T09:00:49.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
+      "产品与应用",
+      "产业与生态"
      ],
      "entities": [],
      "firstSeen": "2026-12-17",
@@ -573,24 +579,6 @@
    "flag": "🌎",
    "count": 24,
    "top": [
-    {
-     "id": "2da4023f29cef8d1",
-     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-     "source": "TechCrunch AI",
-     "region": "NA",
-     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "importance": 91,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-17T01:09:22.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [
-      "Meta"
-     ],
-     "firstSeen": "2026-12-17",
-     "isNew": true
-    },
     {
      "id": "d05c30324b63dc5d",
      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -611,21 +599,36 @@
      "isNew": true
     },
     {
-     "id": "90e158949a06c8b4",
-     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "id": "2da4023f29cef8d1",
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
      "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-     "importance": 90,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-16T20:48:54.000Z",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-17T01:09:22.000Z",
      "topics": [
-      "政策与治理"
+      "产品与应用"
      ],
      "entities": [
-      "Anthropic",
-      "Google"
+      "Meta"
      ],
+     "firstSeen": "2026-12-17",
+     "isNew": true
+    },
+    {
+     "id": "5bf5a47699bd801a",
+     "title": "These 10 charts show what changed in AI in 2026",
+     "source": "MIT Technology Review",
+     "region": "NA",
+     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-17T09:40:09.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
      "firstSeen": "2026-12-17",
      "isNew": true
     }
@@ -658,32 +661,34 @@
      "isNew": true
     },
     {
-     "id": "85ad5858ca66155a",
-     "title": "Kwality Wall’s To Pick Up 63.7% Stake In Go Zero At ₹600 Cr Valuation",
-     "source": "Inc42",
+     "id": "6549fbf7ed3ad77a",
+     "title": "Meta Will Limit US Teens to 2 Hours a Day on Instagram and Facebook",
+     "source": "Techloy",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/",
-     "importance": 81,
+     "url": "https://www.techloy.com/instagram-facebook-teen-time-limit/",
+     "importance": 78,
      "difficulty": "入门",
-     "publishedAt": "2026-12-16T21:22:30.000Z",
+     "publishedAt": "2026-12-17T10:41:00.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用"
      ],
-     "entities": [],
+     "entities": [
+      "Meta"
+     ],
      "firstSeen": "2026-12-17",
      "isNew": true
     },
     {
-     "id": "d597f05b8b7227b3",
-     "title": "FincFriends raises Rs 393 Cr in debt",
+     "id": "8509552947bef05c",
+     "title": "Strings, screens, startups: how this festival in Goa is a platform for creativity",
      "source": "YourStory",
      "region": "OTHER",
-     "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt",
-     "importance": 72,
+     "url": "https://yourstory.com/2026/12/serendipity-arts-festival-creativity-goa-photography",
+     "importance": 76,
      "difficulty": "入门",
-     "publishedAt": "2026-12-17T06:36:23.000Z",
+     "publishedAt": "2026-12-17T06:57:09.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2026-12-17",
@@ -692,5 +697,5 @@
    ]
   }
  ],
- "overview": "12 月 17 日，共从 25 个信息源抓取 405 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 121 条发布于 24 小时内。其中 100 条是此前未出现过的新增内容，另有 57 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」66 条、「资本与市场」43 条。值得优先关注的几条：「训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决」（InfoQ 中国）、「早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键」（爱范儿）、「智源GEO携手深蓝智库」（钛媒体）。"
+ "overview": "12 月 17 日，共从 25 个信息源抓取 405 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 121 条发布于 24 小时内。其中 114 条是此前未出现过的新增内容，另有 43 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」64 条、「资本与市场」43 条。值得优先关注的几条：「月薪13.5万！AI科学家微信被抢疯了」（钛媒体）、「训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决」（InfoQ 中国）、「早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键」（爱范儿）。"
 }
