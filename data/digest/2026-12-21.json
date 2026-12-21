@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T06:31:20.547Z",
+ "generatedAt": "2026-12-21T11:39:24.065Z",
  "mode": "rule",
  "counts": {
   "crawled": 410,
   "published": 156,
-  "newCount": 80,
-  "repeatCount": 76,
+  "newCount": 99,
+  "repeatCount": 57,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,56 +22,60 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 82,
-  "withinFresh": 116,
+  "within24h": 96,
+  "withinFresh": 117,
   "freshHours": 72,
   "monthPrecision": 20,
   "undated": 0,
   "staleDropped": 26,
-  "newestAt": "2026-12-21T15:06:51.000Z"
+  "newestAt": "2026-12-21T18:36:38.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 41
+   "n": 43
   },
   {
    "name": "资本与市场",
-   "n": 40
-  },
-  {
-   "name": "产业与生态",
-   "n": 25
+   "n": 38
   },
   {
    "name": "模型与能力",
-   "n": 19
+   "n": 24
   },
   {
-   "name": "政策与治理",
-   "n": 17
+   "name": "产业与生态",
+   "n": 23
   },
   {
    "name": "算力与基建",
    "n": 15
+  },
+  {
+   "name": "政策与治理",
+   "n": 14
   }
  ],
  "entities": [
   {
    "name": "OpenAI",
-   "n": 17
+   "n": 15
   },
   {
    "name": "Anthropic",
-   "n": 11
+   "n": 10
   },
   {
    "name": "Google",
-   "n": 8
+   "n": 10
   },
   {
    "name": "NVIDIA",
-   "n": 6
+   "n": 7
+  },
+  {
+   "name": "腾讯",
+   "n": 4
   },
   {
    "name": "Meta",
@@ -79,27 +83,129 @@
   },
   {
    "name": "阿里巴巴",
-   "n": 4
+   "n": 3
   },
   {
-   "name": "三星",
-   "n": 4
-  },
-  {
-   "name": "华为",
-   "n": 4
+   "name": "字节跳动",
+   "n": 3
   }
  ],
  "topOverall": [
   {
-   "id": "bc66bdad245f864f",
-   "title": "通用大模型吞噬一切，这次轮到世界模型了",
+   "id": "8d7aab5bf7c796e9",
+   "title": "The Best AI Models of 2026 for Coding, Writing, Video and More",
+   "source": "Techloy",
+   "region": "OTHER",
+   "url": "https://www.techloy.com/the-best-ai-models-of-2026/",
+   "importance": 99,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "topics": [
+    "模型与能力"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "firstSeen": "2026-12-21",
+   "isNew": true
+  },
+  {
+   "id": "d8fd393065cfb467",
+   "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8247606.html",
+   "url": "https://www.tmtpost.com/8247588.html",
+   "importance": 99,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-21T10:27:41.000Z",
+   "topics": [
+    "模型与能力",
+    "产品与应用"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "腾讯",
+    "月之暗面",
+    "MiniMax"
+   ],
+   "firstSeen": "2026-12-21",
+   "isNew": true
+  },
+  {
+   "id": "9c0301e5dd9506b9",
+   "title": "低价大模型，正在吃掉批量任务市场",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8247605.html",
    "importance": 99,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-21T02:44:37.000Z",
+   "publishedAt": "2026-12-21T10:27:11.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "OpenAI",
+    "NVIDIA",
+    "华为",
+    "DeepSeek"
+   ],
+   "firstSeen": "2026-12-21",
+   "isNew": true
+  },
+  {
+   "id": "2b06a65fff0f7ba2",
+   "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+   "importance": 96,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-21T08:40:00.000Z",
+   "topics": [
+    "产品与应用",
+    "产业与生态"
+   ],
+   "entities": [
+    "腾讯",
+    "百度"
+   ],
+   "firstSeen": "2026-12-21",
+   "isNew": true
+  },
+  {
+   "id": "d4bc3dafee625519",
+   "title": "2027，中国互联网巨头集体二次创业",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8247882.html",
+   "importance": 95,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-21T10:18:32.000Z",
+   "topics": [
+    "产品与应用",
+    "产业与生态"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "腾讯",
+    "字节跳动",
+    "百度"
+   ],
+   "firstSeen": "2026-12-21",
+   "isNew": true
+  },
+  {
+   "id": "292d6e68288f281a",
+   "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8248224.html",
+   "importance": 91,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-21T10:49:41.000Z",
    "topics": [
     "模型与能力",
     "算力与基建"
@@ -107,8 +213,8 @@
    "entities": [
     "OpenAI",
     "Anthropic",
-    "Meta",
-    "AMD"
+    "Google",
+    "DeepMind"
    ],
    "firstSeen": "2026-12-21",
    "isNew": true
@@ -119,7 +225,7 @@
    "source": "爱范儿",
    "region": "CN",
    "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 95,
+   "importance": 91,
    "difficulty": "进阶",
    "publishedAt": "2026-12-21T00:39:48.000Z",
    "topics": [
@@ -136,114 +242,17 @@
    "isNew": true
   },
   {
-   "id": "370913e873c44d36",
-   "title": "视频模型，还没有安全区",
+   "id": "58a440bf85e72660",
+   "title": "模型是概率性、工厂要确定性，工业AI不能只靠“会说话”的模型",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8247577.html",
-   "importance": 94,
+   "url": "https://www.tmtpost.com/8247725.html",
+   "importance": 88,
    "difficulty": "入门",
-   "publishedAt": "2026-12-21T02:45:56.000Z",
-   "topics": [
-    "资本与市场",
-    "产品与应用"
-   ],
-   "entities": [
-    "阿里巴巴",
-    "字节跳动",
-    "生数科技"
-   ],
-   "firstSeen": "2026-12-21",
-   "isNew": true
-  },
-  {
-   "id": "91d8e19ca08a50d7",
-   "title": "曝OpenAI正开发语音唤醒功能",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/newsflashes/4121572440674566?f=rss",
-   "importance": 92,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-21T06:00:17.000Z",
-   "topics": [
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "三星"
-   ],
-   "firstSeen": "2026-12-21",
-   "isNew": true
-  },
-  {
-   "id": "1fb97500a0b5b70c",
-   "title": "年末视频模型大战：资本加码三呆、LibTV，围攻字节Seedance？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8247592.html",
-   "importance": 92,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-21T02:51:00.000Z",
+   "publishedAt": "2026-12-21T08:26:55.000Z",
    "topics": [
     "产品与应用",
     "模型与能力"
-   ],
-   "entities": [
-    "阿里巴巴",
-    "字节跳动"
-   ],
-   "firstSeen": "2026-12-21",
-   "isNew": true
-  },
-  {
-   "id": "a7583467b2eb6dc4",
-   "title": "拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/p/4120781099257859?f=rss",
-   "importance": 87,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-21T01:35:18.000Z",
-   "topics": [
-    "产品与应用",
-    "算力与基建"
-   ],
-   "entities": [
-    "阿里巴巴"
-   ],
-   "firstSeen": "2026-12-21",
-   "isNew": true
-  },
-  {
-   "id": "2d649852e193f883",
-   "title": "谷歌和OpenAI，抢的是还没读的那封邮件",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8247716.html",
-   "importance": 86,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-21T03:50:29.000Z",
-   "topics": [
-    "模型与能力",
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "firstSeen": "2026-12-21",
-   "isNew": true
-  },
-  {
-   "id": "a2de39658239541b",
-   "title": "让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势",
-   "source": "InfoQ 中国",
-   "region": "CN",
-   "url": "https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz?utm_source=rss&utm_medium=article",
-   "importance": 85,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-21T12:09:20.000Z",
-   "topics": [
-    "产品与应用"
    ],
    "entities": [],
    "firstSeen": "2026-12-21",
@@ -259,66 +268,65 @@
    "count": 24,
    "top": [
     {
-     "id": "bc66bdad245f864f",
-     "title": "通用大模型吞噬一切，这次轮到世界模型了",
+     "id": "d8fd393065cfb467",
+     "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8247606.html",
+     "url": "https://www.tmtpost.com/8247588.html",
+     "importance": 99,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T10:27:41.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
+     ],
+     "entities": [
+      "阿里巴巴",
+      "腾讯",
+      "月之暗面",
+      "MiniMax"
+     ],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
+    {
+     "id": "9c0301e5dd9506b9",
+     "title": "低价大模型，正在吃掉批量任务市场",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8247605.html",
      "importance": 99,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-21T02:44:37.000Z",
+     "publishedAt": "2026-12-21T10:27:11.000Z",
      "topics": [
       "模型与能力",
       "算力与基建"
      ],
      "entities": [
       "OpenAI",
-      "Anthropic",
-      "Meta",
-      "AMD"
+      "NVIDIA",
+      "华为",
+      "DeepSeek"
      ],
      "firstSeen": "2026-12-21",
      "isNew": true
     },
     {
-     "id": "bf05c714db3ded36",
-     "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
-     "source": "爱范儿",
+     "id": "2b06a65fff0f7ba2",
+     "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+     "source": "雷峰网",
      "region": "CN",
-     "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
-     "importance": 95,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T00:39:48.000Z",
-     "topics": [
-      "模型与能力",
-      "资本与市场"
-     ],
-     "entities": [
-      "OpenAI",
-      "Anthropic",
-      "Google",
-      "DeepMind"
-     ],
-     "firstSeen": "2026-12-21",
-     "isNew": true
-    },
-    {
-     "id": "370913e873c44d36",
-     "title": "视频模型，还没有安全区",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8247577.html",
-     "importance": 94,
+     "url": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+     "importance": 96,
      "difficulty": "入门",
-     "publishedAt": "2026-12-21T02:45:56.000Z",
+     "publishedAt": "2026-12-21T08:40:00.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
+      "产品与应用",
+      "产业与生态"
      ],
      "entities": [
-      "阿里巴巴",
-      "字节跳动",
-      "生数科技"
+      "腾讯",
+      "百度"
      ],
      "firstSeen": "2026-12-21",
      "isNew": true
@@ -333,12 +341,44 @@
    "count": 24,
    "top": [
     {
+     "id": "7d90af67335a246f",
+     "title": "Mapping the dominant players in Israel’s AI field",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/visual-story/mapping-dominant-players-israels-ai-field",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
+    {
+     "id": "d4550db7c94d3252",
+     "title": "These are the most active investors in India’s startups",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/active-investors-indias-startups",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T09:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
+    {
      "id": "ca4fa15ff02cac83",
      "title": "Malaysia’s U Mobile, Tencent Cloud host enterprise AI hackathon",
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/malaysias-mobile-tencent-cloud-host-enterprise-ai-hackathon",
-     "importance": 84,
+     "importance": 80,
      "difficulty": "进阶",
      "publishedAt": "2026-12-21T05:30:35.000Z",
      "topics": [
@@ -346,43 +386,6 @@
      ],
      "entities": [
       "腾讯"
-     ],
-     "firstSeen": "2026-12-21",
-     "isNew": true
-    },
-    {
-     "id": "8c8c00e5fd0037d4",
-     "title": "Nvidia chip smuggling spurs Senate bill on China exports",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/nvidia-chip-smuggling-spurs-senate-bill-china-exports",
-     "importance": 84,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T02:48:55.000Z",
-     "topics": [
-      "算力与基建"
-     ],
-     "entities": [
-      "NVIDIA"
-     ],
-     "firstSeen": "2026-12-21",
-     "isNew": true
-    },
-    {
-     "id": "e3e1503648e079c3",
-     "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
-     "importance": 84,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T02:20:21.000Z",
-     "topics": [
-      "产品与应用",
-      "政策与治理"
-     ],
-     "entities": [
-      "OpenAI"
      ],
      "firstSeen": "2026-12-21",
      "isNew": true
@@ -396,6 +399,22 @@
    "flag": "🕌",
    "count": 24,
    "top": [
+    {
+     "id": "7601eb13206a15bf",
+     "title": "Germany’s Partex.AI acquires Jordanian healthtech Altibbi",
+     "source": "Wamda",
+     "region": "ME",
+     "url": "https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi",
+     "importance": 68,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
     {
      "id": "1e0d8de3b7fab3c8",
      "title": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending",
@@ -427,23 +446,6 @@
      "entities": [],
      "firstSeen": "2026-12-20",
      "isNew": false
-    },
-    {
-     "id": "de49a9674b63ab94",
-     "title": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
-     "source": "Wamda",
-     "region": "ME",
-     "url": "https://www.wamda.com/2026/12/saudi-deeptech-hazenai-raises-series-a-funding-led-impact46",
-     "importance": 56,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
-     "topics": [
-      "资本与市场",
-      "政策与治理"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-20",
-     "isNew": false
     }
    ]
   },
@@ -460,7 +462,7 @@
      "source": "AINOW",
      "region": "JPKR",
      "url": "https://ainow.ai/2026/12/21/278714/?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%259b%25a2%25e8%2581%25b7%25e9%2598%25b2%25e6%25ad%25a2ai%25e3%2581%25ae%25e6%25b4%25bb%25e7%2594%25a8%25e6%25b3%2595%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e4%25ba%2588%25e5%2585%2586%25e6%25a4%259c%25e7%259f%25a5%25e3%2581%25ae%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2583%25bb%25e3%2583%2584",
-     "importance": 78,
+     "importance": 74,
      "difficulty": "进阶",
      "publishedAt": "2026-12-21T00:52:50.000Z",
      "topics": [
@@ -476,7 +478,7 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%eb%b4%87%ec%9d%b4-%ec%a0%90%eb%a0%b9%ed%95%9c-%ec%9d%b8%ed%84%b0%eb%84%b7%ed%81%b4%eb%9d%bc%ec%9a%b0%eb%93%9c%ed%94%8c%eb%a0%88%ec%96%b4%ea%b0%80-%ed%8f%ac%ec%b0%a9%ed%95%9c-2026%eb%85%84/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-20T21:00:00.000Z",
      "topics": [],
@@ -485,14 +487,14 @@
      "isNew": true
     },
     {
-     "id": "38e38e90db23c57e",
-     "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서에 국내 기업 유일 등재",
+     "id": "448fe41d2c3a0cee",
+     "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218706",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
      "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-21T15:06:51.000Z",
+     "publishedAt": "2026-12-21T18:36:38.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-20",
@@ -508,46 +510,52 @@
    "count": 24,
    "top": [
     {
-     "id": "4bf476a249d78973",
-     "title": "European tech policy in 2027: What to expect",
-     "source": "Sifted",
+     "id": "e46d7c44cb37ef86",
+     "title": "UK photonic quantum company Orca raises £32m Series B",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/european-tech-policy-2027/",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T05:00:48.000Z",
+     "url": "https://www.siliconrepublic.com/start-ups/uk-photonic-quantum-company-orca-raises-32m-series-b-data-centres-ai-london",
+     "importance": 80,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T09:18:35.000Z",
      "topics": [
-      "政策与治理"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-21",
      "isNew": true
     },
     {
-     "id": "f41cd5687c1054cd",
-     "title": "These European scaleups haven’t raised since 2021-22. What are their 2027 plans?",
-     "source": "Sifted",
+     "id": "3cc2d5b7d00dc55c",
+     "title": "Cork’s LegitFit raises €2.6m to deepen UK growth and push into US",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T05:00:38.000Z",
-     "topics": [],
+     "url": "https://www.siliconrepublic.com/start-ups/corks-legitfit-raises-e2-6m-to-deepen-uk-growth-and-push-into-us",
+     "importance": 76,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T08:34:19.000Z",
+     "topics": [
+      "资本与市场"
+     ],
      "entities": [],
      "firstSeen": "2026-12-21",
      "isNew": true
     },
     {
-     "id": "fc61a7b369f92a04",
-     "title": "The real Hope for Britain? Its thriving tech sector",
-     "source": "Sifted",
+     "id": "03bbddf1bac60a10",
+     "title": "OpenAI halts experiment after AI ignores tasks to create a ‘daughter’",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/",
-     "importance": 66,
+     "url": "https://www.siliconrepublic.com/business/openai-halts-experiment-after-ai-ignores-tasks-to-create-a-daughter",
+     "importance": 75,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-21T05:00:15.000Z",
-     "topics": [],
-     "entities": [],
+     "publishedAt": "2026-12-21T08:40:24.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "OpenAI"
+     ],
      "firstSeen": "2026-12-21",
      "isNew": true
     }
@@ -561,12 +569,28 @@
    "count": 24,
    "top": [
     {
+     "id": "1043b19a39350c8d",
+     "title": "The six worst technologies of 2026",
+     "source": "MIT Technology Review",
+     "region": "NA",
+     "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-21T10:00:00.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
+    {
      "id": "ec5f7ac558bfbc57",
      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
      "source": "The Verge AI",
      "region": "NA",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-     "importance": 81,
+     "importance": 77,
      "difficulty": "进阶",
      "publishedAt": "2026-12-21T02:03:04.000Z",
      "topics": [
@@ -585,32 +609,13 @@
      "source": "TechCrunch AI",
      "region": "NA",
      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-     "importance": 81,
+     "importance": 77,
      "difficulty": "入门",
      "publishedAt": "2026-12-21T01:00:00.000Z",
      "topics": [
       "产品与应用"
      ],
      "entities": [],
-     "firstSeen": "2026-12-21",
-     "isNew": true
-    },
-    {
-     "id": "563fec29653f1b9f",
-     "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
-     "source": "SiliconANGLE",
-     "region": "NA",
-     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
-     "importance": 75,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-20T22:31:08.000Z",
-     "topics": [
-      "政策与治理",
-      "算力与基建"
-     ],
-     "entities": [
-      "NVIDIA"
-     ],
      "firstSeen": "2026-12-21",
      "isNew": true
     }
@@ -624,51 +629,52 @@
    "count": 24,
    "top": [
     {
-     "id": "7f5d287a29c30226",
-     "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
+     "id": "8d7aab5bf7c796e9",
+     "title": "The Best AI Models of 2026 for Coding, Writing, Video and More",
+     "source": "Techloy",
+     "region": "OTHER",
+     "url": "https://www.techloy.com/the-best-ai-models-of-2026/",
+     "importance": 99,
+     "difficulty": "高级",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Google"
+     ],
+     "firstSeen": "2026-12-21",
+     "isNew": true
+    },
+    {
+     "id": "9c089bc1c0952e19",
+     "title": "IPO-Bound Battery Smart Posts ₹280.1 Cr Loss In FY26, Revenue Rises 33% YoY",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
-     "importance": 82,
+     "url": "https://inc42.com/buzz/ipo-bound-battery-smart-posts-%e2%82%b9280-1-cr-loss-in-fy26-revenue-rises-33-yoy/",
+     "importance": 86,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-21T06:06:19.000Z",
+     "publishedAt": "2026-12-21T07:39:30.000Z",
      "topics": [
-      "产业与生态",
-      "模型与能力"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-21",
      "isNew": true
     },
     {
-     "id": "62e91f3c43ae7c88",
-     "title": "Own your intelligence: Nvidia’s Megh Makwana on why developers should build on open models",
-     "source": "YourStory",
+     "id": "dab73066a3962138",
+     "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+     "source": "Inc42",
      "region": "OTHER",
-     "url": "https://yourstory.com/2026/12/nvidia-open-source-ai-models-developers-devsparks-delhi",
-     "importance": 79,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-21T02:45:00.000Z",
-     "topics": [
-      "算力与基建"
-     ],
-     "entities": [
-      "NVIDIA"
-     ],
-     "firstSeen": "2026-12-21",
-     "isNew": true
-    },
-    {
-     "id": "3a4006c44194eda9",
-     "title": "SA government clears the way for Southern Launch Port Lincoln rocket site",
-     "source": "Startup Daily",
-     "region": "OTHER",
-     "url": "https://www.startupdaily.net/topic/space/sa-government-clears-the-way-for-southern-launch-port-lincoln-rocket-site/",
-     "importance": 72,
+     "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
+     "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-21T03:25:23.000Z",
+     "publishedAt": "2026-12-21T10:15:47.000Z",
      "topics": [
-      "产品与应用"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-21",
@@ -677,5 +683,5 @@
    ]
   }
  ],
- "overview": "12 月 21 日，共从 25 个信息源抓取 410 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 82 条发布于 24 小时内。其中 80 条是此前未出现过的新增内容，另有 76 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」41 条、「资本与市场」40 条。值得优先关注的几条：「通用大模型吞噬一切，这次轮到世界模型了」（钛媒体）、「早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼」（爱范儿）、「视频模型，还没有安全区」（钛媒体）。"
+ "overview": "12 月 21 日，共从 25 个信息源抓取 410 条 AI 产业动态，其中 156 条进入当日精选，覆盖 7 个区域。其中有 96 条发布于 24 小时内。其中 99 条是此前未出现过的新增内容，另有 57 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」43 条、「资本与市场」38 条。值得优先关注的几条：「Kimi K3退场、Flash接棒，月之暗面的新取舍？」（钛媒体）、「低价大模型，正在吃掉批量任务市场」（钛媒体）、「百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一」（雷峰网）。"
 }
