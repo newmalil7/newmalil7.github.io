@@ -1,65 +1,65 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T07:08:28.743Z",
+ "generatedAt": "2026-12-22T11:16:28.853Z",
  "mode": "rule",
  "counts": {
-  "crawled": 375,
-  "published": 153,
-  "newCount": 104,
-  "repeatCount": 49,
+  "crawled": 448,
+  "published": 157,
+  "newCount": 135,
+  "repeatCount": 22,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
-   "ME": 20,
+   "ME": 24,
    "JPKR": 13,
    "EU": 24,
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 23,
+  "sourceOk": 26,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 114,
-  "withinFresh": 121,
+  "within24h": 133,
+  "withinFresh": 141,
   "freshHours": 72,
-  "monthPrecision": 20,
+  "monthPrecision": 9,
   "undated": 0,
-  "staleDropped": 23,
-  "newestAt": "2026-12-22T15:37:49.000Z"
+  "staleDropped": 24,
+  "newestAt": "2026-12-22T18:08:06.000Z"
  },
  "themes": [
   {
-   "name": "产品与应用",
-   "n": 48
+   "name": "资本与市场",
+   "n": 51
   },
   {
-   "name": "资本与市场",
+   "name": "产品与应用",
    "n": 42
   },
   {
-   "name": "模型与能力",
-   "n": 32
+   "name": "产业与生态",
+   "n": 31
   },
   {
-   "name": "产业与生态",
-   "n": 21
+   "name": "模型与能力",
+   "n": 31
   },
   {
    "name": "政策与治理",
-   "n": 12
+   "n": 13
   },
   {
    "name": "算力与基建",
-   "n": 11
+   "n": 8
   }
  ],
  "entities": [
   {
    "name": "OpenAI",
-   "n": 14
+   "n": 13
   },
   {
    "name": "Anthropic",
@@ -67,27 +67,27 @@
   },
   {
    "name": "Amazon",
-   "n": 8
+   "n": 6
   },
   {
    "name": "NVIDIA",
-   "n": 6
+   "n": 4
+  },
+  {
+   "name": "Meta",
+   "n": 4
   },
   {
    "name": "Google",
-   "n": 6
+   "n": 4
   },
   {
-   "name": "月之暗面",
+   "name": "AMD",
    "n": 3
   },
   {
-   "name": "Microsoft",
+   "name": "阿里巴巴",
    "n": 3
-  },
-  {
-   "name": "DeepSeek",
-   "n": 2
   }
  ],
  "topOverall": [
@@ -114,6 +114,26 @@
    "isNew": true
   },
   {
+   "id": "11b62c74bcd9369d",
+   "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 97,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-22T10:01:37.000Z",
+   "topics": [
+    "模型与能力",
+    "产业与生态"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "firstSeen": "2026-12-22",
+   "isNew": true
+  },
+  {
    "id": "a655b0846c2d1eab",
    "title": "SK hynix to test AI memory on Nvidia, AMD chips in America",
    "source": "Tech in Asia",
@@ -129,6 +149,64 @@
     "NVIDIA",
     "AMD",
     "SK 海力士"
+   ],
+   "firstSeen": "2026-12-22",
+   "isNew": true
+  },
+  {
+   "id": "066a14ee5a386f12",
+   "title": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8248911.html",
+   "importance": 95,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-22T10:40:07.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "AMD"
+   ],
+   "firstSeen": "2026-12-22",
+   "isNew": true
+  },
+  {
+   "id": "1630cc6eddcd210b",
+   "title": "SAP enters exclusive talks to acquire French enterprise planning company Pigment",
+   "source": "Tech.eu",
+   "region": "EU",
+   "url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/",
+   "importance": 95,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-22T09:51:29.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [
+    "SAP"
+   ],
+   "firstSeen": "2026-12-22",
+   "isNew": true
+  },
+  {
+   "id": "0be2913eba11afb8",
+   "title": "DeepSeek model tops US startup’s AI cyberattack benchmark",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/deepseek-model-tops-startups-ai-cyberattack-benchmark",
+   "importance": 94,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-22T09:09:00.000Z",
+   "topics": [
+    "模型与能力"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "DeepSeek"
    ],
    "firstSeen": "2026-12-22",
    "isNew": true
@@ -156,92 +234,17 @@
    "isNew": true
   },
   {
-   "id": "b24f8357b78ad3b4",
-   "title": "Anthropic tightens Claude rules on unauthorized AI actions",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/anthropic-tightens-claude-rules-unauthorized-ai-actions",
-   "importance": 90,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-22T01:25:47.000Z",
-   "topics": [
-    "模型与能力",
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "firstSeen": "2026-12-22",
-   "isNew": true
-  },
-  {
-   "id": "b0e9182a72638332",
-   "title": "OpenAI rolls out GPT-6.2 Cyber to selected customers",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/news/openai-rolls-gpt62-cyber-selected-customers",
-   "importance": 90,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-22T01:25:17.000Z",
-   "topics": [
-    "模型与能力",
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "Amazon"
-   ],
-   "firstSeen": "2026-12-22",
-   "isNew": true
-  },
-  {
-   "id": "e6cd6da147634c50",
-   "title": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/newsflashes/4123031919530246?f=rss",
-   "importance": 88,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-22T06:44:57.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2026-12-22",
-   "isNew": true
-  },
-  {
-   "id": "9733efb07e354cd5",
-   "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
-   "importance": 88,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-22T04:32:41.000Z",
-   "topics": [
-    "资本与市场",
-    "产业与生态"
-   ],
-   "entities": [
-    "Amazon"
-   ],
-   "firstSeen": "2026-12-22",
-   "isNew": true
-  },
-  {
-   "id": "473e395741fd88a8",
-   "title": "LibTV的“危险游戏”",
+   "id": "ec6722da3f1b07e6",
+   "title": "2026，AI视频模型生死变奏",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8248835.html",
-   "importance": 88,
+   "url": "https://www.tmtpost.com/8248940.html",
+   "importance": 92,
    "difficulty": "入门",
-   "publishedAt": "2026-12-22T02:19:57.000Z",
+   "publishedAt": "2026-12-22T10:40:06.000Z",
    "topics": [
-    "模型与能力",
-    "产品与应用"
+    "产品与应用",
+    "模型与能力"
    ],
    "entities": [
     "阿里巴巴",
@@ -282,40 +285,43 @@
      "isNew": true
     },
     {
-     "id": "91204a22322baeb5",
-     "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
-     "source": "36氪",
+     "id": "11b62c74bcd9369d",
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "source": "爱范儿",
      "region": "CN",
-     "url": "https://36kr.com/p/4122647347581192?f=rss",
-     "importance": 94,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-22T00:14:03.000Z",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+     "importance": 97,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-22T10:01:37.000Z",
      "topics": [
-      "产品与应用",
-      "模型与能力"
+      "模型与能力",
+      "产业与生态"
      ],
      "entities": [
-      "Anthropic",
-      "NVIDIA",
-      "台积电",
-      "DeepSeek"
+      "OpenAI",
+      "Anthropic"
      ],
      "firstSeen": "2026-12-22",
      "isNew": true
     },
     {
-     "id": "e6cd6da147634c50",
-     "title": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准",
-     "source": "36氪",
+     "id": "066a14ee5a386f12",
+     "title": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://36kr.com/newsflashes/4123031919530246?f=rss",
-     "importance": 88,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-22T06:44:57.000Z",
+     "url": "https://www.tmtpost.com/8248911.html",
+     "importance": 95,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-22T10:40:07.000Z",
      "topics": [
-      "资本与市场"
+      "模型与能力",
+      "算力与基建"
      ],
-     "entities": [],
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "AMD"
+     ],
      "firstSeen": "2026-12-22",
      "isNew": true
     }
@@ -349,41 +355,38 @@
      "isNew": true
     },
     {
-     "id": "b24f8357b78ad3b4",
-     "title": "Anthropic tightens Claude rules on unauthorized AI actions",
+     "id": "0be2913eba11afb8",
+     "title": "DeepSeek model tops US startup’s AI cyberattack benchmark",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/anthropic-tightens-claude-rules-unauthorized-ai-actions",
-     "importance": 90,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-22T01:25:47.000Z",
+     "url": "https://www.techinasia.com/news/deepseek-model-tops-startups-ai-cyberattack-benchmark",
+     "importance": 94,
+     "difficulty": "高级",
+     "publishedAt": "2026-12-22T09:09:00.000Z",
      "topics": [
-      "模型与能力",
-      "产品与应用"
+      "模型与能力"
      ],
      "entities": [
-      "OpenAI",
-      "Anthropic"
+      "阿里巴巴",
+      "DeepSeek"
      ],
      "firstSeen": "2026-12-22",
      "isNew": true
     },
     {
-     "id": "b0e9182a72638332",
-     "title": "OpenAI rolls out GPT-6.2 Cyber to selected customers",
+     "id": "e3f7bda380250681",
+     "title": "Meta’s WhatsApp AI rival block faces India antitrust review",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/openai-rolls-gpt62-cyber-selected-customers",
-     "importance": 90,
+     "url": "https://www.techinasia.com/news/metas-whatsapp-ai-rival-block-faces-india-antitrust-review",
+     "importance": 84,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-22T01:25:17.000Z",
+     "publishedAt": "2026-12-22T09:45:19.000Z",
      "topics": [
-      "模型与能力",
       "产品与应用"
      ],
      "entities": [
-      "OpenAI",
-      "Amazon"
+      "Meta"
      ],
      "firstSeen": "2026-12-22",
      "isNew": true
@@ -395,56 +398,56 @@
    "name": "中东",
    "short": "中东",
    "flag": "🕌",
-   "count": 20,
+   "count": 24,
    "top": [
     {
-     "id": "1e0d8de3b7fab3c8",
-     "title": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending",
-     "source": "Wamda",
+     "id": "b4ee92e0233d228f",
+     "title": "Abu Dhabi launches new $500m hedge fund",
+     "source": "Arabian Business",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending",
-     "importance": 56,
+     "url": "https://www.arabianbusiness.com/finance/abu-dhabi-launches-new-500m-hedge-fund",
+     "importance": 72,
      "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "publishedAt": "2026-12-22T10:22:55.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用"
      ],
      "entities": [],
-     "firstSeen": "2026-12-21",
-     "isNew": false
+     "firstSeen": "2026-12-22",
+     "isNew": true
     },
     {
-     "id": "dfaabe4bdc288d2b",
-     "title": "Axis raises $34.5 million Series A to scale its digital financial services",
-     "source": "Wamda",
+     "id": "6f2d7db1262628d8",
+     "title": "Beauty Brief: December",
+     "source": "Arabian Business",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services",
-     "importance": 56,
+     "url": "https://www.arabianbusiness.com/t-magazine/beauty/festive-beauty-picks",
+     "importance": 68,
      "difficulty": "入门",
-     "publishedAt": "2026-12-01T12:00:00.000Z",
+     "publishedAt": "2026-12-22T03:34:16.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用"
      ],
      "entities": [],
-     "firstSeen": "2026-12-21",
-     "isNew": false
+     "firstSeen": "2026-12-22",
+     "isNew": true
     },
     {
-     "id": "de49a9674b63ab94",
-     "title": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+     "id": "7f6a0d47f46c1333",
+     "title": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
      "source": "Wamda",
      "region": "ME",
-     "url": "https://www.wamda.com/2026/12/saudi-deeptech-hazenai-raises-series-a-funding-led-impact46",
-     "importance": 56,
+     "url": "https://www.wamda.com/2026/12/saudi-foodtech-spice-raises-10-million-jordan-expansion-sight",
+     "importance": 68,
      "difficulty": "入门",
      "publishedAt": "2026-12-01T12:00:00.000Z",
      "topics": [
       "资本与市场",
-      "政策与治理"
+      "产品与应用"
      ],
      "entities": [],
-     "firstSeen": "2026-12-21",
-     "isNew": false
+     "firstSeen": "2026-12-22",
+     "isNew": true
     }
    ]
   },
@@ -491,7 +494,7 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/10%ea%b0%9c%ec%9d%98-%ea%b7%b8%eb%9e%98%ed%94%84%eb%a1%9c-%eb%8f%8c%ec%95%84%eb%b3%b8-2026%eb%85%84-ai%ec%9d%98-%eb%b3%80%ed%99%94/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-21T21:00:00.000Z",
      "topics": [],
@@ -509,46 +512,57 @@
    "count": 24,
    "top": [
     {
-     "id": "41b3db74c8e97488",
-     "title": "UCC’s Jens Walter on why fibre is key to preventing chronic diseases",
-     "source": "Silicon Republic",
+     "id": "1630cc6eddcd210b",
+     "title": "SAP enters exclusive talks to acquire French enterprise planning company Pigment",
+     "source": "Tech.eu",
      "region": "EU",
-     "url": "https://www.siliconrepublic.com/innovation/uccs-jens-walter-on-why-fibre-is-key-to-preventing-chronic-diseases",
-     "importance": 69,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-22T07:00:47.000Z",
+     "url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/",
+     "importance": 95,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-22T09:51:29.000Z",
      "topics": [
-      "产业与生态"
+      "资本与市场"
+     ],
+     "entities": [
+      "SAP"
+     ],
+     "firstSeen": "2026-12-22",
+     "isNew": true
+    },
+    {
+     "id": "7430ad8d6b714625",
+     "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
+     "source": "Tech.eu",
+     "region": "EU",
+     "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-22T08:00:00.000Z",
+     "topics": [
+      "资本与市场",
+      "政策与治理"
      ],
      "entities": [],
      "firstSeen": "2026-12-22",
      "isNew": true
     },
     {
-     "id": "42a9ac0edcf63d55",
-     "title": "15 people in European tech who mattered in 2026",
-     "source": "Sifted",
+     "id": "b7d640951b15d52f",
+     "title": "Reuters: Intel to rival Nvidia as it wins major Chinese AI chip commitments",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://sifted.eu/articles/people-who-mattered-2026/",
-     "importance": 66,
+     "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments",
+     "importance": 81,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-22T05:00:48.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-22",
-     "isNew": true
-    },
-    {
-     "id": "475bce29985cd1d7",
-     "title": "17 AI manufacturing startups to watch, according to VCs",
-     "source": "Sifted",
-     "region": "EU",
-     "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-22T05:00:42.000Z",
-     "topics": [],
-     "entities": [],
+     "publishedAt": "2026-12-22T09:24:36.000Z",
+     "topics": [
+      "算力与基建",
+      "政策与治理"
+     ],
+     "entities": [
+      "NVIDIA",
+      "Intel"
+     ],
      "firstSeen": "2026-12-22",
      "isNew": true
     }
@@ -583,39 +597,35 @@
      "isNew": true
     },
     {
-     "id": "b4246626f886b48f",
-     "title": "Agent harness developer Earendil raises $25M in seed funding",
-     "source": "SiliconANGLE",
+     "id": "9f501c4758826a5a",
+     "title": "AI in science: 5 existential questions, answered",
+     "source": "MIT Technology Review",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
-     "importance": 82,
+     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "importance": 85,
      "difficulty": "入门",
-     "publishedAt": "2026-12-22T01:52:46.000Z",
+     "publishedAt": "2026-12-22T10:00:00.000Z",
      "topics": [
-      "资本与市场",
-      "产品与应用"
+      "产品与应用",
+      "产业与生态"
      ],
-     "entities": [
-      "Cohere"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-22",
      "isNew": true
     },
     {
-     "id": "05ec4468b14e861f",
-     "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
-     "source": "SiliconANGLE",
+     "id": "c6838ce5e6e8d0bf",
+     "title": "MIT Technology Review’s most popular stories of 2026",
+     "source": "MIT Technology Review",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
-     "importance": 82,
+     "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+     "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2026-12-22T01:44:02.000Z",
+     "publishedAt": "2026-12-22T10:00:00.000Z",
      "topics": [
       "产品与应用"
      ],
-     "entities": [
-      "Meta"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-22",
      "isNew": true
     }
@@ -629,12 +639,45 @@
    "count": 24,
    "top": [
     {
+     "id": "c3f6900ee5a79d47",
+     "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-22T06:42:21.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-22",
+     "isNew": true
+    },
+    {
+     "id": "0c16fcd0a7dcffd4",
+     "title": "Razorpay’s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/features/razorpays-pre-ipo-year-when-ai-became-the-other-side-of-the-payments-giant/",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-22T06:31:27.000Z",
+     "topics": [
+      "资本与市场",
+      "模型与能力"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-22",
+     "isNew": true
+    },
+    {
      "id": "9733efb07e354cd5",
      "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
-     "importance": 88,
+     "importance": 84,
      "difficulty": "进阶",
      "publishedAt": "2026-12-22T04:32:41.000Z",
      "topics": [
@@ -646,41 +689,9 @@
      ],
      "firstSeen": "2026-12-22",
      "isNew": true
-    },
-    {
-     "id": "6257ef464892d727",
-     "title": "KKR, Accel, A91: Inside The Biggest Startup IPO Paydays Of 2026",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/features/kkr-accel-a91-inside-the-biggest-startup-ipo-paydays-of-2026/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-22T04:30:22.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-22",
-     "isNew": true
-    },
-    {
-     "id": "2c3234e46eab40ac",
-     "title": "Travelstack Q2 Profit Falls 84% To ₹5.8 Cr On Tax Base Effect, Revenue Rises 26% YoY",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/travelstack-q2-profit-falls-84-to-%e2%82%b95-8-cr-on-tax-base-effect-revenue-rises-26-yoy/",
-     "importance": 78,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-22T06:08:52.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-22",
-     "isNew": true
     }
    ]
   }
  ],
- "overview": "12 月 22 日，共从 23 个信息源抓取 375 条 AI 产业动态，其中 153 条进入当日精选，覆盖 7 个区域。其中有 114 条发布于 24 小时内。其中 104 条是此前未出现过的新增内容，另有 49 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」48 条、「资本与市场」42 条。值得优先关注的几条：「早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队」（爱范儿）、「8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究」（36氪）、「传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准」（36氪）。"
+ "overview": "12 月 22 日，共从 26 个信息源抓取 448 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 133 条发布于 24 小时内。其中 135 条是此前未出现过的新增内容，另有 22 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」51 条、「产品与应用」42 条。值得优先关注的几条：「早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队」（爱范儿）、「实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了」（爱范儿）、「OpenAI最强新模型不向公众开放，除非你付上亿美元」（钛媒体）。"
 }
