@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T06:51:50.062Z",
+ "generatedAt": "2026-12-24T11:18:06.990Z",
  "mode": "rule",
  "counts": {
-  "crawled": 412,
+  "crawled": 411,
   "published": 157,
-  "newCount": 101,
-  "repeatCount": 56,
+  "newCount": 113,
+  "repeatCount": 44,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,75 +22,96 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 115,
-  "withinFresh": 136,
+  "within24h": 112,
+  "withinFresh": 137,
   "freshHours": 72,
-  "monthPrecision": 16,
+  "monthPrecision": 15,
   "undated": 0,
   "staleDropped": 25,
-  "newestAt": "2026-12-24T14:52:01.000Z"
+  "newestAt": "2026-12-24T17:50:00.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 51
+   "n": 47
   },
   {
    "name": "资本与市场",
-   "n": 42
+   "n": 40
   },
   {
    "name": "产业与生态",
-   "n": 26
-  },
-  {
-   "name": "模型与能力",
-   "n": 19
+   "n": 30
   },
   {
    "name": "算力与基建",
-   "n": 19
+   "n": 22
   },
   {
    "name": "政策与治理",
-   "n": 15
+   "n": 17
+  },
+  {
+   "name": "模型与能力",
+   "n": 16
   }
  ],
  "entities": [
   {
-   "name": "Anthropic",
-   "n": 12
-  },
-  {
-   "name": "OpenAI",
+   "name": "NVIDIA",
    "n": 11
   },
   {
-   "name": "NVIDIA",
+   "name": "OpenAI",
+   "n": 10
+  },
+  {
+   "name": "Anthropic",
    "n": 9
   },
   {
    "name": "Meta",
-   "n": 3
+   "n": 2
   },
   {
    "name": "三星",
-   "n": 3
-  },
-  {
-   "name": "阿里巴巴",
-   "n": 3
+   "n": 2
   },
   {
    "name": "腾讯",
-   "n": 3
+   "n": 2
   },
   {
-   "name": "字节跳动",
+   "name": "Mistral AI",
    "n": 2
+  },
+  {
+   "name": "Hugging Face",
+   "n": 1
   }
  ],
  "topOverall": [
+  {
+   "id": "0282ef1997c9a191",
+   "title": "复盘600篇HF热榜论文：Agent是2026唯一真神？",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html",
+   "importance": 99,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-24T08:29:00.000Z",
+   "topics": [
+    "产业与生态",
+    "产品与应用"
+   ],
+   "entities": [
+    "OpenAI",
+    "Hugging Face",
+    "Physical Intelligence"
+   ],
+   "firstSeen": "2026-12-24",
+   "isNew": true
+  },
   {
    "id": "fa1ce31c602a99c6",
    "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
@@ -135,102 +156,74 @@
    "isNew": true
   },
   {
-   "id": "8690c2ea4e9f7b97",
-   "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+   "id": "76d574c1a9652f11",
+   "title": "面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8251632.html",
+   "importance": 89,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-24T10:15:26.000Z",
+   "topics": [
+    "模型与能力",
+    "算力与基建"
+   ],
+   "entities": [
+    "OpenAI",
+    "面壁智能"
+   ],
+   "firstSeen": "2026-12-24",
+   "isNew": true
+  },
+  {
+   "id": "2fbee26f89973438",
+   "title": "Thailand’s Finnomena raises $38.7m in IPO, shares fall 6%",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/thailands-finnomena-raises-38-7m-in-ipo-shares-fall-6",
+   "importance": 89,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-24T09:32:06.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-24",
+   "isNew": true
+  },
+  {
+   "id": "f765fb68b71a20cc",
+   "title": "独家丨智加科技研发L2级智驾轻卡，可应用城区道路",
    "source": "雷峰网",
    "region": "CN",
-   "url": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
-   "importance": 94,
-   "difficulty": "高级",
-   "publishedAt": "2026-12-23T09:26:00.000Z",
+   "url": "https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html",
+   "importance": 88,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-24T06:43:00.000Z",
    "topics": [
-    "模型与能力",
-    "产品与应用"
+    "产品与应用",
+    "产业与生态"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-24",
+   "isNew": true
+  },
+  {
+   "id": "aff886ed72cc978b",
+   "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+   "source": "雷峰网",
+   "region": "CN",
+   "url": "https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html",
+   "importance": 88,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-24T06:34:00.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
    ],
    "entities": [
-    "阿里巴巴",
-    "腾讯",
-    "字节跳动",
+    "NVIDIA",
     "百度"
-   ],
-   "firstSeen": "2026-12-24",
-   "isNew": true
-  },
-  {
-   "id": "201e8c88fae078ad",
-   "title": "AI进入“会员制”，模型公司开始挑选新一代赢家",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8251461.html",
-   "importance": 93,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-24T02:43:29.000Z",
-   "topics": [
-    "模型与能力",
-    "产品与应用"
-   ],
-   "entities": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "firstSeen": "2026-12-24",
-   "isNew": true
-  },
-  {
-   "id": "9d68f5237f940706",
-   "title": "特努斯千万别急着把Siri做成超级App",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8249594.html",
-   "importance": 91,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-24T02:12:51.000Z",
-   "topics": [
-    "产品与应用",
-    "模型与能力"
-   ],
-   "entities": [
-    "OpenAI"
-   ],
-   "firstSeen": "2026-12-24",
-   "isNew": true
-  },
-  {
-   "id": "07bdb71cf60e8158",
-   "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 89,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-24T04:00:46.000Z",
-   "topics": [
-    "算力与基建",
-    "模型与能力"
-   ],
-   "entities": [
-    "OpenAI",
-    "NVIDIA"
-   ],
-   "firstSeen": "2026-12-24",
-   "isNew": true
-  },
-  {
-   "id": "00d2fd5b289ab15b",
-   "title": "OpenAI越强，宇树的路可能越对",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8251235.html",
-   "importance": 89,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-24T02:14:05.000Z",
-   "topics": [
-    "产品与应用",
-    "模型与能力"
-   ],
-   "entities": [
-    "OpenAI",
-    "宇树科技"
    ],
    "firstSeen": "2026-12-24",
    "isNew": true
@@ -263,6 +256,27 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
+    {
+     "id": "0282ef1997c9a191",
+     "title": "复盘600篇HF热榜论文：Agent是2026唯一真神？",
+     "source": "雷峰网",
+     "region": "CN",
+     "url": "https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html",
+     "importance": 99,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-24T08:29:00.000Z",
+     "topics": [
+      "产业与生态",
+      "产品与应用"
+     ],
+     "entities": [
+      "OpenAI",
+      "Hugging Face",
+      "Physical Intelligence"
+     ],
+     "firstSeen": "2026-12-24",
+     "isNew": true
+    },
     {
      "id": "fa1ce31c602a99c6",
      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
@@ -305,28 +319,6 @@
      ],
      "firstSeen": "2026-12-24",
      "isNew": true
-    },
-    {
-     "id": "8690c2ea4e9f7b97",
-     "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
-     "source": "雷峰网",
-     "region": "CN",
-     "url": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
-     "importance": 94,
-     "difficulty": "高级",
-     "publishedAt": "2026-12-23T09:26:00.000Z",
-     "topics": [
-      "模型与能力",
-      "产品与应用"
-     ],
-     "entities": [
-      "阿里巴巴",
-      "腾讯",
-      "字节跳动",
-      "百度"
-     ],
-     "firstSeen": "2026-12-24",
-     "isNew": true
     }
    ]
   },
@@ -337,6 +329,22 @@
    "flag": "🌏",
    "count": 24,
    "top": [
+    {
+     "id": "2fbee26f89973438",
+     "title": "Thailand’s Finnomena raises $38.7m in IPO, shares fall 6%",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/thailands-finnomena-raises-38-7m-in-ipo-shares-fall-6",
+     "importance": 89,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-24T09:32:06.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-24",
+     "isNew": true
+    },
     {
      "id": "a72344b2535c5a5f",
      "title": "Singapore to charge cloud firm Megaspeed over Nvidia chips",
@@ -374,22 +382,6 @@
      ],
      "firstSeen": "2026-12-24",
      "isNew": true
-    },
-    {
-     "id": "edbace0dc71d13fc",
-     "title": "Japanese deeptech firm Elephantech raises $68.6m in series F",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/japanese-deeptech-firm-elephantech-raises-686m-series",
-     "importance": 85,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-24T01:36:29.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-24",
-     "isNew": true
     }
    ]
   },
@@ -419,35 +411,33 @@
      "isNew": true
     },
     {
-     "id": "ed3333c3cbcb9b9c",
-     "title": "ASBIS accelerates AI infrastructure growth across MENA with VAST Data",
+     "id": "c8b59cef560e3b90",
+     "title": "Submer, Mindware ink partnership to bring AI, HPC data centre infrastructure to channel partners in MEA",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/news/asbis-accelerates-ai-infrastructure-growth-across-mena-with-vast-data/",
-     "importance": 70,
+     "url": "https://www.tahawultech.com/region/uae/submer-mindware-ink-partnership-to-bring-ai-hpc-data-centre-infrastructure-to-channel-partners-in-mea/",
+     "importance": 73,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-23T11:50:18.000Z",
+     "publishedAt": "2026-12-24T08:59:34.000Z",
      "topics": [
-      "算力与基建",
-      "政策与治理"
+      "产业与生态"
      ],
-     "entities": [
-      "VAST Data"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-24",
      "isNew": true
     },
     {
-     "id": "1ed08bc45623ae6c",
-     "title": "MBRIF marks decade of innovation and entrepreneurial impact",
+     "id": "f231569bbe1575fa",
+     "title": "Inspira Enterprise advances AI-powered cybersecurity and governance",
      "source": "TahawulTech",
      "region": "ME",
-     "url": "https://www.tahawultech.com/home-slide/mbrif-marks-decade-of-innovation-and-entrepreneurial-impact/",
-     "importance": 68,
+     "url": "https://www.tahawultech.com/enterprise/inspira-enterprise-advances-ai-powered-cybersecurity-and-governance/",
+     "importance": 72,
      "difficulty": "入门",
-     "publishedAt": "2026-12-24T00:16:40.000Z",
+     "publishedAt": "2026-12-24T09:37:32.000Z",
      "topics": [
-      "资本与市场"
+      "产品与应用",
+      "产业与生态"
      ],
      "entities": [],
      "firstSeen": "2026-12-24",
@@ -463,12 +453,28 @@
    "count": 13,
    "top": [
     {
+     "id": "cd4b7defb7489e5d",
+     "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+     "importance": 62,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-24T17:50:00.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-23",
+     "isNew": false
+    },
+    {
      "id": "ccd917bac421043c",
      "title": "중국이 쥔 희토류 패권에 전 세계가 긴장하는 이유",
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ec%a4%91%ea%b5%ad%ec%9d%b4-%ec%a5%94-%ed%9d%ac%ed%86%a0%eb%a5%98-%ed%8c%a8%ea%b6%8c%ec%97%90-%ec%a0%84-%ec%84%b8%ea%b3%84%ea%b0%80-%ea%b8%b4%ec%9e%a5%ed%95%98%eb%8a%94-%ec%9d%b4%ec%9c%a0/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-23T21:00:00.000Z",
      "topics": [],
@@ -482,27 +488,13 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ec%98%81%ec%83%9d%ec%9d%98-%ea%bf%88-%ea%bc%ad-%ec%95%85%eb%8b%b9%ec%9d%98-%ec%a0%84%ec%9c%a0%eb%ac%bc%ec%9d%bc%ea%b9%8c%ed%95%9c-%eb%b6%80%eb%b6%80%ec%9d%98-%eb%b0%98%ec%a0%84-%ec%8b%a4/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-23T21:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-24",
      "isNew": true
-    },
-    {
-     "id": "de85021497acb158",
-     "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
-     "source": "AI타임스",
-     "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-     "importance": 50,
-     "difficulty": "高级",
-     "publishedAt": "2026-12-24T14:52:01.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-23",
-     "isNew": false
     }
    ]
   },
@@ -514,12 +506,28 @@
    "count": 24,
    "top": [
     {
+     "id": "f5a49a915d768bc4",
+     "title": "Ireland can produce Y Combinator founders, can we keep them?",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/start-ups/ireland-can-produce-y-combinator-founders-can-we-keep-them",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-24T08:00:17.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-24",
+     "isNew": true
+    },
+    {
      "id": "cd8e9a64a102c912",
      "title": "How did Sifted’s predictions for 2026 go?",
      "source": "Sifted",
      "region": "EU",
      "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
-     "importance": 66,
+     "importance": 62,
      "difficulty": "进阶",
      "publishedAt": "2026-12-24T05:00:55.000Z",
      "topics": [],
@@ -533,26 +541,10 @@
      "source": "Sifted",
      "region": "EU",
      "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
-     "importance": 66,
+     "importance": 62,
      "difficulty": "进阶",
      "publishedAt": "2026-12-24T05:00:43.000Z",
      "topics": [],
-     "entities": [],
-     "firstSeen": "2026-12-24",
-     "isNew": true
-    },
-    {
-     "id": "5e33ace725ab8cb1",
-     "title": "Is upskilling existing tech staff key to closing Ireland’s skills gap?",
-     "source": "Silicon Republic",
-     "region": "EU",
-     "url": "https://www.siliconrepublic.com/careers/upskilling-existing-tech-staff-key-closing-irelands-skills-gap-ict",
-     "importance": 60,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-23T13:27:47.000Z",
-     "topics": [
-      "产业与生态"
-     ],
      "entities": [],
      "firstSeen": "2026-12-24",
      "isNew": true
@@ -566,6 +558,25 @@
    "flag": "🌎",
    "count": 24,
    "top": [
+    {
+     "id": "518bff0ff79c3f37",
+     "title": "AI is giving people an extreme case of future shock",
+     "source": "MIT Technology Review",
+     "region": "NA",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-24T10:00:00.000Z",
+     "topics": [
+      "模型与能力",
+      "产品与应用"
+     ],
+     "entities": [
+      "Anthropic"
+     ],
+     "firstSeen": "2026-12-24",
+     "isNew": true
+    },
     {
      "id": "e761d6fcf58bd651",
      "title": "US AI regulations, from principles to (a lack of) actions",
@@ -582,23 +593,6 @@
      "entities": [
       "NVIDIA"
      ],
-     "firstSeen": "2026-12-24",
-     "isNew": true
-    },
-    {
-     "id": "488819e35f37e0a2",
-     "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
-     "source": "SiliconANGLE",
-     "region": "NA",
-     "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
-     "importance": 80,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-24T01:27:59.000Z",
-     "topics": [
-      "资本与市场",
-      "产品与应用"
-     ],
-     "entities": [],
      "firstSeen": "2026-12-24",
      "isNew": true
     },
@@ -662,17 +656,16 @@
      "isNew": true
     },
     {
-     "id": "47a172e6db932dea",
-     "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+     "id": "27cff2bf7bb73f3d",
+     "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+     "url": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
      "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2026-12-24T06:15:24.000Z",
+     "publishedAt": "2026-12-24T10:11:45.000Z",
      "topics": [
-      "产品与应用",
-      "产业与生态"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-24",
@@ -681,5 +674,5 @@
    ]
   }
  ],
- "overview": "12 月 24 日，共从 25 个信息源抓取 412 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 115 条发布于 24 小时内。其中 101 条是此前未出现过的新增内容，另有 56 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」51 条、「资本与市场」42 条。值得优先关注的几条：「从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？」（爱范儿）、「早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」」（爱范儿）、「盘点2026年国产大模型十大进展：月更迭代 加速创新」（雷峰网）。"
+ "overview": "12 月 24 日，共从 25 个信息源抓取 411 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 112 条发布于 24 小时内。其中 113 条是此前未出现过的新增内容，另有 44 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」47 条、「资本与市场」40 条。值得优先关注的几条：「复盘600篇HF热榜论文：Agent是2026唯一真神？」（雷峰网）、「从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？」（爱范儿）、「早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」」（爱范儿）。"
 }
