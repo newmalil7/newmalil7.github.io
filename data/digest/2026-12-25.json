@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T07:09:01.291Z",
+ "generatedAt": "2026-12-25T11:25:36.147Z",
  "mode": "rule",
  "counts": {
-  "crawled": 419,
+  "crawled": 376,
   "published": 159,
-  "newCount": 89,
-  "repeatCount": 70,
+  "newCount": 76,
+  "repeatCount": 83,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -17,154 +17,160 @@
    "NA": 24,
    "OTHER": 24
   },
-  "sourceOk": 26,
+  "sourceOk": 24,
   "sourceTotal": 30,
   "regions": 7
  },
  "freshness": {
-  "within24h": 96,
-  "withinFresh": 143,
+  "within24h": 74,
+  "withinFresh": 126,
   "freshHours": 72,
-  "monthPrecision": 9,
+  "monthPrecision": 20,
   "undated": 0,
-  "staleDropped": 42,
-  "newestAt": "2026-12-25T15:45:53.000Z"
+  "staleDropped": 40,
+  "newestAt": "2026-12-25T19:04:19.000Z"
  },
  "themes": [
   {
    "name": "产品与应用",
-   "n": 46
+   "n": 48
   },
   {
    "name": "资本与市场",
-   "n": 41
+   "n": 38
   },
   {
    "name": "产业与生态",
-   "n": 26
+   "n": 25
   },
   {
    "name": "政策与治理",
+   "n": 19
+  },
+  {
+   "name": "模型与能力",
    "n": 18
   },
   {
    "name": "算力与基建",
-   "n": 15
-  },
-  {
-   "name": "模型与能力",
-   "n": 13
+   "n": 17
   }
  ],
  "entities": [
   {
    "name": "OpenAI",
+   "n": 11
+  },
+  {
+   "name": "Anthropic",
    "n": 8
   },
   {
    "name": "NVIDIA",
-   "n": 7
-  },
-  {
-   "name": "Anthropic",
    "n": 6
   },
   {
-   "name": "Meta",
+   "name": "字节跳动",
    "n": 4
   },
   {
+   "name": "Google",
+   "n": 3
+  },
+  {
    "name": "MiniMax",
-   "n": 2
+   "n": 3
   },
   {
-   "name": "软银",
-   "n": 2
+   "name": "Meta",
+   "n": 3
   },
   {
-   "name": "SAP",
-   "n": 2
-  },
-  {
-   "name": "Mistral AI",
+   "name": "腾讯",
    "n": 2
   }
  ],
  "topOverall": [
   {
-   "id": "36d0ba85585d3e69",
-   "title": "具身大脑之争，中联重科把模型装进挖掘机",
+   "id": "8249099c3cb4a7b5",
+   "title": "压力又一次给到了姚顺雨",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8249409.html",
+   "url": "https://www.tmtpost.com/8253215.html",
    "importance": 99,
-   "difficulty": "高级",
-   "publishedAt": "2026-12-25T02:49:59.000Z",
-   "topics": [
-    "模型与能力",
-    "资本与市场"
-   ],
-   "entities": [
-    "月之暗面",
-    "智谱AI",
-    "MiniMax",
-    "DeepSeek"
-   ],
-   "firstSeen": "2026-12-25",
-   "isNew": true
-  },
-  {
-   "id": "af81d862098188e2",
-   "title": "软银搁置AI数据中心子公司SB Energy上市计划",
-   "source": "36氪",
-   "region": "CN",
-   "url": "https://36kr.com/newsflashes/4127255587002884?f=rss",
-   "importance": 91,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-25T06:21:29.000Z",
+   "publishedAt": "2026-12-25T11:06:55.000Z",
    "topics": [
-    "资本与市场",
-    "算力与基建"
+    "产业与生态",
+    "模型与能力"
    ],
    "entities": [
-    "软银"
+    "Google",
+    "DeepMind",
+    "腾讯",
+    "字节跳动"
    ],
    "firstSeen": "2026-12-25",
    "isNew": true
   },
   {
-   "id": "9a66daef60090b2a",
-   "title": "OpenAI卖起了早鸟票",
+   "id": "69f67f416d7a9a31",
+   "title": "不卷基模的AI公司，凭什么留在牌桌上？",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8252312.html",
-   "importance": 90,
+   "url": "https://www.tmtpost.com/8253063.html",
+   "importance": 99,
    "difficulty": "入门",
-   "publishedAt": "2026-12-25T02:09:20.000Z",
+   "publishedAt": "2026-12-25T10:19:14.000Z",
    "topics": [
     "模型与能力",
     "产品与应用"
    ],
    "entities": [
-    "OpenAI"
+    "OpenAI",
+    "阿里巴巴",
+    "字节跳动",
+    "MiniMax"
    ],
    "firstSeen": "2026-12-25",
    "isNew": true
   },
   {
-   "id": "12a839ae41755218",
-   "title": "AI进车企车间什么能做，什么不能做？",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8252754.html",
-   "importance": 88,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-25T03:15:24.000Z",
+   "id": "3b380b0a074f8ea9",
+   "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+   "source": "Inc42",
+   "region": "OTHER",
+   "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+   "importance": 96,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-25T06:28:57.000Z",
    "topics": [
-    "产品与应用",
-    "产业与生态"
+    "算力与基建"
    ],
-   "entities": [],
+   "entities": [
+    "Google",
+    "Microsoft",
+    "Amazon"
+   ],
+   "firstSeen": "2026-12-25",
+   "isNew": true
+  },
+  {
+   "id": "24de5a32e37d4b59",
+   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "source": "InfoQ 中国",
+   "region": "CN",
+   "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+   "importance": 94,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-25T16:46:57.000Z",
+   "topics": [
+    "模型与能力"
+   ],
+   "entities": [
+    "腾讯",
+    "MiniMax"
+   ],
    "firstSeen": "2026-12-25",
    "isNew": true
   },
@@ -190,52 +196,58 @@
    "isNew": true
   },
   {
-   "id": "009c9c408bc3afda",
-   "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+   "id": "71f29bd938a309dc",
+   "title": "字节的2026：一个豆包，两种生意",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8249723.html",
+   "importance": 86,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-25T09:51:18.000Z",
+   "topics": [
+    "产品与应用",
+    "模型与能力"
+   ],
+   "entities": [
+    "字节跳动"
+   ],
+   "firstSeen": "2026-12-25",
+   "isNew": true
+  },
+  {
+   "id": "33e6962725150cad",
+   "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
    "source": "InfoQ 中国",
    "region": "CN",
-   "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
-   "importance": 86,
+   "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+   "importance": 84,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-25T08:00:00.000Z",
+   "publishedAt": "2026-12-25T16:13:46.000Z",
    "topics": [
-    "产品与应用"
+    "模型与能力"
    ],
-   "entities": [],
+   "entities": [
+    "OpenAI"
+   ],
    "firstSeen": "2026-12-25",
    "isNew": true
   },
   {
-   "id": "078838b04ac3a273",
-   "title": "豪特节能：增收不增利，应收账款激增，亿元级坏账拨备高悬",
+   "id": "986536ab52d2f668",
+   "title": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8249952.html",
-   "importance": 85,
+   "url": "https://www.tmtpost.com/8252894.html",
+   "importance": 83,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-25T02:24:47.000Z",
+   "publishedAt": "2026-12-25T10:20:06.000Z",
    "topics": [
-    "资本与市场",
+    "产品与应用",
     "算力与基建"
    ],
-   "entities": [],
-   "firstSeen": "2026-12-25",
-   "isNew": true
-  },
-  {
-   "id": "3f51cf3a1fb90c54",
-   "title": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8252296.html",
-   "importance": 84,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-25T05:03:00.000Z",
-   "topics": [
-    "资本与市场",
-    "产品与应用"
+   "entities": [
+    "华为"
    ],
-   "entities": [],
    "firstSeen": "2026-12-25",
    "isNew": true
   }
@@ -249,61 +261,64 @@
    "count": 24,
    "top": [
     {
-     "id": "36d0ba85585d3e69",
-     "title": "具身大脑之争，中联重科把模型装进挖掘机",
+     "id": "8249099c3cb4a7b5",
+     "title": "压力又一次给到了姚顺雨",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8249409.html",
+     "url": "https://www.tmtpost.com/8253215.html",
      "importance": 99,
-     "difficulty": "高级",
-     "publishedAt": "2026-12-25T02:49:59.000Z",
-     "topics": [
-      "模型与能力",
-      "资本与市场"
-     ],
-     "entities": [
-      "月之暗面",
-      "智谱AI",
-      "MiniMax",
-      "DeepSeek"
-     ],
-     "firstSeen": "2026-12-25",
-     "isNew": true
-    },
-    {
-     "id": "af81d862098188e2",
-     "title": "软银搁置AI数据中心子公司SB Energy上市计划",
-     "source": "36氪",
-     "region": "CN",
-     "url": "https://36kr.com/newsflashes/4127255587002884?f=rss",
-     "importance": 91,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-25T06:21:29.000Z",
+     "publishedAt": "2026-12-25T11:06:55.000Z",
      "topics": [
-      "资本与市场",
-      "算力与基建"
+      "产业与生态",
+      "模型与能力"
      ],
      "entities": [
-      "软银"
+      "Google",
+      "DeepMind",
+      "腾讯",
+      "字节跳动"
      ],
      "firstSeen": "2026-12-25",
      "isNew": true
     },
     {
-     "id": "9a66daef60090b2a",
-     "title": "OpenAI卖起了早鸟票",
+     "id": "69f67f416d7a9a31",
+     "title": "不卷基模的AI公司，凭什么留在牌桌上？",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8252312.html",
-     "importance": 90,
+     "url": "https://www.tmtpost.com/8253063.html",
+     "importance": 99,
      "difficulty": "入门",
-     "publishedAt": "2026-12-25T02:09:20.000Z",
+     "publishedAt": "2026-12-25T10:19:14.000Z",
      "topics": [
       "模型与能力",
       "产品与应用"
      ],
      "entities": [
-      "OpenAI"
+      "OpenAI",
+      "阿里巴巴",
+      "字节跳动",
+      "MiniMax"
+     ],
+     "firstSeen": "2026-12-25",
+     "isNew": true
+    },
+    {
+     "id": "24de5a32e37d4b59",
+     "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+     "source": "InfoQ 中国",
+     "region": "CN",
+     "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+     "importance": 94,
+     "difficulty": "高级",
+     "publishedAt": "2026-12-25T16:46:57.000Z",
+     "topics": [
+      "模型与能力"
+     ],
+     "entities": [
+      "腾讯",
+      "MiniMax"
      ],
      "firstSeen": "2026-12-25",
      "isNew": true
@@ -317,6 +332,22 @@
    "flag": "🌏",
    "count": 24,
    "top": [
+    {
+     "id": "3eaca870d1de55e6",
+     "title": "These are the most active investors in Korea’s startups",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/active-investors-koreas-startups",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-25T09:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-25",
+     "isNew": true
+    },
     {
      "id": "b16957ca679e4c44",
      "title": "Series SEA: Who’s investing in the region’s health startups?",
@@ -348,22 +379,6 @@
      "entities": [],
      "firstSeen": "2026-12-25",
      "isNew": true
-    },
-    {
-     "id": "2fbee26f89973438",
-     "title": "Thailand’s Finnomena raises $38.7m in IPO, shares fall 6%",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/news/thailands-finnomena-raises-38-7m-in-ipo-shares-fall-6",
-     "importance": 64,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-24T09:32:06.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-24",
-     "isNew": false
     }
    ]
   },
@@ -391,38 +406,36 @@
      "isNew": true
     },
     {
-     "id": "a8ccd05107d54b05",
-     "title": "From fake hotel bookings to hacked Wi-Fi: How to stay cyber-safe while travelling",
-     "source": "Arabian Business",
+     "id": "1e0d8de3b7fab3c8",
+     "title": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending",
+     "source": "Wamda",
      "region": "ME",
-     "url": "https://www.arabianbusiness.com/business/tourism-hospitality/how-to-stay-cyber-safe-while-travelling",
-     "importance": 69,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-25T05:00:00.000Z",
+     "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending",
+     "importance": 56,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-01T12:00:00.000Z",
      "topics": [
-      "政策与治理"
+      "资本与市场"
      ],
      "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
+     "firstSeen": "2026-12-24",
+     "isNew": false
     },
     {
-     "id": "fa0e8208b9d0a304",
-     "title": "US and China extend trade truce for six months to July 2027",
-     "source": "Arabian Business",
+     "id": "dfaabe4bdc288d2b",
+     "title": "Axis raises $34.5 million Series A to scale its digital financial services",
+     "source": "Wamda",
      "region": "ME",
-     "url": "https://www.arabianbusiness.com/abnews/us-and-china-extend-trade-truce-for-six-months-to-july-2027",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-24T09:49:18.000Z",
+     "url": "https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services",
+     "importance": 56,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-01T12:00:00.000Z",
      "topics": [
-      "算力与基建"
+      "资本与市场"
      ],
-     "entities": [
-      "NVIDIA"
-     ],
-     "firstSeen": "2026-12-25",
-     "isNew": true
+     "entities": [],
+     "firstSeen": "2026-12-24",
+     "isNew": false
     }
    ]
   },
@@ -439,7 +452,7 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ec%83%9d%eb%ac%bc%ed%95%99%ec%9e%90%eb%93%a4%ec%9d%b4-ai%ec%9d%98-%eb%b6%80%ec%83%81%ec%97%90-%ec%9c%84%ea%b8%b0%ea%b0%90%ec%9d%84-%eb%8a%90%eb%81%bc%eb%8a%94-%ec%9d%b4%ec%9c%a0/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-24T21:00:00.000Z",
      "topics": [],
@@ -485,52 +498,54 @@
    "count": 24,
    "top": [
     {
-     "id": "d0da85fb18c4b07a",
-     "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
-     "source": "Tech.eu",
+     "id": "543225129b9c33ce",
+     "title": "Quantum Systems hits $11bn valuation with fresh funding",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
-     "importance": 64,
+     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+     "importance": 46,
      "difficulty": "入门",
-     "publishedAt": "2026-12-23T14:49:05.000Z",
+     "publishedAt": "2026-12-22T12:13:47.000Z",
      "topics": [
       "资本与市场"
      ],
      "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
+     "firstSeen": "2026-12-24",
+     "isNew": false
     },
     {
-     "id": "9d79c427d271daa2",
-     "title": "European tech’s biggest stories of 2026, from AI Agents to EU Inc and what comes next",
-     "source": "Tech.eu",
+     "id": "32a7d38bc8cedd77",
+     "title": "All the new European funds launched in 2026",
+     "source": "Sifted",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/",
-     "importance": 61,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-23T12:11:28.000Z",
+     "url": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/",
+     "importance": 42,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-23T05:00:26.000Z",
      "topics": [
       "产品与应用"
      ],
      "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
+     "firstSeen": "2026-12-24",
+     "isNew": false
     },
     {
-     "id": "a64dc09ecb6620a8",
-     "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
-     "source": "Tech.eu",
+     "id": "3274c8ee6b474d69",
+     "title": "France’s Mistral hiring AI researchers to join scientific wing",
+     "source": "Silicon Republic",
      "region": "EU",
-     "url": "https://tech.eu/2026/12/23/the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage/",
-     "importance": 61,
+     "url": "https://www.siliconrepublic.com/innovation/frances-mistral-hiring-ai-researchers-to-join-scientific-wing",
+     "importance": 40,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-23T07:13:01.000Z",
+     "publishedAt": "2026-12-23T08:18:18.000Z",
      "topics": [
       "产业与生态"
      ],
-     "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
+     "entities": [
+      "Mistral AI"
+     ],
+     "firstSeen": "2026-12-24",
+     "isNew": false
     }
    ]
   },
@@ -542,20 +557,18 @@
    "count": 24,
    "top": [
     {
-     "id": "154c3be4fe7a0f14",
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "source": "TechCrunch AI",
+     "id": "bef7fd6655858892",
+     "title": "Tiny trackers are unlocking the lives of insects",
+     "source": "MIT Technology Review",
      "region": "NA",
-     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "importance": 80,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-24T22:32:42.000Z",
+     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-25T10:00:00.000Z",
      "topics": [
       "产品与应用"
      ],
-     "entities": [
-      "OpenAI"
-     ],
+     "entities": [],
      "firstSeen": "2026-12-25",
      "isNew": true
     },
@@ -577,20 +590,19 @@
      "isNew": true
     },
     {
-     "id": "4bd034e26a807807",
-     "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-     "source": "SiliconANGLE",
+     "id": "154c3be4fe7a0f14",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "source": "TechCrunch AI",
      "region": "NA",
-     "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
      "importance": 75,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-25T02:35:08.000Z",
+     "publishedAt": "2026-12-24T22:32:42.000Z",
      "topics": [
-      "模型与能力",
-      "算力与基建"
+      "产品与应用"
      ],
      "entities": [
-      "MiniMax"
+      "OpenAI"
      ],
      "firstSeen": "2026-12-25",
      "isNew": true
@@ -605,12 +617,49 @@
    "count": 24,
    "top": [
     {
+     "id": "3b380b0a074f8ea9",
+     "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+     "importance": 96,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-25T06:28:57.000Z",
+     "topics": [
+      "算力与基建"
+     ],
+     "entities": [
+      "Google",
+      "Microsoft",
+      "Amazon"
+     ],
+     "firstSeen": "2026-12-25",
+     "isNew": true
+    },
+    {
+     "id": "d3ae62e32bc56829",
+     "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+     "source": "YourStory",
+     "region": "OTHER",
+     "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+     "importance": 80,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-25T07:50:39.000Z",
+     "topics": [
+      "资本与市场",
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-25",
+     "isNew": true
+    },
+    {
      "id": "def2cc7f96ce1525",
      "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
-     "importance": 81,
+     "importance": 77,
      "difficulty": "入门",
      "publishedAt": "2026-12-25T02:07:17.000Z",
      "topics": [
@@ -619,42 +668,9 @@
      "entities": [],
      "firstSeen": "2026-12-25",
      "isNew": true
-    },
-    {
-     "id": "8b5dc0643846c857",
-     "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-25T01:17:38.000Z",
-     "topics": [
-      "产品与应用"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
-    },
-    {
-     "id": "ee50c0f002199ac7",
-     "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
-     "importance": 76,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-24T13:51:27.000Z",
-     "topics": [
-      "资本与市场",
-      "产业与生态"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-25",
-     "isNew": true
     }
    ]
   }
  ],
- "overview": "12 月 25 日，共从 26 个信息源抓取 419 条 AI 产业动态，其中 159 条进入当日精选，覆盖 7 个区域。其中有 96 条发布于 24 小时内。其中 89 条是此前未出现过的新增内容，另有 70 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」46 条、「资本与市场」41 条。值得优先关注的几条：「具身大脑之争，中联重科把模型装进挖掘机」（钛媒体）、「软银搁置AI数据中心子公司SB Energy上市计划」（36氪）、「OpenAI卖起了早鸟票」（钛媒体）。"
+ "overview": "12 月 25 日，共从 24 个信息源抓取 376 条 AI 产业动态，其中 159 条进入当日精选，覆盖 7 个区域。其中有 74 条发布于 24 小时内。其中 76 条是此前未出现过的新增内容，另有 83 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」48 条、「资本与市场」38 条。值得优先关注的几条：「压力又一次给到了姚顺雨」（钛媒体）、「不卷基模的AI公司，凭什么留在牌桌上？」（钛媒体）、「腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速」（InfoQ 中国）。"
 }
