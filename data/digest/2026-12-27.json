@@ -1,0 +1,656 @@
+{
+ "schema": "ai-horizon/digest-v1",
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T06:41:18.531Z",
+ "mode": "rule",
+ "counts": {
+  "crawled": 365,
+  "published": 157,
+  "newCount": 52,
+  "repeatCount": 105,
+  "byRegion": {
+   "CN": 24,
+   "SEA": 24,
+   "ME": 24,
+   "JPKR": 13,
+   "EU": 24,
+   "NA": 24,
+   "OTHER": 24
+  },
+  "sourceOk": 24,
+  "sourceTotal": 30,
+  "regions": 7
+ },
+ "freshness": {
+  "within24h": 62,
+  "withinFresh": 107,
+  "freshHours": 72,
+  "monthPrecision": 18,
+  "undated": 0,
+  "staleDropped": 47,
+  "newestAt": "2026-12-27T15:24:14.000Z"
+ },
+ "themes": [
+  {
+   "name": "产品与应用",
+   "n": 42
+  },
+  {
+   "name": "资本与市场",
+   "n": 41
+  },
+  {
+   "name": "算力与基建",
+   "n": 15
+  },
+  {
+   "name": "产业与生态",
+   "n": 14
+  },
+  {
+   "name": "政策与治理",
+   "n": 14
+  },
+  {
+   "name": "模型与能力",
+   "n": 11
+  }
+ ],
+ "entities": [
+  {
+   "name": "Anthropic",
+   "n": 8
+  },
+  {
+   "name": "OpenAI",
+   "n": 7
+  },
+  {
+   "name": "NVIDIA",
+   "n": 5
+  },
+  {
+   "name": "Meta",
+   "n": 3
+  },
+  {
+   "name": "Google",
+   "n": 3
+  },
+  {
+   "name": "SK 海力士",
+   "n": 2
+  },
+  {
+   "name": "华为",
+   "n": 2
+  },
+  {
+   "name": "Microsoft",
+   "n": 2
+  }
+ ],
+ "topOverall": [
+  {
+   "id": "5151a6b372ba4545",
+   "title": "Nvidia’s HBM demand share to fall to 43% in 2027: Omdia",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia",
+   "importance": 99,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T02:51:24.000Z",
+   "topics": [
+    "算力与基建"
+   ],
+   "entities": [
+    "Meta",
+    "NVIDIA",
+    "AMD",
+    "SK 海力士"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "7bc92d9dabc0560f",
+   "title": "Ola’s Financial Troubles Are Coming Full Circle",
+   "source": "Inc42",
+   "region": "OTHER",
+   "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+   "importance": 90,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T01:30:35.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "c15fb649c7f69b06",
+   "title": "孙正义，危如累卵",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8253999.html",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T01:17:53.000Z",
+   "topics": [
+    "资本与市场",
+    "算力与基建"
+   ],
+   "entities": [
+    "软银"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "ebde33ce8dc096b4",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch AI",
+   "region": "NA",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-26T18:25:12.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "8aa786661598654a",
+   "title": "SK hynix to mass-produce HBM4E memory ahead of schedule",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/news/sk-hynix-massproduce-hbm4e-memory-schedule",
+   "importance": 86,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T00:12:25.000Z",
+   "topics": [
+    "算力与基建"
+   ],
+   "entities": [
+    "NVIDIA",
+    "SK 海力士"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "38e9544d1e54f24b",
+   "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+   "source": "InfoQ 中国",
+   "region": "CN",
+   "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+   "importance": 85,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "2acd38a56dbbbd43",
+   "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8254368.html",
+   "importance": 84,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-27T02:39:58.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "58e3de7508519aef",
+   "title": "鸿蒙的第一个 1 亿，属于谁？",
+   "source": "爱范儿",
+   "region": "CN",
+   "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+   "importance": 82,
+   "difficulty": "入门",
+   "publishedAt": "2026-12-27T03:00:43.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "华为"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  }
+ ],
+ "regions": [
+  {
+   "code": "CN",
+   "name": "中国国内",
+   "short": "中国",
+   "flag": "🇨🇳",
+   "count": 24,
+   "top": [
+    {
+     "id": "c15fb649c7f69b06",
+     "title": "孙正义，危如累卵",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8253999.html",
+     "importance": 87,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T01:17:53.000Z",
+     "topics": [
+      "资本与市场",
+      "算力与基建"
+     ],
+     "entities": [
+      "软银"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "38e9544d1e54f24b",
+     "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+     "source": "InfoQ 中国",
+     "region": "CN",
+     "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+     "importance": 85,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-27T11:00:00.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "2acd38a56dbbbd43",
+     "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8254368.html",
+     "importance": 84,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-27T02:39:58.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "SEA",
+   "name": "东南亚",
+   "short": "东南亚",
+   "flag": "🌏",
+   "count": 24,
+   "top": [
+    {
+     "id": "5151a6b372ba4545",
+     "title": "Nvidia’s HBM demand share to fall to 43% in 2027: Omdia",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia",
+     "importance": 99,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T02:51:24.000Z",
+     "topics": [
+      "算力与基建"
+     ],
+     "entities": [
+      "Meta",
+      "NVIDIA",
+      "AMD",
+      "SK 海力士"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "8aa786661598654a",
+     "title": "SK hynix to mass-produce HBM4E memory ahead of schedule",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/sk-hynix-massproduce-hbm4e-memory-schedule",
+     "importance": 86,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T00:12:25.000Z",
+     "topics": [
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA",
+      "SK 海力士"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "32b23297ec07a443",
+     "title": "Coinbase says hackers stole corporate cash, not user funds",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/news/coinbase-hackers-stole-corporate-cash-user-funds",
+     "importance": 66,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T05:48:12.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "ME",
+   "name": "中东",
+   "short": "中东",
+   "flag": "🕌",
+   "count": 24,
+   "top": [
+    {
+     "id": "ea37231128a920e3",
+     "title": "Inception42, Dell Technologies to explore sovereign AI solutions for UAE industrial sector",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/home-slide/inception42-dell-technologies-to-explore-sovereign-ai-solutions-for-uae-industrial-sector/",
+     "importance": 66,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-26T13:03:00.000Z",
+     "topics": [
+      "政策与治理"
+     ],
+     "entities": [
+      "G42"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "9ea66217ff8cba82",
+     "title": "Optro report reveals AI adoption gaps in internal audit ahead of 2027",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/home-slide/optro-report-reveals-ai-adoption-gaps-in-internal-audit-ahead-of-2027/",
+     "importance": 60,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-26T15:31:56.000Z",
+     "topics": [
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "18ef6de9fe3dbdeb",
+     "title": "Digital sovereignty to shape Middle East’s cloud future, says Red Hat’s Burak Borhan",
+     "source": "TahawulTech",
+     "region": "ME",
+     "url": "https://www.tahawultech.com/insight/opinion/digital-sovereignty-shapes-middle-easts-cloud-future-says-red-hats-burak-borhan/",
+     "importance": 60,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-26T10:47:34.000Z",
+     "topics": [
+      "算力与基建",
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "JPKR",
+   "name": "日韩",
+   "short": "日韩",
+   "flag": "🗾",
+   "count": 13,
+   "top": [
+    {
+     "id": "fd2cc70c4387d996",
+     "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
+     "source": "AI타임스",
+     "region": "JPKR",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+     "importance": 50,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T15:24:14.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "955ea650bd6938b4",
+     "title": "생물학자들이 AI의 부상에 위기감을 느끼는 이유",
+     "source": "MIT Technology Review Korea",
+     "region": "JPKR",
+     "url": "https://www.technologyreview.kr/%ec%83%9d%eb%ac%bc%ed%95%99%ec%9e%90%eb%93%a4%ec%9d%b4-ai%ec%9d%98-%eb%b6%80%ec%83%81%ec%97%90-%ec%9c%84%ea%b8%b0%ea%b0%90%ec%9d%84-%eb%8a%90%eb%81%bc%eb%8a%94-%ec%9d%b4%ec%9c%a0/",
+     "importance": 27,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-24T21:00:00.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "f8ac8d49904e70a0",
+     "title": "AIエージェントで文書管理はどう変わる？できることや事例、導入手順を解説",
+     "source": "AINOW",
+     "region": "JPKR",
+     "url": "https://ainow.ai/2026/12/25/278739/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a7%25e6%2596%2587%25e6%259b%25b8%25e7%25ae%25a1%25e7%2590%2586%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593",
+     "importance": 27,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-24T16:19:00.000Z",
+     "topics": [],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "code": "EU",
+   "name": "欧洲",
+   "short": "欧洲",
+   "flag": "🇪🇺",
+   "count": 24,
+   "top": [
+    {
+     "id": "f5a49a915d768bc4",
+     "title": "Ireland can produce Y Combinator founders, can we keep them?",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/start-ups/ireland-can-produce-y-combinator-founders-can-we-keep-them",
+     "importance": 33,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-24T08:00:17.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "543225129b9c33ce",
+     "title": "Quantum Systems hits $11bn valuation with fresh funding",
+     "source": "Sifted",
+     "region": "EU",
+     "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+     "importance": 33,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-22T12:13:47.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "32a7d38bc8cedd77",
+     "title": "All the new European funds launched in 2026",
+     "source": "Sifted",
+     "region": "EU",
+     "url": "https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/",
+     "importance": 29,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-23T05:00:26.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "code": "NA",
+   "name": "北美",
+   "short": "北美",
+   "flag": "🌎",
+   "count": 24,
+   "top": [
+    {
+     "id": "ebde33ce8dc096b4",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "source": "TechCrunch AI",
+     "region": "NA",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "importance": 87,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-26T18:25:12.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "OpenAI",
+      "Anthropic",
+      "Google"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "ded6a87054e61d69",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "source": "TechCrunch AI",
+     "region": "NA",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "importance": 74,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-25T23:25:29.000Z",
+     "topics": [
+      "政策与治理"
+     ],
+     "entities": [
+      "Anthropic",
+      "Google",
+      "DeepMind"
+     ],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "af85f354ccf84207",
+     "title": "Your security budget shouldn’t be set by the people who feel safest",
+     "source": "SiliconANGLE",
+     "region": "NA",
+     "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+     "importance": 63,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-26T16:00:47.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "code": "OTHER",
+   "name": "其他地区",
+   "short": "其他",
+   "flag": "🌐",
+   "count": 24,
+   "top": [
+    {
+     "id": "7bc92d9dabc0560f",
+     "title": "Ola’s Financial Troubles Are Coming Full Circle",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+     "importance": 90,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T01:30:35.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "0dd4587846918b94",
+     "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+     "importance": 78,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T00:47:07.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "538d01c0670ec2d6",
+     "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+     "importance": 72,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-26T17:48:00.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    }
+   ]
+  }
+ ],
+ "overview": "12 月 27 日，共从 24 个信息源抓取 365 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 62 条发布于 24 小时内。其中 52 条是此前未出现过的新增内容，另有 105 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」42 条、「资本与市场」41 条。值得优先关注的几条：「孙正义，危如累卵」（钛媒体）、「Cloudsmith 发布面向智能体技能治理的 AI 技能注册表」（InfoQ 中国）、「收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港」（钛媒体）。"
+}
