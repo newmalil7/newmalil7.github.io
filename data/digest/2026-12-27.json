@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T06:41:18.531Z",
+ "generatedAt": "2026-12-27T11:02:06.876Z",
  "mode": "rule",
  "counts": {
-  "crawled": 365,
+  "crawled": 370,
   "published": 157,
-  "newCount": 52,
-  "repeatCount": 105,
+  "newCount": 60,
+  "repeatCount": 97,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,48 +22,48 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 62,
-  "withinFresh": 107,
+  "within24h": 58,
+  "withinFresh": 100,
   "freshHours": 72,
-  "monthPrecision": 18,
+  "monthPrecision": 19,
   "undated": 0,
   "staleDropped": 47,
-  "newestAt": "2026-12-27T15:24:14.000Z"
+  "newestAt": "2026-12-27T19:47:27.000Z"
  },
  "themes": [
   {
-   "name": "产品与应用",
+   "name": "资本与市场",
    "n": 42
   },
   {
-   "name": "资本与市场",
-   "n": 41
+   "name": "产品与应用",
+   "n": 39
+  },
+  {
+   "name": "产业与生态",
+   "n": 17
+  },
+  {
+   "name": "模型与能力",
+   "n": 15
   },
   {
    "name": "算力与基建",
    "n": 15
   },
   {
-   "name": "产业与生态",
-   "n": 14
-  },
-  {
    "name": "政策与治理",
-   "n": 14
-  },
-  {
-   "name": "模型与能力",
    "n": 11
   }
  ],
  "entities": [
   {
-   "name": "Anthropic",
-   "n": 8
+   "name": "OpenAI",
+   "n": 11
   },
   {
-   "name": "OpenAI",
-   "n": 7
+   "name": "Anthropic",
+   "n": 8
   },
   {
    "name": "NVIDIA",
@@ -78,26 +78,46 @@
    "n": 3
   },
   {
+   "name": "阿里巴巴",
+   "n": 2
+  },
+  {
    "name": "SK 海力士",
    "n": 2
   },
   {
    "name": "华为",
    "n": 2
-  },
-  {
-   "name": "Microsoft",
-   "n": 2
   }
  ],
  "topOverall": [
+  {
+   "id": "a2be3ba5c8a8746e",
+   "title": "王兴为什么把“小美”放在美团主App之外",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8253864.html",
+   "importance": 99,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T10:52:26.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "腾讯",
+    "字节跳动"
+   ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
   {
    "id": "5151a6b372ba4545",
    "title": "Nvidia’s HBM demand share to fall to 43% in 2027: Omdia",
    "source": "Tech in Asia",
    "region": "SEA",
    "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia",
-   "importance": 99,
+   "importance": 96,
    "difficulty": "进阶",
    "publishedAt": "2026-12-27T02:51:24.000Z",
    "topics": [
@@ -113,36 +133,21 @@
    "isNew": true
   },
   {
-   "id": "7bc92d9dabc0560f",
-   "title": "Ola’s Financial Troubles Are Coming Full Circle",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-   "importance": 90,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-27T01:30:35.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2026-12-27",
-   "isNew": true
-  },
-  {
-   "id": "c15fb649c7f69b06",
-   "title": "孙正义，危如累卵",
-   "source": "钛媒体",
+   "id": "60917de114be90d8",
+   "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
+   "source": "36氪",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8253999.html",
-   "importance": 87,
+   "url": "https://36kr.com/newsflashes/4130043065181957?f=rss",
+   "importance": 89,
    "difficulty": "进阶",
-   "publishedAt": "2026-12-27T01:17:53.000Z",
+   "publishedAt": "2026-12-27T07:56:00.000Z",
    "topics": [
-    "资本与市场",
-    "算力与基建"
+    "算力与基建",
+    "模型与能力"
    ],
    "entities": [
-    "软银"
+    "OpenAI",
+    "NVIDIA"
    ],
    "firstSeen": "2026-12-27",
    "isNew": true
@@ -164,6 +169,22 @@
     "Anthropic",
     "Google"
    ],
+   "firstSeen": "2026-12-27",
+   "isNew": true
+  },
+  {
+   "id": "7bc92d9dabc0560f",
+   "title": "Ola’s Financial Troubles Are Coming Full Circle",
+   "source": "Inc42",
+   "region": "OTHER",
+   "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+   "importance": 86,
+   "difficulty": "进阶",
+   "publishedAt": "2026-12-27T01:30:35.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
    "firstSeen": "2026-12-27",
    "isNew": true
   },
@@ -203,35 +224,21 @@
    "isNew": true
   },
   {
-   "id": "2acd38a56dbbbd43",
-   "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+   "id": "a4924a0e7d98263f",
+   "title": "限速与大睡，AI时代的“囚徒困境”",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8254368.html",
-   "importance": 84,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-27T02:39:58.000Z",
+   "url": "https://www.tmtpost.com/8254449.html",
+   "importance": 85,
+   "difficulty": "高级",
+   "publishedAt": "2026-12-27T10:40:33.000Z",
    "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2026-12-27",
-   "isNew": true
-  },
-  {
-   "id": "58e3de7508519aef",
-   "title": "鸿蒙的第一个 1 亿，属于谁？",
-   "source": "爱范儿",
-   "region": "CN",
-   "url": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 82,
-   "difficulty": "入门",
-   "publishedAt": "2026-12-27T03:00:43.000Z",
-   "topics": [
-    "产品与应用"
+    "模型与能力",
+    "产业与生态"
    ],
    "entities": [
-    "华为"
+    "OpenAI",
+    "Anthropic"
    ],
    "firstSeen": "2026-12-27",
    "isNew": true
@@ -246,20 +253,41 @@
    "count": 24,
    "top": [
     {
-     "id": "c15fb649c7f69b06",
-     "title": "孙正义，危如累卵",
+     "id": "a2be3ba5c8a8746e",
+     "title": "王兴为什么把“小美”放在美团主App之外",
      "source": "钛媒体",
      "region": "CN",
-     "url": "https://www.tmtpost.com/8253999.html",
-     "importance": 87,
+     "url": "https://www.tmtpost.com/8253864.html",
+     "importance": 99,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-27T01:17:53.000Z",
+     "publishedAt": "2026-12-27T10:52:26.000Z",
      "topics": [
-      "资本与市场",
-      "算力与基建"
+      "产品与应用"
      ],
      "entities": [
-      "软银"
+      "阿里巴巴",
+      "腾讯",
+      "字节跳动"
+     ],
+     "firstSeen": "2026-12-27",
+     "isNew": true
+    },
+    {
+     "id": "60917de114be90d8",
+     "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
+     "source": "36氪",
+     "region": "CN",
+     "url": "https://36kr.com/newsflashes/4130043065181957?f=rss",
+     "importance": 89,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-27T07:56:00.000Z",
+     "topics": [
+      "算力与基建",
+      "模型与能力"
+     ],
+     "entities": [
+      "OpenAI",
+      "NVIDIA"
      ],
      "firstSeen": "2026-12-27",
      "isNew": true
@@ -275,22 +303,6 @@
      "publishedAt": "2026-12-27T11:00:00.000Z",
      "topics": [
       "产品与应用"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-27",
-     "isNew": true
-    },
-    {
-     "id": "2acd38a56dbbbd43",
-     "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8254368.html",
-     "importance": 84,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-27T02:39:58.000Z",
-     "topics": [
-      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-27",
@@ -311,7 +323,7 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia",
-     "importance": 99,
+     "importance": 96,
      "difficulty": "进阶",
      "publishedAt": "2026-12-27T02:51:24.000Z",
      "topics": [
@@ -346,15 +358,17 @@
      "isNew": true
     },
     {
-     "id": "32b23297ec07a443",
-     "title": "Coinbase says hackers stole corporate cash, not user funds",
+     "id": "182c79b212ad4ae5",
+     "title": "These are the most active investors in Hong Kong’s startups",
      "source": "Tech in Asia",
      "region": "SEA",
-     "url": "https://www.techinasia.com/news/coinbase-hackers-stole-corporate-cash-user-funds",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-27T05:48:12.000Z",
-     "topics": [],
+     "url": "https://www.techinasia.com/active-investors-hong-kongs-startups",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-27T09:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
      "entities": [],
      "firstSeen": "2026-12-27",
      "isNew": true
@@ -403,21 +417,20 @@
      "isNew": true
     },
     {
-     "id": "18ef6de9fe3dbdeb",
-     "title": "Digital sovereignty to shape Middle East’s cloud future, says Red Hat’s Burak Borhan",
-     "source": "TahawulTech",
+     "id": "1e0d8de3b7fab3c8",
+     "title": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending",
+     "source": "Wamda",
      "region": "ME",
-     "url": "https://www.tahawultech.com/insight/opinion/digital-sovereignty-shapes-middle-easts-cloud-future-says-red-hats-burak-borhan/",
-     "importance": 60,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-26T10:47:34.000Z",
+     "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending",
+     "importance": 56,
+     "difficulty": "入门",
+     "publishedAt": "2026-12-01T12:00:00.000Z",
      "topics": [
-      "算力与基建",
-      "产业与生态"
+      "资本与市场"
      ],
      "entities": [],
-     "firstSeen": "2026-12-27",
-     "isNew": true
+     "firstSeen": "2026-12-26",
+     "isNew": false
     }
    ]
   },
@@ -429,14 +442,14 @@
    "count": 13,
    "top": [
     {
-     "id": "fd2cc70c4387d996",
-     "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
+     "id": "2838e8a5727f6eb7",
+     "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
      "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2026-12-27T15:24:14.000Z",
+     "publishedAt": "2026-12-27T19:47:27.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-26",
@@ -480,22 +493,6 @@
    "count": 24,
    "top": [
     {
-     "id": "f5a49a915d768bc4",
-     "title": "Ireland can produce Y Combinator founders, can we keep them?",
-     "source": "Silicon Republic",
-     "region": "EU",
-     "url": "https://www.siliconrepublic.com/start-ups/ireland-can-produce-y-combinator-founders-can-we-keep-them",
-     "importance": 33,
-     "difficulty": "入门",
-     "publishedAt": "2026-12-24T08:00:17.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2026-12-26",
-     "isNew": false
-    },
-    {
      "id": "543225129b9c33ce",
      "title": "Quantum Systems hits $11bn valuation with fresh funding",
      "source": "Sifted",
@@ -524,6 +521,25 @@
       "产品与应用"
      ],
      "entities": [],
+     "firstSeen": "2026-12-26",
+     "isNew": false
+    },
+    {
+     "id": "a975127e4abe9ede",
+     "title": "Reuters: Intel to rival Nvidia with major Chinese AI chip deals",
+     "source": "Silicon Republic",
+     "region": "EU",
+     "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments",
+     "importance": 29,
+     "difficulty": "进阶",
+     "publishedAt": "2026-12-22T09:24:36.000Z",
+     "topics": [
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA",
+      "Intel"
+     ],
      "firstSeen": "2026-12-26",
      "isNew": false
     }
@@ -607,7 +623,7 @@
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-     "importance": 90,
+     "importance": 86,
      "difficulty": "进阶",
      "publishedAt": "2026-12-27T01:30:35.000Z",
      "topics": [
@@ -623,7 +639,7 @@
      "source": "Inc42",
      "region": "OTHER",
      "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
-     "importance": 78,
+     "importance": 74,
      "difficulty": "进阶",
      "publishedAt": "2026-12-27T00:47:07.000Z",
      "topics": [
@@ -634,16 +650,16 @@
      "isNew": true
     },
     {
-     "id": "538d01c0670ec2d6",
-     "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
-     "source": "Inc42",
+     "id": "02ece0e8526fe99c",
+     "title": "(Weekly funding roundup Dec 19-26) VC inflow Indian startup dip on lower number of deals",
+     "source": "YourStory",
      "region": "OTHER",
-     "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+     "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
      "importance": 72,
      "difficulty": "入门",
-     "publishedAt": "2026-12-26T17:48:00.000Z",
+     "publishedAt": "2026-12-27T10:23:16.000Z",
      "topics": [
-      "产品与应用"
+      "资本与市场"
      ],
      "entities": [],
      "firstSeen": "2026-12-27",
@@ -652,5 +668,5 @@
    ]
   }
  ],
- "overview": "12 月 27 日，共从 24 个信息源抓取 365 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 62 条发布于 24 小时内。其中 52 条是此前未出现过的新增内容，另有 105 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「产品与应用」42 条、「资本与市场」41 条。值得优先关注的几条：「孙正义，危如累卵」（钛媒体）、「Cloudsmith 发布面向智能体技能治理的 AI 技能注册表」（InfoQ 中国）、「收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港」（钛媒体）。"
+ "overview": "12 月 27 日，共从 24 个信息源抓取 370 条 AI 产业动态，其中 157 条进入当日精选，覆盖 7 个区域。其中有 58 条发布于 24 小时内。其中 60 条是此前未出现过的新增内容，另有 97 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」42 条、「产品与应用」39 条。值得优先关注的几条：「王兴为什么把“小美”放在美团主App之外」（钛媒体）、「银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等」（36氪）、「Cloudsmith 发布面向智能体技能治理的 AI 技能注册表」（InfoQ 中国）。"
 }
