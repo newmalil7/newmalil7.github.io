@@ -1,0 +1,5411 @@
+{
+ "schema": "ai-horizon/v1",
+ "generatedAt": "2026-12-30T07:25:54.928Z",
+ "date": "2026-12-30",
+ "enrichMode": "rule",
+ "stats": {
+  "total": 308,
+  "byRegion": {
+   "CN": 84,
+   "SEA": 30,
+   "ME": 34,
+   "JPKR": 15,
+   "EU": 10,
+   "NA": 69,
+   "OTHER": 66
+  },
+  "sourceTotal": 30,
+  "sourceOk": 23,
+  "freshness": {
+   "maxAgeHours": 168,
+   "freshHours": 72,
+   "within24h": 165,
+   "withinFresh": 236,
+   "monthPrecision": 20,
+   "undated": 0,
+   "staleDropped": 159,
+   "staleSources": [
+    "OpenAI 官方"
+   ]
+  },
+  "newCount": 96,
+  "repeatCount": 49,
+  "seenWindowDays": 7,
+  "seenDays": [
+   "2026-12-29",
+   "2026-12-28",
+   "2026-12-27",
+   "2026-12-26",
+   "2026-12-25",
+   "2026-12-24",
+   "2026-12-23"
+  ],
+  "failures": [
+   {
+    "id": "leiphone",
+    "name": "雷峰网",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "arabianbusiness",
+    "name": "Arabian Business",
+    "error": "HTTP 405"
+   },
+   {
+    "id": "itp-net",
+    "name": "ITP.net",
+    "error": "HTTP 405"
+   },
+   {
+    "id": "tech-eu",
+    "name": "Tech.eu",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "openai-news",
+    "name": "OpenAI 官方",
+    "error": "全部 25 条超期"
+   },
+   {
+    "id": "qbitai",
+    "name": "量子位",
+    "error": "fetch failed"
+   },
+   {
+    "id": "geekpark",
+    "name": "极客公园",
+    "error": "fetch failed"
+   }
+  ],
+  "published": 145,
+  "perRegionCap": 24,
+  "i18n": {
+   "need": 121,
+   "done": 121,
+   "pending": 0
+  },
+  "takeaways": {
+   "need": 145,
+   "done": 0,
+   "llm": 0,
+   "fallback": 0
+  }
+ },
+ "curated": true,
+ "items": [
+  {
+   "title": "Google, AMD challenge Nvidia’s dominance in AI chips",
+   "url": "https://www.techinasia.com/news/google-amd-challenge-nvidias-dominance-ai-chips",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "AI chips",
+    "Google",
+    "NVIDIA"
+   ],
+   "summary": "Jensen Huang faces scrutiny in Washington as the Senate approved bills to tighten AI chip export controls to China.",
+   "publishedAt": "2026-12-30T04:49:13.000Z",
+   "id": "a636b99e1fbd5df9",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [
+    "Google",
+    "NVIDIA",
+    "AMD"
+   ],
+   "difficulty": "进阶",
+   "importance": 96,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "谷歌、AMD挑战英伟达在人工智能芯片领域的主导地位",
+    "zhSummary": "随着参议院批准收紧对中国人工智能芯片出口管制的法案，黄仁勋在华盛顿面临审查。",
+    "ts": "2026-12-30T07:25:55.565Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "黄仁勋复职一个月，英伟达开始遭遇退单",
+   "url": "https://www.tmtpost.com/8257237.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 字母AI 黄仁勋复职一个月，英伟达在AI芯片市场的“统治力”似乎正在松动。 尽管英伟达的芯片依然供不应求，但媒体爆料称，过去几个月，英伟达部分经销商接到的退单变多了。 与此同时，英伟达的两大客户之间，正在做一笔大生意。 谷歌预计，明年自研AI芯片的产量就能与英伟达大致持平。而谷歌与黑石合资成立的算力公司Crux AI，明年可供出租的TPU算力，光是Meta一家就要租走大半。 一位经常与芯片经销商打交道的行业高管，用“地震”来形容英伟达这场风波对市场竞争格局的影响。 整个AI行业对英伟达又依赖又想摆脱、又喜欢又怕的情况已经持续好几年了。 哪怕是ChatGPT刚诞生后的一年，还和英伟达“度蜜月”的OpenAI，也已经是一只眼睛给黄仁勋抛媚眼，另一只眼睛到处瞟着芯片替代方案了。 一直到现在，“去英伟达化”这件事，才终于算是有那么一点眉目了。 客户没…",
+   "publishedAt": "2026-12-30T02:51:00.000Z",
+   "id": "a657da0ccea7b1fc",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "Meta",
+    "NVIDIA"
+   ],
+   "difficulty": "进阶",
+   "importance": 95,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "L&T’s Vyoma launches AI compute platform with Nvidia",
+   "url": "https://www.techinasia.com/news/lts-vyoma-launches-ai-compute-platform-nvidia",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "AI infrastructure",
+    "India",
+    "NVIDIA"
+   ],
+   "summary": "Vyoma said LTN Compute plans to build a gigawatt-scale AI factory in India aligned with Nvidia’s DSX platform.",
+   "publishedAt": "2026-12-30T03:18:25.000Z",
+   "id": "339c72118417b745",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "NVIDIA",
+    "Scale AI"
+   ],
+   "difficulty": "进阶",
+   "importance": 94,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "L&T 的 Vyoma 与 Nvidia 合作推出人工智能计算平台",
+    "zhSummary": "Vyoma 表示，LTN Compute 计划在印度建设一座与 Nvidia DSX 平台相匹配的千兆瓦级人工智能工厂。",
+    "ts": "2026-12-30T07:25:56.415Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+   "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "sourceId": "ifanr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "早报",
+    "deepseek",
+    "人形机器人",
+    "具身智能",
+    "蚂蚁灵波"
+   ],
+   "summary": "2027 年国补名单公布，手机、平板退出，买扫地机器人也能领补贴 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 摩尔线程发布旗舰 GPU MTT S6000 和 96GB 显存的 S180 显卡 DeepSeek 半天内三次出现服务异常，晚间已恢复 追觅苏州扫地机器人产线复工，642 个商标质押给京东 曝英伟达 RTX 6090、6080 最快明年 2 月上市，华硕修改 CES 预告 刘强东启动「涅槃计划」，京东要教一线员工修机器人 何小鹏：三四年内人形机器人业务利润预计将超过汽车 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA 蚂蚁灵波完成 60 亿元 A 轮融资，蚂蚁集团继续参投 黄仁勋再捐 93.3 万股英伟达股票，市…",
+   "publishedAt": "2026-12-30T00:14:00.000Z",
+   "id": "103527f3002d36d3",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "Anthropic",
+    "NVIDIA",
+    "DeepSeek",
+    "摩尔线程"
+   ],
+   "difficulty": "入门",
+   "importance": 94,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+   "url": "https://36kr.com/p/4133946246620680?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到黑客攻击 TOP 3大新闻 黄仁勋无偿捐赠93.3万股英伟达股票，总市值近9亿元人民币 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达CEO黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金。按照英伟达12月28日收盘股价141.85美元计算，黄仁勋此次捐赠的股票价值约1.3亿美元（现汇率约合8.7亿元人民币）。黄仁勋也曾在今年9月赠出合计43.8万股公司股票，其中29.2万股赠予黄仁勋夫妇基金会…",
+   "publishedAt": "2026-12-29T23:48:11.000Z",
+   "id": "4f41650f66eb4b9a",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    },
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "NVIDIA",
+    "字节跳动"
+   ],
+   "difficulty": "进阶",
+   "importance": 91,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+   "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "sourceId": "infoq-cn",
+   "sourceTier": 1,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "<div align='right'><a href='https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article'>点击查看原文></a></div>",
+   "publishedAt": "2026-12-30T11:04:22.000Z",
+   "id": "4187eab7fcab2049",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "difficulty": "进阶",
+   "importance": 90,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
+   "url": "https://www.techinasia.com/news/alibaba-debuts-qwenaudio4-speech-ai-inhouse-chip",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "ai",
+    "Alibaba",
+    "Pingtouge"
+   ],
+   "summary": "Alibaba completed part of Qwen-Audio-4’s post-training on its in-house Pingtouge Zhenwu AI chip.",
+   "publishedAt": "2026-12-30T05:56:10.000Z",
+   "id": "8ef97c58ccf8bc72",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "阿里巴巴",
+    "通义千问"
+   ],
+   "difficulty": "高级",
+   "importance": 90,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "阿里巴巴推出Qwen-Audio-4语音AI，采用自研芯片",
+    "zhSummary": "阿里巴巴在其自研的平头哥真武AI芯片上完成了Qwen-Audio-4的部分后训练。",
+    "ts": "2026-12-30T07:25:57.108Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Samsung, SK hynix shares fall as AI memory outlook weakens",
+   "url": "https://www.techinasia.com/news/samsung-sk-hynix-shares-fall-ai-memory-outlook-weakens",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "samsung electronics",
+    "semiconductors",
+    "SK Hynix"
+   ],
+   "summary": "The stock is on track for its worst quarterly performance since 2000 as investors questioned how long AI-driven memory profits can last.",
+   "publishedAt": "2026-12-30T05:09:40.000Z",
+   "id": "988e77c0a3fe2fb4",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [
+    "三星",
+    "SK 海力士"
+   ],
+   "difficulty": "进阶",
+   "importance": 90,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "AI内存前景疲弱，三星、SK海力士股价下跌",
+    "zhSummary": "由于投资者质疑人工智能驱动的内存利润能持续多久，该股有望迎来 2000 年以来最差的季度表现。",
+    "ts": "2026-12-30T07:25:57.843Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 vs Gemini 4 Neon: 6 Key Differences Before You Pay",
+   "url": "https://www.techloy.com/opus-5-6-vs-gemini-4-neon/",
+   "source": "Techloy",
+   "sourceId": "techloy",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "/ Artificial Intelligence",
+    "Claude",
+    "Google Gemini",
+    "Top Story",
+    "Anthropic"
+   ],
+   "summary": "AI models are getting better at handling complex tasks, but their performance can vary depending on what you ask them to do. After comparing Anthropic's Claude Opus 5.6 with OpenAI's GPT 6.3 Astra in a recent test , we're turning to Google's Gemini 4 Neon to see how it measures up. Google describes Gemini 4 Neon as a frontier-level model built for fast task completion across so…",
+   "publishedAt": "2026-12-29T14:54:37.000Z",
+   "id": "2def112c6a4e42d2",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "difficulty": "进阶",
+   "importance": 90,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Claude Opus 5.6 与 Gemini 4 Neon：付款前的 6 个主要差异",
+    "zhSummary": "人工智能模型在处理复杂任务方面做得越来越好，但它们的性能可能会根据您要求它们做什么而有所不同。在最近的测试中将 Anthropic 的 Claude Opus 5.6 与 OpenAI 的 GPT 6.3 Astra 进行比较后，我们转向",
+    "ts": "2026-12-30T07:25:58.709Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Google reports theft of code from 2 Gemini AI models",
+   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "cybersecurity",
+    "Gemini",
+    "Google"
+   ],
+   "summary": "Gemini 4 Hydrogen, one of the two models whose code was stolen, was released in November.",
+   "publishedAt": "2026-12-30T01:27:21.000Z",
+   "id": "213aa38bbf0ac9bc",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "Google"
+   ],
+   "difficulty": "进阶",
+   "importance": 88,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "谷歌报告 2 个 Gemini AI 模型的代码被盗",
+    "zhSummary": "Gemini 4 Hydrogen 是代码被盗的两款机型之一，于 11 月发布。",
+    "ts": "2026-12-30T07:25:59.717Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+   "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "sourceId": "infoq-cn",
+   "sourceTier": 1,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "<div align='right'><a href='https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article'>点击查看原文></a></div>",
+   "publishedAt": "2026-12-30T13:00:00.000Z",
+   "id": "61ca7511d2b7a359",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 86,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Huawei expects record 2026 revenue above $150b",
+   "url": "https://www.techinasia.com/news/huawei-expects-record-2026-revenue-150b",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "AI chips",
+    "huawei",
+    "Xu Zhijun"
+   ],
+   "summary": "Huawei also said its HarmonyOS phones, tablets, and PCs have surpassed 100 million devices.",
+   "publishedAt": "2026-12-30T03:56:40.000Z",
+   "id": "71f58b8fd4e52a4a",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "华为"
+   ],
+   "difficulty": "进阶",
+   "importance": 84,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "华为预计 2026 年收入将突破 150b 美元，创历史新高",
+    "zhSummary": "华为还表示，其HarmonyOS手机、平板电脑和PC的设备数量已超过1亿台。",
+    "ts": "2026-12-30T07:26:00.581Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "专利悬崖冲击波，第一个“掉队”的MNC出现了",
+   "url": "https://www.tmtpost.com/8257313.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 氨基观察 史无前例的专利悬崖就要到来了。 据Bloomberg Intelligence估算，到2035年，欧美药企将有约6750亿美元的年销售额面临专利到期；未来五年，行业平均每年需要填补8到10款超级重磅药物的缺口。这是过去三十年从未出现过的集中到期潮。 压力测试刚开始，第一个掉队的MNC已经出现了。 日前，辉瑞公布2027年业绩指引，预计全年营收580亿至610亿美元，低于2026年预计的620亿至640亿美元。其中，专利及市场独占权到期将带来约50亿美元的营收缺口，2028年还将扩大至75亿美元，未来两年公司将进入相当艰难的“低谷期”。 指引发布后，辉瑞股价连续两个交易日大跌，市值蒸发102亿美元。 事实上，为了应对专利悬崖、摆脱新冠退潮，过去几年辉瑞已经展开一轮大额并购：116亿美元收购Biohaven、430亿美元收购Seagen…",
+   "publishedAt": "2026-12-30T03:04:00.000Z",
+   "id": "d0acd50230d8402e",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 84,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic ends Claude fraud test after privacy backlash",
+   "url": "https://www.techinasia.com/news/anthropic-ends-claude-fraud-test-privacy-backlash",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "ai",
+    "Anthropic",
+    "Claude Desktop"
+   ],
+   "summary": "Team and Enterprise accounts were excluded, Anthropic said.",
+   "publishedAt": "2026-12-30T01:31:49.000Z",
+   "id": "5efa7dcc8e44610b",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "difficulty": "进阶",
+   "importance": 84,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "在隐私强烈反对后，Anthropic 结束了克劳德欺诈测试",
+    "zhSummary": "Anthropic 表示，团队和企业帐户被排除在外。",
+    "ts": "2026-12-30T07:26:01.318Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Anthropic的野望，与L5的逻辑不自洽",
+   "url": "https://www.tmtpost.com/8257543.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 医曜 2026年深秋，Anthropic在纳斯达克敲钟，而后股价一路攀升，目前市值已越过两万亿美元。 招股书里，生命科学被郑重写入\"进入新市场\"的增长章节：Claude将从响应离散指令的工具，进化为能够独立交付结果的\"虚拟协作者\"（Virtual Collaborator），按候选分子达标、临床读出积极这类可交易的节点收费。 几乎同时，它收购了只有一名全职员工的Mithril Medicine，在湾区建起湿实验室，公开承认\"已开始自己的药物发现工作\"。 如果说L1是模型，L2是实验室接口，L3是六家药企与Biotech的深度合作，L4是Mithril那条罕见肌营养不良抗体管线，那么L5便是这家公司写给资本、也写给产业的一封终局邀约：以结果为名，把两万亿美元医药支出里沉没在协调、文书与试错中的那部分，变成自己可定价的产能。 这野望足够动人。它甚…",
+   "publishedAt": "2026-12-30T06:33:04.000Z",
+   "id": "ad85726dd83cd490",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "difficulty": "入门",
+   "importance": 82,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
+   "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them. Its draft IPO papers show both the growing demand for this service and the cost of owning it. The Tiger Global-backed startup recently filed a DRHP for ₹1,650 Cr IPO, comprising a fresh issue of shares worth up to ₹1,500 Cr and an OFS component of…",
+   "publishedAt": "2026-12-30T06:22:24.000Z",
+   "id": "a7759189f8aaba8c",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "高级",
+   "importance": 82,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Battery Smart 的 1,650 Cr IPO 能否扫清盈利之路？",
+    "zhSummary": "电池交换公司 Battery Smart 已经建立了一项业务，让商业电动汽车司机无需购买电池即可使用电池。其首次公开募股文件草案显示了对该服务不断增长的需求以及拥有该服务的成本。老虎",
+    "ts": "2026-12-30T07:26:01.988Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+   "url": "https://36kr.com/newsflashes/4134314944816648?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "36氪获悉，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。该模型可在未见过的环境中，仅凭自然语言指令完成200+开放任务，并支持复杂新任务低成本适配及真实场景长时间自主作业。",
+   "publishedAt": "2026-12-30T06:17:31.000Z",
+   "id": "bc4126116eed80d1",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "小米"
+   ],
+   "difficulty": "入门",
+   "importance": 82,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+   "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to ₹320 Cr and an OFS of up to 2.86 Cr shares. The Nexus Venture Partners-backed company offers AI-enabled SaaS to help businesses plan routes, allocate vehicles, track employee commutes, and manage billing. It also provides transport services covering veh…",
+   "publishedAt": "2026-12-30T04:48:25.000Z",
+   "id": "e7afc0c28ff5c74b",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "高级",
+   "importance": 82,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Nexus Venture 支持的 MoveInSync 提交 IPO 文件，着眼于发行 320 Cr 的新股",
+    "zhSummary": "总部位于班加罗尔的员工通勤解决方案提供商 MoveInSync 已提交 IPO 的 DRHP，其中包括发行最多 320 Cr 的新股和最多 2.86 Cr 股票的 OFS。这家由 Nexus Venture Partners 支持的公司提供人工智能支持的 SaaS",
+    "ts": "2026-12-30T07:26:03.249Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "South Korea blocks Naver Financial’s $11b Dunamu deal",
+   "url": "https://www.techinasia.com/news/south-korea-blocks-naver-financials-11b-dunamu-deal",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Crypto",
+    "Fintech",
+    "News",
+    "cryptocurrency",
+    "dunamu"
+   ],
+   "summary": "Naver Financial and Dunamu had reportedly planned a seven-year IPO timeline.",
+   "publishedAt": "2026-12-30T04:02:00.000Z",
+   "id": "86420956fb2e9e35",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 82,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "韩国阻止 Naver Financial 价值 110 亿美元的 Dunamu 交易",
+    "zhSummary": "据报道，Naver Financial 和 Dunamu 计划了七年的 IPO 时间表。",
+    "ts": "2026-12-30T07:26:04.120Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "“耐用五年”成新卖点，手机厂商为何自断财路？",
+   "url": "https://www.tmtpost.com/8257329.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 识礁Farsight 内存成本上涨，不只在市场端掀起涨价潮，还改写了手机产品的迭代逻辑。往年，手机厂商纷纷围绕影像、性能等配置以及性价比展开竞赛。现如今，厂商们热衷于推出“耐用手机”。 图源：小米 2026年12月10日发布的小米18标准版，搭载小米龙晶玻璃3.0，日常使用耐摔抗刮，配备7250mAh小米金沙江电池，2000次循环后容量不低于80%，宣传口号是“稳稳用五年”。 不只小米数字旗舰，REDMI新推出的Note 18 Pro Max也搭载了10080mAh电池，支持IP66/68/69/69K防尘防水，主打“五年耐用，久用耐打”。 与此同时，vivo计划于2027年1月5日推出的Y700 Pro Max，将搭载五大耐用科技，直接冠以“耐用科技旗舰”的名号。荣耀、OPPO等头部厂商也正紧锣密鼓地打造搭载万级电池与高规格抗摔防水的耐用手…",
+   "publishedAt": "2026-12-30T03:12:00.000Z",
+   "id": "346137281d85cbb5",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [
+    "小米"
+   ],
+   "difficulty": "入门",
+   "importance": 82,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "模型采购造假，挤满亏惨的企业老板",
+   "url": "https://www.tmtpost.com/8257200.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 中国企业开展业务，已离不开AI智能。离了它，AI短剧拍不了，游戏画面做不了，甚至连做个PPT，也要回归手工时代。如今，模型以及对应的Token采购，已成许多企业的日常成本，也是一项新质生产力。 但也就是这个领域，成了造假高发地。企业从中间供应商那里高价采购的是DeepSeek，实际用到的可能是低阶版本，或者压根不是DeepSeek，而采购企业很难觉察。待到发现时，项目推进已经受损。 国家统计局日前发布，截至2026年11月底，我国日均Token调用量已超过1200万亿，而今年6月才500万亿，近半年时间增长了一倍多。 一方面是模型及Token交易市场日益繁荣，另一方面，老板们每日动辄数千万元的模型采购预算，也成了不法供应商瞄准的肥肉。 模型Token采购，弄虚作假 李文（化名）是一家公司的老板，通…",
+   "publishedAt": "2026-12-30T02:38:38.000Z",
+   "id": "310f286cbc14e7d4",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "DeepSeek"
+   ],
+   "difficulty": "入门",
+   "importance": 82,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Congress calls on top tech CEOs to testify on AI regulation",
+   "url": "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "NEWS",
+    "Policy",
+    "The-Latest",
+    "Top Story 5",
+    "AI leaders"
+   ],
+   "summary": "Dario Amodei, Sam Altman and Elon Musk are among a number of chief executives of top American artificial intelligence companies who have been called to testify before Congress on Feb. 9, as Democratic lawmakers push for increased regulation of the industry. Alphabet Inc.’s Sundar Pichai and Meta Platforms Inc.’s Mark Zuckerberg will also testify before […] The post Congress cal…",
+   "publishedAt": "2026-12-30T02:02:42.000Z",
+   "id": "29f1d1187bd138c2",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [
+    "Meta"
+   ],
+   "difficulty": "入门",
+   "importance": 82,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "国会呼吁顶级科技首席执行官就人工智能监管作证",
+    "zhSummary": "达里奥·阿莫代 (Dario Amodei)、山姆·奥尔特曼 (Sam Altman) 和埃隆·马斯克 (Elon Musk) 等美国顶尖人工智能公司的首席执行官均被传唤于 2 月 9 日在国会作证，民主党议员推动​​增加",
+    "ts": "2026-12-30T07:26:05.025Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+   "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "sourceId": "infoq-cn",
+   "sourceTier": 1,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "<div align='right'><a href='https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article'>点击查看原文></a></div>",
+   "publishedAt": "2026-12-30T12:00:00.000Z",
+   "id": "1a522251da053ca8",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 81,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Carro launches $1.2b car loan ABS program in Malaysia",
+   "url": "https://www.techinasia.com/news/carro-launches-12b-car-loan-abs-program-malaysia",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Transportation",
+    "asset-backed securities",
+    "Carro",
+    "Malaysia"
+   ],
+   "summary": "The receivables were originated by GFS Technology, Carro’s majority-owned unit.",
+   "publishedAt": "2026-12-30T06:28:51.000Z",
+   "id": "0197c81b1131ff08",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 81,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Carro 在马来西亚推出 12 亿美元汽车贷款 ABS 计划",
+    "zhSummary": "应收账款由 Carro 的控股子公司 GFS Technology 发起。",
+    "ts": "2026-12-30T07:26:07.151Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "互联网大厂，全面重资产化",
+   "url": "https://www.tmtpost.com/8257444.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 锦缎 年关将至， 2026年的市场走势也基本定型。过去一年间的资本市场相当精彩，年内一度突破了4200点的阶段性高点，整体的估值创下十年之最。而年末又回落至3500点历史中枢，似乎投资者对未来的判断又失去了方向。 当然，正如德鲁克所说，\"The best way to predict the future is to create it\"，预测未来的最好方式就是创造未来。而创造未来最核心的脉络，其实隐藏在企业当时当下的财报、业绩会、具体业务变化之中。 那么值此年关之际，我们将做一系列各行各业的梳理，去了解市场变化的动向。率先梳理的，便是资本热度最高的互联网。 我们将从行业整体，以及不同业务两个切面，分两篇来聊一聊这个受AI冲击最为明显，也是人才、资本密度最高的行业，过去一年出现了哪些变化。 先来看看基本面。 行业市值接近腰斩，回购分红也买不回…",
+   "publishedAt": "2026-12-30T03:16:00.000Z",
+   "id": "cba15b81b5e07e5d",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 81,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
+   "url": "https://www.tmtpost.com/8257472.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 超聚焦 12月28日晚间，爱美客公告控股子公司韩国REGEN被深圳国际仲裁院裁决，需向达透医疗赔偿约3.31亿元，理由是REGEN2025年7月发出的《解约函》无效，构成违约。 达透医疗是AestheFill（艾塑菲）童颜针在中国大陆的独家经销商。2022年拿到代理权，2024年产品获批上市，8个月给江苏吴中贡献了超3亿元营收，医美生科板块收入同比增长4225.65%。 眼看这是块大肥肉，2025年3月爱美客以1.90亿美元收购REGEN 85%股权，溢价率约1344%。收购完成后，REGEN立刻向达透发出解约函，理由是达透的控股股东江苏吴中及高管存在证券违规、品牌声誉受损。 达透不服仲裁，索赔金额从16亿一路加到29.16亿。 仲裁庭的裁决颇有些各打五十大板的意味，达透的实际损失核定为4.13亿，但达透自身在履约中也不规范，自行承担20%…",
+   "publishedAt": "2026-12-30T03:25:00.000Z",
+   "id": "422a06786f2fb40e",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 80,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+   "url": "https://36kr.com/p/4124254097051912?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。 本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。 原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。 平台上线数月来，原子跳动已积累上千个中小企业商家订阅平台服务，并持续复购续约；城市货运无人车（Robovan）运营规模已进入行业第一梯队，拿下…",
+   "publishedAt": "2026-12-30T01:55:22.000Z",
+   "id": "69daf3fb6058b0fe",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 80,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "华为哈勃等入股超球面科技",
+   "url": "https://36kr.com/newsflashes/4134332346934791?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "36氪获悉，天眼查App显示，近日，深圳市超球面科技有限公司发生工商变更，新增华为旗下深圳哈勃科技投资合伙企业（有限合伙）、深圳市天使二号创业投资合伙企业（有限合伙）等为股东，同时，注册资本由约117.8万人民币增至约129.3万人民币。该公司成立于2026年8月，法定代表人为刘威杨，经营范围包括人工智能应用软件开发、人工智能理论与算法软件开发、人工智能通用应用系统等，该公司由刘威杨、深圳市超球面二号向量科技合伙企业（有限合伙）及上述新增股东等共同持股。",
+   "publishedAt": "2026-12-30T06:20:20.000Z",
+   "id": "3bb777c3d957103d",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "华为"
+   ],
+   "difficulty": "进阶",
+   "importance": 79,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "原力灵机临界点签约共研，回应大模型冲击",
+   "url": "https://www.tmtpost.com/8257564.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "12月29日，具身智能公司原力灵机与灵巧手公司临界点签署战略合作协议，基于双方此前已完成原力灵机 Apex 机器人与临界点 OmniHand 灵巧手的适配，签约后双方将从适配走向联合开发，深化机器人本体与灵巧操作能力的协同。 签约本身没有悬念，但仪式后的媒体沟通会上，原力灵机的联合创始人范浩强和临界点的CEO乔天杰一起，围绕最近热议的通用大模型话题，为我们带来了很多不一样的观点。 分界写在物理世界的底层 范浩强首先从模型的底层机制说起，界定了通用大模型在驱动机器人动作这件事情的边界。他让在场的人试想一件事：掏手机这个动作，改成每次只许动一根手指，绝大多数人做不出来。这类动作从来不必想清楚再做，是身体自动完成的，每次的角度、力度、顺序都不一样，写不成一条明确的规则。 大模型的本事恰恰是压缩，把海量资料压成规律，OpenAI 提倡的“压缩即感知”说的就是…",
+   "publishedAt": "2026-12-30T03:56:26.000Z",
+   "id": "0ce0c7c2e2d0b92d",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "difficulty": "进阶",
+   "importance": 79,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Anthropic，“毁书”、“围城”",
+   "url": "https://www.tmtpost.com/8257028.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文｜唐辰同学 全世界反Anthropic者联合起来。 我的朋友“数字力场”佘老师如此评价这家做出Claude的公司。他还说，Anthropic（下称“A社”）在掌舵者达里奥·阿莫迪带领下，“癫非癫，非常癫”，“剧情要放到红果里，妥妥的就是一部《我不装了，疯批得罪全世界》”。 我补了一下背景，他说的“剧情”包括但不限于封号。还有一边训练全球最强的模型之一，一边公开警示AI可能带来灾难性后果，还拦截外部用户用Claude做大语言模型预训练研究。 图灵奖得主杨立昆更批他大搞 “新形式的中世纪蒙昧主义”，称其所在的有效利他主义圈子是 “弥赛亚式邪教”。 焚书 最近，A社又因收书85万公斤登上热搜榜首。这个在内部被称作“巴拿马计划”的项目，被描述为：“这是我们对全世界所有图书进行破坏性扫描的尝试。我们不想让外界知道我们在做这件事。” 过去约一年时间里，A社花费…",
+   "publishedAt": "2026-12-30T02:48:52.000Z",
+   "id": "682512c745ce0a32",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "difficulty": "进阶",
+   "importance": 79,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "Fundraising",
+    "Startups",
+    "corporate venture arms",
+    "evergreens"
+   ],
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "publishedAt": "2026-12-29T16:05:00.000Z",
+   "id": "ce2d107ec833a065",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [
+    "NVIDIA"
+   ],
+   "difficulty": "进阶",
+   "importance": 79,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+    "zhSummary": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。以下是这家半导体巨头最大的投资。",
+    "ts": "2026-12-30T07:26:07.536Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+   "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "sourceId": "infoq-cn",
+   "sourceTier": 1,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "<div align='right'><a href='https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article'>点击查看原文></a></div>",
+   "publishedAt": "2026-12-30T11:00:59.000Z",
+   "id": "3d28361deea44e93",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+   "url": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "sourceId": "infoq-cn",
+   "sourceTier": 1,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "<div align='right'><a href='https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article'>点击查看原文></a></div>",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "id": "6858d38c19ad5274",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "高级",
+   "importance": 78,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "20 largest exits in Singapore",
+   "url": "https://www.techinasia.com/20-largest-exits-singapore",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Investments",
+    "Premium Content",
+    "Startups",
+    "Acquisition",
+    "exit data"
+   ],
+   "summary": "Here's our regularly updated list of the biggest startup exits in Singapore.",
+   "publishedAt": "2026-12-30T07:00:00.000Z",
+   "id": "80818ee8c79b4412",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "新加坡 20 个最大的退出",
+    "zhSummary": "以下是我们定期更新的新加坡最大初创企业退出名单。",
+    "ts": "2026-12-30T07:26:08.419Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Lingyi iTech deepens robotics partnership with AgiBot",
+   "url": "https://www.techinasia.com/news/lingyi-itech-deepens-robotics-partnership-agibot",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Robotics",
+    "Agibot",
+    "Lingyi iTech",
+    "robotics"
+   ],
+   "summary": "Zhiyuan Innovation operates as AgiBot, a Shanghai-based robotics company focused on embodied intelligence.",
+   "publishedAt": "2026-12-30T05:49:12.000Z",
+   "id": "a211a160e56d08ed",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "凌逸科技深化与AgiBot机器人合作",
+    "zhSummary": "致远创新以 AgiBot 名义运营，这是一家总部位于上海的机器人公司，专注于实体智能。",
+    "ts": "2026-12-30T07:26:09.259Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Daewoo E&C wins $487m deal for Korean AI data center",
+   "url": "https://www.techinasia.com/news/daewoo-ec-wins-487m-deal-korean-ai-data-center",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "AI data centers",
+    "Daewoo Engineering & Construction",
+    "Eon"
+   ],
+   "summary": "Construction is due to start this month and take 23 months, with completion targeted for November 2028.",
+   "publishedAt": "2026-12-30T05:22:03.000Z",
+   "id": "9932a5943867438f",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "大宇建设赢得 4.87 亿美元韩国人工智能数据中心交易",
+    "zhSummary": "施工将于本月开始，历时 23 个月，预计于 2028 年 11 月完工。",
+    "ts": "2026-12-30T07:26:11.479Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Binance Pay expands to Japan through PayPay partnership",
+   "url": "https://www.techinasia.com/news/binance-pay-expands-japan-paypay-partnership",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Crypto",
+    "Fintech",
+    "News",
+    "Binance Pay",
+    "crypto payments"
+   ],
+   "summary": "PayPay, Japan's largest mobile payment firm, bought a 40% stake in Binance Japan in October 2025.",
+   "publishedAt": "2026-12-30T05:02:46.000Z",
+   "id": "43c9a71bedcdbac5",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Binance Pay 通过 PayPay 合作伙伴扩展到日本",
+    "zhSummary": "日本最大的移动支付公司 PayPay 于 2025 年 10 月收购了 Binance Japan 40% 的股份。",
+    "ts": "2026-12-30T07:26:12.326Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Chinese chip designers jump up to 107% in Hong Kong debuts",
+   "url": "https://www.techinasia.com/news/chinese-chip-designers-jump-107-hong-kong-debuts",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "CVA Innovation",
+    "Hong Kong",
+    "semiconductors",
+    "XTX Technology"
+   ],
+   "summary": "CVA’s retail tranche was subscribed more than 6,300 times, while XTX’s was subscribed more than 400 times.",
+   "publishedAt": "2026-12-30T04:09:34.000Z",
+   "id": "5453b96e6a0e10c7",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "中国芯片设计公司在香港上市首秀涨幅高达107%",
+    "zhSummary": "CVA的零售部分被认购超过6,300次，而XTX的被认购超过400次。",
+    "ts": "2026-12-30T07:26:13.290Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
+   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "AI chips",
+    "financing",
+    "openai"
+   ],
+   "summary": "The deal would be OpenAI’s first financing arrangement of this kind, according to the people.",
+   "publishedAt": "2026-12-30T03:26:19.000Z",
+   "id": "ad60a6442e535676",
+   "topics": [],
+   "entities": [
+    "OpenAI",
+    "Oracle"
+   ],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "甲骨文为 OpenAI 芯片筹集 160 亿美元融资：消息人士",
+    "zhSummary": "知情人士称，这笔交易将是 OpenAI 的首个此类融资安排。",
+    "ts": "2026-12-30T07:26:13.953Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+   "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "sourceId": "ifanr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "AIGC",
+    "AI",
+    "Gemini"
+   ],
+   "summary": "圣诞节期间，有黑客给自己准备了一份来自谷歌的「圣诞礼物」——两款 Gemini 模型的代码。 谷歌昨晚发布公告，证实其托管 Gemini 模型的一个独立云端测试环境遭到入侵，涉及 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已经公开发布的 AI 模型。 攻击发生在当地时间 12 月 24 日和 25 日，黑客利用与谷歌员工身份凭证有关的安全漏洞，取得了上述两款模型相关版本的代码副本。 图｜官方博客 https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ 谷歌表示，安全团队已阻止黑客继续访问该测试环境，暂未发现模型遭到篡改、内部人员参与或客户数据、用户数据…",
+   "publishedAt": "2026-12-30T01:04:43.000Z",
+   "id": "95a818e3bc18c5fe",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [
+    "Google"
+   ],
+   "difficulty": "入门",
+   "importance": 78,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "[위차오 칭화대 교수 인터뷰] 시뮬레이션 넘어 현실로, 피지컬 AI의 다음을 묻다",
+   "url": "https://www.technologyreview.kr/%ec%9c%84%ec%b0%a8%ec%98%a4-%ec%b9%ad%ed%99%94%eb%8c%80-%ea%b5%90%ec%88%98-%ec%9d%b8%ed%84%b0%eb%b7%b0-%ec%8b%9c%eb%ae%ac%eb%a0%88%ec%9d%b4%ec%85%98-%eb%84%98%ec%96%b4-%ed%98%84%ec%8b%a4%eb%a1%9c/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "인공지능",
+    "LLM",
+    "MAPPO",
+    "MARL",
+    "다중 에이전트 강화학습"
+   ],
+   "summary": "MIT 테크놀로지 리뷰 ‘2026년 35세 미만 혁신가 35인(아태 지역)’에 선정된 칭화대 위차오 교수를 만나 다중 에이전트 협업 연구의 뒷이야기와 대규모 로봇 실험의 한계, 오픈AI의 GPT-6 등장 이후 로보틱스가 나아갈 방향을 들었다. The post [위차오 칭화대 교수 인터뷰] 시뮬레이션 넘어 현실로, 피지컬 AI의 다음을 묻다 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-29T21:00:00.000Z",
+   "id": "9d42cf219de8ba75",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 78,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "【专访清华大学于超教授】超越模拟走向现实，问物理AI的下一步是什么",
+    "zhSummary": "我们采访了入选《麻省理工科技评论》“2026 年 35 岁以下 35 名创新者（亚太区）”之一的清华大学于超教授，聆听了多智能体协作研究背后的故事、大规模机器人实验的局限性以及 OpenAI 的 GPT-6 出现后机器人技术的发展方向。 《麻省理工科技评论》首发【专访清华大学于超教授】超越模拟到现实，问物理AI的下一步是什么麻省理工学院技术",
+    "enTitle": "[Interview with Professor Yu Chao of Tsinghua University] Beyond simulation to reality, asking what’s next for physical AI",
+    "enSummary": "We met with Professor Yu Chao of Tsinghua University, who was selected as one of the MIT Technology Review’s ‘35 Innovators Under 35 in 2026 (Asia-Pacific Region)’, and heard the story behind multi-agent collaboration research, the limitations of large-scale robot experiments, and the direction robotics will take after the emergence of OpenAI’s GPT-6. The post [Interview with Professor Yu Chao of Tsinghua University] Beyond simulation to reality, asking what's next for physical AI appeared first on MIT Technology Review | MIT Technology",
+    "ts": "2026-12-30T07:26:16.951Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "日本今年IPO募资额缩水七成，退市数创下纪录",
+   "url": "https://36kr.com/newsflashes/4134346612581892?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "日本IPO市场正经历十多年来最差的一年，募资额下降逾70%。据日本证券交易所集团的数据，预计到今年年底，日本仅有56家公司上市，为2013年以来最低，低于2025年的66家。此外安永测算，IPO募资额预计从去年的1.3万亿日元降至约3600亿日元（约22亿美元）。（财联社）",
+   "publishedAt": "2026-12-30T06:34:51.000Z",
+   "id": "7cf4a0215b3de348",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 77,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "谁来管管港交所",
+   "url": "https://36kr.com/p/4134141213369862?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "作者 | 范亮 编辑 | 张帆 11月底至12月上旬，恒生科技指数一度回落至“924”行情前的低点；12月16日，恒生指数也触及2025年4月以来的低位。拉长周期来看，恒指与恒科在全球主要权益指数中均处于靠后位置。 与此同时，此前火热的赴港IPO浪潮也在退火。尽管7月港交所全面放开“非公开递表”导致大量项目转入水下，公开递表数几乎归零，8月递表有效期延长也减少了重复申报，但 即便剔除这些规则扰动，7月以来的月度新受理IPO数量大概率仍较上半年有所滑坡。 新股的赚钱效应同样大幅缩水。万得数据显示， 2026年以来新上市的130余只股票中，截至12月24日，已有近百只跌破发行价，破发率超过七成。 从2022—2024年的持续低迷，到2025年规则松绑后的IPO大年，再到如今二级行情与上市节奏双双回落，究竟是什么又一次把港股带入谷底？ 图：2026年以来港…",
+   "publishedAt": "2026-12-30T03:23:38.000Z",
+   "id": "5fca129eb885c41d",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 77,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "半年少卖2300万瓶，牛栏山的生意也不好做了",
+   "url": "https://www.tmtpost.com/8257282.html",
+   "source": "钛媒体",
+   "sourceId": "tmtpost",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [
+    "投稿"
+   ],
+   "summary": "文 | 酒周志 从品牌气质来看，岳云鹏与牛栏山倒是颇为契合。接地气，有大众基础，也没有特别强的距离感。但酒周志更想知道的是，一个年轻人在手机上看到岳云鹏推荐牛栏山之后，会在什么时间、什么地点、和什么人一起，把这瓶酒喝掉？ 12月25日，一位顺鑫农业的投资者，在深交所互动易平台上，一口气向公司抛出了好几个问题。 董事长为什么还没有选出来？屠宰业务为什么要坚持？三季度为什么亏损这么多？三年复兴究竟有什么具体措施？ 最后，他问了一句，面对光瓶酒市场被逐步蚕食鲸吞，公司有没有什么办法？ 顺鑫农业给出的答复是，白酒业务将围绕“产品焕新提升年”，推进产品迭代、品牌焕新和营销体系优化。这是一段标准的上市公司董秘回复。 但如果翻开这家公司的财务报表，就不难理解这位投资者的焦虑。 2026年上半年，牛栏山最具代表性的一款产品，42度、500毫升装牛栏山陈酿酒，销售了1…",
+   "publishedAt": "2026-12-30T02:58:00.000Z",
+   "id": "5c4b311c5a964031",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 77,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr",
+   "url": "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "IPO-bound logistics company FarEye reported a consolidated net profit of ₹2.8 Cr in June 2026 quarter (Q1 FY27) against a loss of ₹10.6 Cr a year earlier. Operating revenue rose 26.9% to ₹74.2 Cr in the period under review from ₹58.5 Cr in Q1 FY26. FarEye’s revenue came mainly from subscriptions to its delivery management software, which grew 25.3% YoY to ₹61.4 Cr and accounted…",
+   "publishedAt": "2026-12-29T13:22:59.000Z",
+   "id": "57707bfe4238556c",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 77,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "FarEye 在 2027 财年第一季度扭亏为盈，报告利润为 2.8 Cr",
+    "zhSummary": "准备 IPO 的物流公司 FarEye 报告称，2026 年 6 月季度（2027 财年第一季度）的综合净利润为 2.8 印度卢比，而去年同期为亏损 10.6 印度卢比。回顾期内，营业收入从 2017 年的 58.5 卢比增长 26.9%，达到 74.2 卢比。",
+    "ts": "2026-12-30T07:26:18.652Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+   "url": "https://36kr.com/p/4127139571833353?f=rss",
+   "source": "36氪",
+   "sourceId": "36kr",
+   "sourceTier": 2,
+   "region": "CN",
+   "lang": "zh",
+   "categories": [],
+   "summary": "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。 据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发行渠道，背后工作室负责内容制作与Steam平台的发行、运营。 对于阅文来讲，选中背后工作室，是因为后者的游戏基因，以及在互动影游30多款不同类型的项目积累。 一个判断是，强用户留存和高付费，需要更贴近传统游戏的交互形式撑起来，只是在影视内容中插入一些二选一的选择，并不能有效拉升留存和付费，甚至可能反过来影响观看体验。 背后工作室创始人刘亦周2008年进入游戏行业，曾在老牌游戏公司第九城市任职，2014年开始创业做手游，曾作为制作人产出过《仙境传说》《我叫MT》等多款流水过亿的手游项目， 2023年底转向互动影游赛道。公司现有正…",
+   "publishedAt": "2026-12-30T06:50:50.000Z",
+   "id": "e9736e4863b8f753",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 76,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true
+  },
+  {
+   "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+   "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "Startup Stories",
+    "Follow Up"
+   ],
+   "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures, carbon reporting and supply chain regulations become more stringent across global markets, the ability to meet these evolving standards will increasingly determine which markets companies can access, the licences…",
+   "publishedAt": "2026-12-29T18:14:49.000Z",
+   "id": "53735d28083f258d",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 76,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Newtral 如何使用人工智能来结束制造商的合规困境",
+    "zhSummary": "对于制造商和出口商而言，合规性正在迅速从公司治理的优先事项转变为业务关键要求。随着可持续发展披露、碳报告和供应链法规变得更加严格",
+    "ts": "2026-12-30T07:26:19.461Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+   "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "On an acquisition spree, edtech major PhysicsWallah’s (PW) board has now approved the acquisition of up to 65.85% stake in Noida-based edtech company SmartSchool Education in a multi-tranche deal extending until FY32. The first tranche will involve the acquisition of up to 25.85% stake for a consideration of up to ₹43.72 Cr. The remaining 40% stake will be acquired in five subs…",
+   "publishedAt": "2026-12-29T14:48:35.000Z",
+   "id": "fe77663121de838c",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 76,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "PhysicsWallah 将收购 SmartSchool 的多数股权",
+    "zhSummary": "在大举收购中，教育科技巨头PhysicsWallah (PW) 董事会现已批准以多笔交易的方式收购总部位于诺伊达的教育科技公司SmartSchool Education 至多65.85% 的股权，交易期限将持续至2032财年。第一期",
+    "ts": "2026-12-30T07:26:20.477Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Hackers steal code of Google’s Carbon and Hydrogen models",
+   "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "NEWS",
+    "Security",
+    "The-Latest",
+    "Top Story 3",
+    "AI"
+   ],
+   "summary": "Hackers have stolen the code of two large language models developed by Google LLC. Gemini 4 Carbon, one of the affected algorithms, is the company’s most advanced publicly available LLM. Google stated in its breach disclosure today that the hackers also stole the code of its efficiency-optimized Gemini 4 Hydrogen model. The company says the […] The post Hackers steal code of Go…",
+   "publishedAt": "2026-12-29T23:24:25.000Z",
+   "id": "bee1617f73b78ab2",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "Google"
+   ],
+   "difficulty": "高级",
+   "importance": 75,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "黑客窃取谷歌碳和氢模型的代码",
+    "zhSummary": "黑客窃取了 Google LLC 开发的两种大型语言模型的代码。 Gemini 4 Carbon 是受影响的算法之一，是该公司最先进的公开法学硕士。谷歌在今天的违规披露中表示",
+    "ts": "2026-12-30T07:26:21.482Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Google says hacker stole code of two Gemini AI models",
+   "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+   "source": "iTnews Australia",
+   "sourceId": "itnews-au",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [],
+   "summary": "In data breach.",
+   "publishedAt": "2026-12-29T23:13:00.000Z",
+   "id": "ef39b70f1012b6c2",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "Google"
+   ],
+   "difficulty": "进阶",
+   "importance": 75,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "谷歌称黑客窃取了两个 Gemini AI 模型的代码",
+    "zhSummary": "在数据泄露中。",
+    "ts": "2026-12-30T07:26:22.327Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Why the best AI agents work at human speed",
+   "url": "https://www.techinasia.com/ai-agents-work-human-speed",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "Insights",
+    "Opinion",
+    "Premium Content",
+    "artificial intelligence"
+   ],
+   "summary": "AI produces work faster than we can check it. Here's why leaders should keep AI agents slow, small, and short before scaling.",
+   "publishedAt": "2026-12-30T01:00:35.000Z",
+   "id": "f4fb5906ed752622",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 74,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "为什么最好的人工智能代理以人类的速度工作",
+    "zhSummary": "人工智能产生工作的速度比我们检查它的速度快。这就是为什么领导者在扩展之前应该让人工智能代理保持缓慢、小型和短的状态。",
+    "ts": "2026-12-30T07:26:23.235Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Four predictions for cybersecurity in 2027",
+   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+   "source": "MIT Technology Review",
+   "sourceId": "mit-tr",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "Computing",
+    "App"
+   ],
+   "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United A…",
+   "publishedAt": "2026-12-29T10:00:00.000Z",
+   "id": "32bd3eb2707cc00f",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "Microsoft",
+    "Apple",
+    "Amazon"
+   ],
+   "difficulty": "入门",
+   "importance": 74,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "2027 年网络安全的四个预测",
+    "zhSummary": "在 2026 年的最后一段时间里，似乎每天都会传来有关另一次中断、漏洞、漏洞或网络攻击的消息。即使是世界上最大的公司或政府机构也未能幸免。 11 月的一周内，",
+    "ts": "2026-12-30T07:26:23.235Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge AI",
+   "sourceId": "theverge-ai",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [],
+   "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the pa…",
+   "publishedAt": "2026-12-29T13:00:00.000Z",
+   "id": "524079a6efac6965",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "Anthropic",
+    "Google"
+   ],
+   "difficulty": "进阶",
+   "importance": 72,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步",
+    "zhSummary": "提示您完成下一个 PowerPoint。 |图片：Anthropic / The Verge 克劳德版本的 Google Docs 非常有意义。如果你在工作中花了很多时间和克劳德在一起，而且我认识这样的人，那么为什么不找个方便的地方来",
+    "ts": "2026-12-30T07:26:23.788Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Chiratae-Backed Minus Zero Winds Down After Five Years",
+   "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Bengaluru-based autonomous driving startup Minus Zero is winding down operations after five years, with cofounder and CEO Gagandeep Reehal saying it could not turn its technological progress into a sustainable business within its funding runway. In a blog post, Reehal said the cofounders underestimated the time and support needed to commercialise the technology. He also disclos…",
+   "publishedAt": "2026-12-29T11:52:22.000Z",
+   "id": "3991097e3aa36744",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 72,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Chiratae 支持的负零在五年后结束",
+    "zhSummary": "总部位于班加罗尔的自动驾驶初创公司 Minus Zero 将在五年后结束运营，联合创始人兼首席执行官 Gagandeep Reehal 表示，该公司无法在其资金范围内将其技术进步转化为可持续发展的业务",
+    "ts": "2026-12-30T07:26:24.813Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+   "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "NEWS",
+    "The-Latest",
+    "AI robotics",
+    "AI startup funding"
+   ],
+   "summary": "Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” According to the announcement, the Series A funding round attracted more than 20 strategic and financial investors, including Ant Group, a [……",
+   "publishedAt": "2026-12-29T17:15:06.000Z",
+   "id": "c51dddab0e495dd9",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 71,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Robbyant 筹集 8.9 亿美元用于建造通用机器人“大脑”",
+    "zhSummary": "中国实体机器人人工智能公司上海蚂蚁罗比科技有限公司（最知名的名字为Robbyant）周一晚间宣布已筹集600万元人民币（约合8.9亿美元），用于开发更智能的机器人“大脑”。",
+    "ts": "2026-12-30T07:26:25.202Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
+   "url": "https://www.tahawultech.com/channel/ibm-and-mashreq-expand-long-standing-technology-partnership-to-advance-banking-modernisation/",
+   "source": "TahawulTech",
+   "sourceId": "tahawultech",
+   "sourceTier": 2,
+   "region": "ME",
+   "lang": "en",
+   "categories": [
+    "Channel",
+    "News",
+    "Vendor",
+    "advance banking modernisation",
+    "GITEX"
+   ],
+   "summary": "(L-R) Mohamed Abdel Razek (Group Head of Technology, Transformation & Information, Mashreq) with Shukri Eid (VP & GM, IBM Gulf Levant and Pakistan). At GITEX, IBM and Mashreq announced a new milestone in their long-standing technology partnership, expanding their collaboration across integration, middleware and data technologies to support the bank’s digital-first strategy. As…",
+   "publishedAt": "2026-12-30T06:00:54.000Z",
+   "id": "54e61a198daa68e9",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 69,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "IBM 和 Mashreq 扩大长期技术合作伙伴关系，推动银行业现代化",
+    "zhSummary": "（从左至右）Mohamed Abdel Razek（Mashreq 技术、转型与信息集团主管）与 Shukri Eid（IBM 海湾黎凡特和巴基斯坦副总裁兼总经理）。在 GITEX 上，IBM 和 Mashreq 宣布了其长期技术的新里程碑",
+    "ts": "2026-12-30T07:26:26.101Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "The five shifts that will define the future of learning in 2027",
+   "url": "https://yourstory.com/2026/12/the-five-shifts-that-will-define-the-future-of-learning-in-2027",
+   "source": "YourStory",
+   "sourceId": "yourstory",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [],
+   "summary": "Every so often, there is a silver bullet that is peddled as a way to improve education. Sometimes it’s a new device, a new policy, a new product or a new phrase that everyone rallies behind. Will 2027 be different? What should a child be able to do when no one is standing beside them with an answer? Across classrooms, assessments, and teachers, five shifts are taking shape. I t…",
+   "publishedAt": "2026-12-30T05:45:26.000Z",
+   "id": "5348ce453dc3528a",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 69,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "定义 2027 年学习未来的五个转变",
+    "zhSummary": "时不时地，就会出现一种改善教育的灵丹妙药。有时，它是一种新设备、一项新政策、一项新产品或一个新短语，受到所有人的支持。 2027 年会有所不同吗？孩子应该是什么样子",
+    "ts": "2026-12-30T07:26:27.023Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "Enterprise",
+    "Startups",
+    "AI compute",
+    "ai investment"
+   ],
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "publishedAt": "2026-12-29T15:45:00.000Z",
+   "id": "18ef0e044e7e08be",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    },
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 69,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "到 2027 年，人工智能的使用成本将变得更低，构建成本将更高",
+    "zhSummary": "AI 投资者和创始人预测，到 2027 年，情报成本将会降低，基础设施整合以及前沿实验室的定价能力将面临压力，从而重塑 AI 公司的竞争方式以及投资者的下一个赌注。",
+    "ts": "2026-12-30T07:26:27.407Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "ローカルLLMとは？必要なスペックやおすすめモデル、導入手順を解説！",
+   "url": "https://ainow.ai/2026/12/29/278766/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ad%25e3%2583%25bc%25e3%2582%25ab%25e3%2583%25abllm%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e5%25bf%2585%25e8%25a6%2581%25e3%2581%25aa%25e3%2582%25b9%25e3%2583%259a%25e3%2583%2583%25e3%2582%25af%25e3%2582%2584%25e3%2581%258a%25e3%2581%2599%25e3%2581%2599%25e3%2582%2581%25e3%2583%25a2%25e3%2583%2587",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "社外に出せない情報が多く、生成AIを仕事で使いたくても踏み切れない会社は少なくありません。本記事では、 ローカルLLMの意味と、自社に合うかを判断する方法 を2026年12月時点の情報で解説します。 ローカルLLMとは、自社のパソコンやサーバーの中で動かす文章生成AIです。入力した内容をAIの提供会社へ送らずに処理できるため、機密情報を扱う業務の選択肢になります。 ただし、自社で動かせば必ず安全で安いとは限りません。機器の性能が足りなければ動かず、管理を誤れば情報は漏れます。 本記事では、メモリ容量の目安と、パソコン1台で試してから社内に広げる手順を中心に紹介します。 読み終えるころには、 クラウド型とローカル型のどちらを選ぶか を、理由とともに社内で説明できるようになるでしょう。 ローカルLLMとは自社の機器で動かすAIのこと ローカルLLMとは…",
+   "publishedAt": "2026-12-29T14:24:34.000Z",
+   "id": "0c43aac6e5c41a4c",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 69,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "什么是本地LLM？讲解必要的规格、推荐型号、安装步骤！",
+    "zhSummary": "有很多信息不能在公司外部发布，很多公司即使想在工作中使用生成式人工智能也无法冒险。在本文中，我们将解释本地LLM的含义以及如何使用截至2026年12月的信息来确定它是否适合您的公司。本地LLM是一种在您自己的计算机或服务器上运行的文本生成AI。由于可以处理输入信息而无需将其发送给AI提供商，因此对于处理机密信息的企业来说这是一个选择。然而，内部运行并不一定意味着它会安全或便宜。设备性能不够就无法工作，管理不善就会泄露信息。",
+    "enTitle": "What is local LLM? Explaining the necessary specifications, recommended models, and installation procedures!",
+    "enSummary": "There is a lot of information that cannot be released outside the company, and many companies cannot take the plunge even if they want to use generative AI in their work. In this article, we will explain the meaning of local LLM and how to determine whether it is suitable for your company using information as of December 2026. Local LLM is a text generation AI that runs on your own computer or server. Since the input information can be processed without sending it to the AI ​​provider, it is an option for businesses that handle confidential information. However, running it in-house does not necessarily mean it will be safe or cheap. If the performance of the equipment is insufficient, it will not work, and if it is mismanaged, information will be leaked.",
+    "ts": "2026-12-30T07:26:31.637Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+   "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Maharashtra government has given bike taxi aggregators Ola, Uber and Rapido until January 31, 2027, to obtain the necessary licences and Regional Transport Office (RTO) approvals to operate in the state. Companies continuing to run unauthorised services after the deadline could face criminal action. The decision, announced by Transport Minister Pratap Sarnaik on December 29, gi…",
+   "publishedAt": "2026-12-29T14:24:27.000Z",
+   "id": "0cc1833ba5b83ed6",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 69,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "马哈拉施特拉邦政府允许 Uber、Rapido 在 1 月 31 日之前获得自行车出租车许可证",
+    "zhSummary": "马哈拉施特拉邦政府已规定自行车出租车聚合商 Ola、Uber 和 Rapido 在 2027 年 1 月 31 日之前获得在该州运营所需的许可证和地区交通办公室 (RTO) 批准。公司继续运营",
+    "ts": "2026-12-30T07:26:32.350Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI"
+   ],
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "publishedAt": "2026-12-30T00:02:26.000Z",
+   "id": "fb9eff87c6e7837a",
+   "topics": [],
+   "entities": [
+    "Meta"
+   ],
+   "difficulty": "进阶",
+   "importance": 68,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+    "zhSummary": "如果您认为有什么事情是私人的，请询问 Alexandr Wang 今天过得怎么样。",
+    "ts": "2026-12-30T07:26:32.736Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Vivo Y700 Pro Max Battery Is 12,300mAh, Bigger Than OPPO A7 Ultra's",
+   "url": "https://www.techloy.com/vivo-y700-pro-max-battery-release-date/",
+   "source": "Techloy",
+   "sourceId": "techloy",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "/ Consumer Tech",
+    "Vivo",
+    "Top Story"
+   ],
+   "summary": "Vivo is pushing smartphone battery capacity to a new level with the upcoming Y700 Pro Max. Its 12,300mAh battery is the largest the company has ever fitted into a phone, exceeding the 10,200mAh unit in the Y600 Pro by around 21%. The phone is set to launch in China on January 5, with Vivo highlighting other features such as an aviation-grade aluminium frame, reinforced glass an…",
+   "publishedAt": "2026-12-29T15:11:25.000Z",
+   "id": "28270cd46d1c36fd",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 67,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Vivo Y700 Pro Max 电池为 12,300mAh，比 OPPO A7 Ultra 还要大",
+    "zhSummary": "Vivo 即将推出的 Y700 Pro Max 将智能手机电池容量推向新水平。其 12,300mAh 电池是该公司有史以来安装在手机中的最大电池，比 Y600 Pro 的 10,200mAh 电池高出约 21%。电话",
+    "ts": "2026-12-30T07:26:34.550Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "India probes CoinSwitch over $5b in cross-border crypto flows",
+   "url": "https://www.techinasia.com/news/india-probes-coinswitch-5b-crossborder-crypto-flows",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Crypto",
+    "Fintech",
+    "News",
+    "coinswitch",
+    "cryptocurrency"
+   ],
+   "summary": "India had 44 million verified crypto registrations across 55 platforms as of October.",
+   "publishedAt": "2026-12-30T07:22:25.000Z",
+   "id": "47bf3ebbf2d434ed",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "印度对 CoinSwitch 超过 50 亿美元的跨境加密货币流动进行调查",
+    "zhSummary": "截至 10 月，印度在 55 个平台上有 4400 万个经过验证的加密货币注册。",
+    "ts": "2026-12-30T07:26:35.444Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "China Merchants Bank joins Ant’s cross-border blockchain",
+   "url": "https://www.techinasia.com/news/china-merchants-bank-joins-ants-crossborder-blockchain",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Fintech",
+    "News",
+    "Ant International",
+    "blockchain",
+    "China Merchants Bank"
+   ],
+   "summary": "The tie-up enables 24/7, real-time cross-border fund transfers and liquidity management across mainland China, Hong Kong, and Singapore.",
+   "publishedAt": "2026-12-30T06:39:44.000Z",
+   "id": "55efc39b1a2fb8a9",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "招商银行加入蚂蚁跨境区块链",
+    "zhSummary": "此次合作可实现中国大陆、香港和新加坡的 24/7 实时跨境资金转账和流动性管理。",
+    "ts": "2026-12-30T07:26:36.525Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Indian healthtech startup Even stops renewing outpatient plans",
+   "url": "https://www.techinasia.com/news/indian-healthtech-startup-stops-renewing-outpatient-plans",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Startups",
+    "even healthcare",
+    "India",
+    "insurtech"
+   ],
+   "summary": "The company cited changes to Reserve Bank of India (RBI) guidelines that affected its Unified Payments Interface (UPI)-enabled cashless claims facility.",
+   "publishedAt": "2026-12-30T06:37:53.000Z",
+   "id": "623de9608b01c6cd",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "印度医疗科技初创公司 Even 停止更新门诊计划",
+    "zhSummary": "该公司援引印度储备银行（RBI）指导方针的变化，影响了其支持统一支付接口（UPI）的无现金索赔设施。",
+    "ts": "2026-12-30T07:26:37.642Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Binance heist fuels North Korea’s record $6.9b crypto haul",
+   "url": "https://www.techinasia.com/news/binance-heist-fuels-north-koreas-record-695b-crypto-haul",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Crypto",
+    "News",
+    "Binance",
+    "cybersecurity",
+    "North Korea"
+   ],
+   "summary": "About 70% of cyberattacks in South Korea targeted private firms; 30% hit government bodies.",
+   "publishedAt": "2026-12-30T06:00:29.000Z",
+   "id": "44f28aa8cbdefeec",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "币安抢劫案助朝鲜加密货币价值创纪录 6.9 亿美元",
+    "zhSummary": "韩国约 70% 的网络攻击针对私营企业； 30%袭击了政府机构。",
+    "ts": "2026-12-30T07:26:38.403Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "India’s Defence AI And The Missing Link",
+   "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "In-Depth",
+    "Ai Shift",
+    "The AI Shift"
+   ],
+   "summary": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may capture images, a radar may detect unusual activity and an intelligence platform may hold relevant data, but piecing everything together is still an arduous task. This is where the next big opportunity lies for India, and homegrown defence A…",
+   "publishedAt": "2026-12-30T05:30:48.000Z",
+   "id": "a6708d3f1a575718",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "印度的国防人工智能和缺失的环节",
+    "zhSummary": "对于一个国家的国防军来说，获得更多情报并不意味着更容易做出决策。无人机可以捕获图像，雷达可以检测异常活动，情报平台可以保存相关信息",
+    "ts": "2026-12-30T07:26:39.449Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Singapore urges firms to tighten cybersecurity after breaches",
+   "url": "https://www.techinasia.com/news/singapore-urges-firms-tighten-cybersecurity-breaches",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Changi Airport Group",
+    "cybersecurity",
+    "Singapore",
+    "Singapore Pools"
+   ],
+   "summary": "Singapore Pools said data on about 494,000 people was compromised.",
+   "publishedAt": "2026-12-30T05:14:27.000Z",
+   "id": "511471972e88149e",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "新加坡敦促企业在违规后加强网络安全",
+    "zhSummary": "新加坡博彩公司表示，约有 494,000 人的数据遭到泄露。",
+    "ts": "2026-12-30T07:26:40.352Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Xpeng expects humanoid robots to out-earn cars in 3-4 years",
+   "url": "https://www.techinasia.com/news/xpeng-expects-humanoid-robots-outearn-cars-34-years",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Artificial Intelligence",
+    "News",
+    "Robotics",
+    "China",
+    "He Xiaopeng"
+   ],
+   "summary": "The company plans to start mass production of its IRON humanoid robot in January 2027.",
+   "publishedAt": "2026-12-30T04:25:05.000Z",
+   "id": "845dddcc5cf2bd97",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "小鹏汽车预计人形机器人的收入将在 3-4 年内超过汽车",
+    "zhSummary": "该公司计划于 2027 年 1 月开始大规模生产 IRON 人形机器人。",
+    "ts": "2026-12-30T07:26:41.427Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+   "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Inc42 Daily Brief"
+   ],
+   "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out to build an indigenous self-driving stack, the startup is now shutting shop. Despite public-street trials, automaker tie-ups, and a lean AI bet, it appears to have run out of runway. So, what went wrong? The Viability Question: The startup attributed its demise to the expensive…",
+   "publishedAt": "2026-12-30T02:30:51.000Z",
+   "id": "1e0337e3f529e3c5",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "负零之路的尽头、FarEye 文件 DRHP 等",
+    "zhSummary": "又一家初创公司落入尘埃 这是负零之路的尽头。在着手建立本土自动驾驶堆栈五年后，这家初创公司现在关门了。尽管进行了公共街道试验、汽车制造商合作以及精益生产",
+    "ts": "2026-12-30T07:26:42.664Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Ensign InfoSecurity appoints new chairman from January 2027",
+   "url": "https://www.techinasia.com/news/ensign-infosecurity-appoints-chairman-january-2027",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "News",
+    "cybersecurity",
+    "David Koh",
+    "Ensign InfoSecurity",
+    "Singapore"
+   ],
+   "summary": "Koh spent 42 years in public service, including 11 years as the founding chief executive of the Cyber Security Agency of Singapore.",
+   "publishedAt": "2026-12-30T02:17:54.000Z",
+   "id": "a4b79eaaf61b50b9",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Ensign InfoSecurity 任命新董事长 2027 年 1 月起",
+    "zhSummary": "Koh 在公共服务领域工作了 42 年，其中 11 年担任新加坡网络安全局的创始首席执行官。",
+    "ts": "2026-12-30T07:26:43.492Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Who’s investing in India’s education startups?",
+   "url": "https://www.techinasia.com/whos-investing-indias-education-startups",
+   "source": "Tech in Asia",
+   "sourceId": "techinasia",
+   "sourceTier": 1,
+   "region": "SEA",
+   "lang": "en",
+   "categories": [
+    "Investments",
+    "Premium Content",
+    "edtech",
+    "edtech in india",
+    "edtech investment"
+   ],
+   "summary": "We've compiled a list of investors pouring money into India’s education startups.",
+   "publishedAt": "2026-12-30T02:00:00.000Z",
+   "id": "70844beb6cd680bc",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 66,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "谁在投资印度的教育初创企业？",
+    "zhSummary": "我们编制了一份向印度教育初创企业注入资金的投资者名单。",
+    "ts": "2026-12-30T07:26:44.314Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge AI",
+   "sourceId": "theverge-ai",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [],
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to deve…",
+   "publishedAt": "2026-12-29T13:57:14.000Z",
+   "id": "89b4b847bd813add",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "高级",
+   "importance": 64,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "几个月来，PlayStation 一直在根据你的个人数据训练人工智能",
+    "zhSummary": "尽管索尼上周才通知用户这一变化，但在过去几个月里，索尼可能一直在使用从 PlayStation 账户自动收集的个人数据来训练其人工智能系统。根据发送至的通知",
+    "ts": "2026-12-30T07:26:44.919Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "sourceId": "theverge-ai",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [],
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over polic…",
+   "publishedAt": "2026-12-29T13:00:00.000Z",
+   "id": "76c1fb5ac29d8d0e",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    },
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 64,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "国会大型科技计划指南",
+    "zhSummary": "民主党人在 2026 年中期选举中谈论了一场关于大型科技和人工智能监管的大游戏。到 1 月 3 日，他们将有机会将这些计划付诸实施。这次选举的主要内容是关于问责制和",
+    "ts": "2026-12-30T07:26:45.417Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Saudi healthtech Wafi Health attracts angel investment to accelerate expansion",
+   "url": "https://www.wamda.com/2026/12/saudi-healthtech-wafi-health-attracts-angel-investment-accelerate-expansion",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Saudi Arabia-based healthtech startup Wafi Health has closed a pre-seed funding round with participation from a group of angel investors. Neither the funding amount nor the identities of the investors were disclosed. Founded in 2023 by Hossam Al Jamal and Ahmed Elabbad, Wafi Health operates an AI-powered healthcare marketplace that enables users to discover, compare and book me…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "2809857926d2e0c9",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 64,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "沙特健康科技 Wafi Health 吸引天使投资加速扩张",
+    "zhSummary": "总部位于沙特阿拉伯的健康科技初创公司 Wafi Health 已完成一轮种子前融资，天使投资人参与其中。资金金额和投资者身份均未披露。成立于 2023 年",
+    "ts": "2026-12-30T07:26:46.883Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AI Video Generation in 2026: Where Seedance Stands and What to Expect from Seedance 3.0",
+   "url": "https://www.techloy.com/ai-video-generation-in-2026-where-seedance-stands-and-what-to-expect-from-seedance-3-0/",
+   "source": "Techloy",
+   "sourceId": "techloy",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "Generative AI",
+    "Featured"
+   ],
+   "summary": "AI video generation has moved quickly. Two years ago, most tools produced a few seconds of short, shaky footage. Today, creators talk about multi-shot scenes, built-in sound and clips that run for half a minute. One model family has been at the center of much of that conversation: ByteDance's Seedance. With each release, people ask the same question, which is what the next vers…",
+   "publishedAt": "2026-12-30T06:33:57.000Z",
+   "id": "7932a2433b7860dd",
+   "topics": [],
+   "entities": [
+    "字节跳动"
+   ],
+   "difficulty": "进阶",
+   "importance": 63,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "2026 年人工智能视频生成：Seedance 的现状以及对 Seedance 3.0 的期望",
+    "zhSummary": "人工智能视频生成发展迅速。两年前，大多数工具都会生成几秒钟的短的、不稳定的镜头。今天，创作者谈论多镜头场景、内置声音和时长半分钟的剪辑。一个模范家庭已经",
+    "ts": "2026-12-30T07:26:47.872Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+   "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "NEWS",
+    "The-Latest",
+    "Top Story 6",
+    "AI era"
+   ],
+   "summary": "Meta Platforms Inc. Chief AI Officer Alexandr Wang has found himself in hot water after being recorded privately telling a meeting of startup founders that humans are “retards” next to artificial intelligence technology. He also warned that AI could ultimately render humans “obsolete.” “Humans are so stupid,” said the 29-year-old executive (pictured), who was handpicked […] The…",
+   "publishedAt": "2026-12-30T02:13:26.000Z",
+   "id": "7775f0ae2dfc1125",
+   "topics": [],
+   "entities": [
+    "Meta"
+   ],
+   "difficulty": "进阶",
+   "importance": 63,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Meta 的人工智能负责人 Alexandr Wang 表示人类是“弱智”，并预测人类很快就会“过时”",
+    "zhSummary": "Meta Platforms Inc. 首席人工智能官亚历山大·王 (Alexandr Wang) 发现自己陷入了困境，因为他在一次初创公司创始人会议上私下表示，与人工智能技术相比，人类是“弱智”。他还警告",
+    "ts": "2026-12-30T07:26:49.010Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+   "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+   "source": "YourStory",
+   "sourceId": "yourstory",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [],
+   "summary": "Listed edtech company PhysicsWallah (PW) plans to acquire SmartSchool, a digital technology platform focused on K-12 students, and strengthen its presence in the institutional education segment. Noida-headquartered PW will initially pay Rs 43.72 crore to acquire a 25.85% stake. It later plans to acquire another 40% through five tranches spread across FY28 to FY32, subject to te…",
+   "publishedAt": "2026-12-29T17:13:31.000Z",
+   "id": "607b1d1bfa958aab",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 63,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "PhysicsWallah 收购数字学习平台 SmartSchool",
+    "zhSummary": "上市教育科技公司PhysicsWallah (PW) 计划收购专注于K-12 学生的数字技术平台SmartSchool，并加强其在机构教育领域的影响力。总部位于诺伊达的 PW 将首先支付卢比",
+    "ts": "2026-12-30T07:26:50.027Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Remote-Ready Creative Careers: How Young Indians Are Upskilling in Design and Marketing From Their Laptops",
+   "url": "https://www.techloy.com/remote-ready-creative-careers-how-young-indians-are-upskilling-in-design-and-marketing-from-their-laptops/",
+   "source": "Techloy",
+   "sourceId": "techloy",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "Remote Work",
+    "Featured"
+   ],
+   "summary": "TL;DR: Online learning makes UI/UX design and digital marketing more accessible to young Indians. Affordable software, classes, and practical projects help learners build portfolios and pursue freelance assignments or remote jobs from home. A student in Indore can learn app design on a secondhand laptop and apply for a Bengaluru internship. A commerce graduate in Jaipur can hel…",
+   "publishedAt": "2026-12-29T15:58:54.000Z",
+   "id": "90da102064812c4b",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 63,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "远程创意职业：年轻的印度人如何通过笔记本电脑提高设计和营销技能",
+    "zhSummary": "TL;DR：在线学习使年轻的印度人更容易理解 UI/UX 设计和数字营销。价格实惠的软件、课程和实践项目可帮助学习者建立作品集并在家中从事自由职业或远程工作。",
+    "ts": "2026-12-30T07:26:50.776Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "OpenAI",
+    "Anthropic",
+    "ai safety"
+   ],
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "publishedAt": "2026-12-28T21:27:00.000Z",
+   "id": "66c71fc92415d705",
+   "topics": [
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Perplexity"
+   ],
+   "difficulty": "进阶",
+   "importance": 63,
+   "plainHint": "又有人把 AI 的\"脑子\"升级了一代",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "猜词游戏能否控制人工智能？",
+    "zhSummary": "Perplexity 提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。",
+    "ts": "2026-12-30T07:26:50.776Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "Startups",
+    "Transportation",
+    "Venture",
+    "Exclusive"
+   ],
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "publishedAt": "2026-12-29T23:23:56.000Z",
+   "id": "29ae1c99e9ac5869",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 62,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
+    "zhSummary": "以下是我们最喜欢的一些项目列表，涵盖网络安全和国防、人工智能、电动汽车和自动驾驶汽车、风险投资和气候技术。",
+    "ts": "2026-12-30T07:26:51.163Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "우주 시대 70주년, 2027년 궤도 너머에선 무슨 일이 펼쳐질까",
+   "url": "https://www.technologyreview.kr/%ec%9a%b0%ec%a3%bc-%ec%8b%9c%eb%8c%80-70%ec%a3%bc%eb%85%84-2027%eb%85%84-%ea%b6%a4%eb%8f%84-%eb%84%88%eb%a8%b8%ec%97%90%ec%84%a0-%eb%ac%b4%ec%8a%a8-%ec%9d%bc%ec%9d%b4-%ed%8e%bc%ec%b3%90%ec%a7%88/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "우주",
+    "NASA",
+    "남극",
+    "달",
+    "스타십"
+   ],
+   "summary": "2027년에는 세계 최초의 민간 우주정거장과 달·화성 탐사 임무가 추진되는 가운데 궤도 데이터센터, 우주 거울 개발과 미국의 우주 예산이 우주 분야의 주요 변수로 떠오를 전망이다. The post 우주 시대 70주년, 2027년 궤도 너머에선 무슨 일이 펼쳐질까 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-29T21:00:00.000Z",
+   "id": "7b283e0b3dffeb71",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 62,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "太空时代70周年，2027年轨道外会发生什么？",
+    "zhSummary": "2027年，在全球首个私人空间站以及月球、火星探测任务推进的同时，轨道数据中心、太空镜的发展以及美国太空预算预计将成为太空领域的主要变量。太空时代 70 周年后，2027 年轨道外将发生什么，首次登上《麻省理工科技评论》|麻省理工学院技术评论韩国。",
+    "enTitle": "70th anniversary of the space age, what will happen beyond orbit in 2027?",
+    "enSummary": "In 2027, while the world's first private space station and exploration missions to the Moon and Mars are being promoted, the development of orbital data centers, space mirrors, and the U.S. space budget are expected to emerge as major variables in the space field. The post 70th anniversary of the space age, what will happen beyond orbit in 2027 appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:26:53.771Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch AI",
+   "sourceId": "techcrunch-ai",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "Robotics",
+    "electric vehicles",
+    "Exclusive",
+    "humanoids"
+   ],
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "publishedAt": "2026-12-29T20:15:00.000Z",
+   "id": "a4bdefb2a7a52811",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 62,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图",
+    "zhSummary": "小鹏汽车创始人兼首席执行官何小鹏告诉 TechCrunch，他预计公司的人形机器人业务在三到四年内将产生比汽车业务更多的利润。",
+    "ts": "2026-12-30T07:26:54.156Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "source": "MIT Technology Review",
+   "sourceId": "mit-tr",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "Space",
+    "App",
+    "MIT Technology Review Explains"
+   ],
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian dirt. The regolith looked like…",
+   "publishedAt": "2026-12-29T10:00:00.000Z",
+   "id": "64c735802be4b0c3",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "Arm"
+   ],
+   "difficulty": "入门",
+   "importance": 62,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "我们如何知道何时发现了地球以外的生命？",
+    "zhSummary": "麻省理工科技评论解释：让我们的作者解开复杂、混乱的科学技术世界，帮助您了解接下来会发生什么。您可以在此处阅读该系列的更多内容。五十年前，一个笨拙的机器人独自站立",
+    "ts": "2026-12-30T07:26:54.156Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "NEWS",
+    "The-Latest",
+    "AI valuation",
+    "Anthropic"
+   ],
+   "summary": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI doesn’t have any meaningful path to generating consistent revenue after it […] Th…",
+   "publishedAt": "2026-12-29T03:32:20.000Z",
+   "id": "385d37ab40eead82",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "difficulty": "进阶",
+   "importance": 60,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "据报道，增长停滞和成本飙升威胁着 OpenAI 1T 美元的 IPO 计划",
+    "zhSummary": "据英国《金融时报》报道，OpenAI Group PBC 首次公开募股的潜在投资者正在重新考虑这一想法，因为他们担心其收入根本无法证明其拟议估值合理。",
+    "ts": "2026-12-30T07:26:54.156Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "sourceId": "theverge-ai",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [],
+   "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The N…",
+   "publishedAt": "2026-12-29T22:44:41.000Z",
+   "id": "1461092aedd15980",
+   "topics": [],
+   "entities": [
+    "Meta"
+   ],
+   "difficulty": "进阶",
+   "importance": 59,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Meta 的人工智能负责人称人类“愚蠢”，并预测后人工智能社会将出现人类无法工作的情况",
+    "zhSummary": "Meta 首席人工智能官 Alexandr Wang 于 2026 年 6 月 4 日在旧金山举行的彭博科技会议上发表讲话。照片：Bloomberg via Getty Images Meta 29 岁的人工智能主管 Alexandr Wang 在一家初创公司创始人的房间里对一屋子的初创公司创始人说道。",
+    "ts": "2026-12-30T07:26:54.825Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+   "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "NEWS",
+    "Security",
+    "The-Latest",
+    "Alpine Linux",
+    "Amazon Linux"
+   ],
+   "summary": "Researchers at vulnerability patching startup Wakefield today published details of a 26-year-old bug in the GNU C Library that can give a local user root access on most major Linux distributions through standard “set user identification” programs such as su. Tracked as CVE-2026-136270, the bug was patched upstream on Dec. 8, but according to the […] The post 26-year-old GNU C L…",
+   "publishedAt": "2026-12-29T22:28:07.000Z",
+   "id": "0615025a0845ce46",
+   "topics": [],
+   "entities": [
+    "Amazon"
+   ],
+   "difficulty": "进阶",
+   "importance": 59,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "已有 26 年历史的 GNU C 库错误可以让本地用户在大多数主要 Linux 发行版上获得 root 权限",
+    "zhSummary": "漏洞修补初创公司 Wakefield 的研究人员今天发布了 GNU C 库中一个已有 26 年历史的错误的详细信息，该错误可以通过标准的“设置用户标识”为本地用户提供大多数主要 Linux 发行版上的 root 访问权限",
+    "ts": "2026-12-30T07:26:55.483Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Even Healthcare ends OPD plan renewals, cites RBI guidelines",
+   "url": "https://yourstory.com/2026/12/even-healthcare-ends-opd-plan-renewals",
+   "source": "YourStory",
+   "sourceId": "yourstory",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [],
+   "summary": "Bengaluru-based managed healthcare startup Even Healthcare has stopped renewing its outpatient department (OPD) insurance and Even Care plans from December 29, citing changes in Reserve Bank of India (RBI) guidelines that have affected its UPI-enabled cashless claims facility. In a letter to members reviewed by YourStory, Even Healthcare Co-founder and CEO Mayank Banerjee said…",
+   "publishedAt": "2026-12-30T04:35:41.000Z",
+   "id": "ca58156eaae5b9a4",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "甚至医疗保健部门也终止了 OPD 计划续订，引用了印度储备银行 (RBI) 的指导方针",
+    "zhSummary": "总部位于班加罗尔的管理医疗保健初创公司 Even Healthcare 已从 12 月 29 日起停止更新其门诊部 (OPD) 保险和 Even Care 计划，理由是印度储备银行 (RBI) 指南的变化影响了其业务。",
+    "ts": "2026-12-30T07:26:57.042Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "GAMING: The Infinite Lives 2026 wrap",
+   "url": "https://www.startupdaily.net/after-hours/gaming/gaming-the-infinite-lives-2026-wrap/",
+   "source": "Startup Daily",
+   "sourceId": "startupdaily",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "Gaming",
+    "contributor post",
+    "games industry",
+    "Games review",
+    "Infinite Lives"
+   ],
+   "summary": "The stats, Harrison's favourite articles for 2026, and my thoughts on making money out of games writing.",
+   "publishedAt": "2026-12-30T03:55:51.000Z",
+   "id": "01912e67589729dd",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "游戏：无限生命 2026 年总结",
+    "zhSummary": "统计数据、哈里森 2026 年最喜欢的文章，以及我对通过游戏写作赚钱的想法。",
+    "ts": "2026-12-30T07:26:57.954Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+   "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers that an unauthorised party accessed one of its application programming interfaces (APIs), potentially exposing email addresses and phone numbers. In an email to users, the publication said the incident occurred in the last week of November 2026.…",
+   "publishedAt": "2026-12-29T16:26:05.000Z",
+   "id": "9068980a0e4307f0",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "印度快递的数据泄露暴露了电子邮件 ID 和电话号码",
+    "zhSummary": "媒体出版物《印度快报》（数字版）遭遇网络安全事件。该媒体门户已通知其订阅者，未经授权的一方访问了其应用程序编程接口 (API) 之一，可能会",
+    "ts": "2026-12-30T07:26:58.980Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+   "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek Bhardwaj, in connection with the GainBitcoin crypto fraud case. In a statement, the CBI said that the chargesheets have been filed in courts in Delhi and Pune. The scheme allegedly operated between 2014 and 2017, attracting investors acro…",
+   "publishedAt": "2026-12-29T16:20:05.000Z",
+   "id": "47aea6dab479dd84",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "GainBitcoin 骗局：CBI 对 23 名被告提出两份指控表",
+    "zhSummary": "中央调查局 (CBI) 已针对 GainBitcoin 加密货币欺诈案对 23 人提出两份指控，其中包括涉嫌策划者 Ajay Bhardwaj 和 Vivek Bhardwaj。 CBI 在一份声明中表示",
+    "ts": "2026-12-30T07:26:59.863Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+   "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from the Insurance Regulatory and Development Authority of India (IRDAI) to commence general insurance operations in India. In a regulatory filing with the exchanges, JFS said that IRDAI granted the certificate of registration to the joint venture via…",
+   "publishedAt": "2026-12-29T16:14:43.000Z",
+   "id": "844a98679c43f5ec",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Jio Allianz 获得 IRDAI 批准进入印度普通保险市场",
+    "zhSummary": "Jio Allianz 是 Jio Financial Services (JFS) 与德国保险巨头 Allianz 之间的合资企业 (JV)，已获得印度保险监管和发展局 (IRDAI) 的批准，可开展一般保险业务",
+    "ts": "2026-12-30T07:27:00.866Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Telangana Extends EV Road Tax Exemption By A Year",
+   "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "To spur the adoption of electric vehicles (EVs) in the state, the Telangana government has extended its full waiver on road tax and registration fees for EVs by another year, until December 31, 2027. Formal orders on the extension will be issued shortly. Transport Minister Ponnam Prabhakar made the announcement in the state legislative assembly today, following representations…",
+   "publishedAt": "2026-12-29T15:45:18.000Z",
+   "id": "ec965153d8ff68d3",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Telangana 将电动汽车道路税豁免延长一年",
+    "zhSummary": "为了刺激电动汽车 (EV) 在该州的普及，特伦甘纳邦政府已将电动汽车道路税和登记费的完全豁免期限再延长一年，直至 2027 年 12 月 31 日。有关延期的正式命令将在",
+    "ts": "2026-12-30T07:27:02.112Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Human in the Loopとは？AIエージェントの承認の決め方と手順を解説",
+   "url": "https://ainow.ai/2026/12/29/278776/?utm_source=rss&utm_medium=rss&utm_campaign=human-in-the-loop%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259fai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e6%2589%25bf%25e8%25aa%258d%25e3%2581%25ae%25e6%25b1%25ba%25e3%2582%2581%25e6%2596%25b9%25e3%2581%25a8%25e6%2589%258b%25e9%25a0%2586%25e3%2582%2592",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "AIエージェントに仕事を任せたいものの、誤ったメールの送信やデータの削除が心配で、踏み切れない会社は少なくありません。本記事では、 AIの操作に人の承認を挟む基準と手順 を2026年12月時点の情報で解説します。 Human in the Loop（ヒューマン・イン・ザ・ループ）とは、AIの処理の途中に人が入り、確認や承認、修正を行う仕組みです。頭文字から「HITL」とも呼ばれます。 ただし、すべての操作に承認を求めると、担当者は内容を読まずに承認するようになります。大切なのは、人が見る操作を絞ることです。 本記事では、承認が必要な操作の選び方と、承認画面に載せる情報を中心に紹介します。 読み終えるころには、 自社のAIエージェントのどの操作で人が承認するか を、表にして関係者へ説明できるようになるでしょう。 Human in the Loopとは人…",
+   "publishedAt": "2026-12-29T14:41:37.000Z",
+   "id": "8e1825027b01c648",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "什么是人在循环？解释如何决定人工智能代理的批准和程序",
+    "zhSummary": "许多公司希望将工作委托给人工智能代理，但由于担心发送错误的电子邮件或删除数据而无法这样做。在本文中，我们将解释截至 2026 年 12 月使用信息进行人工智能操作需要人工批准的标准和程序。人在循环是一个人进入人工智能处理过程进行检查、批准和纠正的系统。根据其首字母，它也被称为“HITL”。但是，如果您的每项操作都需要批准，则负责人将在不阅读内容的情况下批准。",
+    "enTitle": "What is Human in the Loop? Explaining how to decide on AI agent approval and the procedure",
+    "enSummary": "Many companies would like to entrust work to AI agents, but are unable to do so because they are worried about sending the wrong email or deleting data. In this article, we will explain the standards and procedures for requiring human approval for AI operations using information as of December 2026. Human in the Loop is a system in which a person enters the process of AI processing to check, approve, and make corrections. It is also called \"HITL\" from its initial letter. However, if you require approval for every action, the person in charge will approve without reading the content.",
+    "ts": "2026-12-30T07:27:05.357Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "フィジカルAIとは？生成AIとの違いや活用事例、導入の進め方を解説！",
+   "url": "https://ainow.ai/2026/12/29/278759/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%2595%25e3%2582%25a3%25e3%2582%25b8%25e3%2582%25ab%25e3%2583%25abai%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%2594%259f%25e6%2588%2590ai%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e6%25b4%25bb%25e7%2594%25a8%25e4%25ba%258b%25e4%25be%258b%25e3%2580%2581%25e5%25b0%258e",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "「フィジカルAI」という言葉を聞く機会は増えたものの、自社の仕事とどう関係するのかは見えにくいものです。本記事では、 フィジカルAIの意味と、自社で試すまでの進め方 を2026年12月時点の情報で解説します。 フィジカルAIとは、カメラやセンサーで周囲をとらえ、ロボットや機械を動かして仕事をするAIです。文章や画像を作る生成AIとは出力の形が異なりますが、生成AIの技術を組み込む場合もあります。 言葉の印象だけで導入を決めると、任せる作業が決まらないまま高額な機器を選ぶことになりかねません。反対に「まだ先の話」と見送れば、人手が足りない作業を見直す機会を逃します。 本記事では、国内企業の発表をもとにした事例と、最初に試す作業の選び方を中心に紹介します。 読み終えるころには、 自社で試す価値がある作業を1つ選び 、メーカーに何を相談すべきかを説明できる…",
+   "publishedAt": "2026-12-29T14:23:42.000Z",
+   "id": "96ad624d0efb218c",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "什么是物理人工智能？解释与生成式人工智能的区别、使用示例以及如何继续实施！",
+    "zhSummary": "尽管有更多机会听到“物理人工智能”这个术语，但很难看出它与您公司的工作有何关系。在本文中，我们将使用截至 2026 年 12 月的信息解释物理 AI 的含义以及如何进行，直到您在公司尝试为止。物理 AI 是指通过摄像头和传感器捕捉周围环境并移动机器人和机器来执行工作的 AI。输出格式与创建句子和图像的生成式人工智能不同，但在某些情况下可能会合并生成式人工智能技术。",
+    "enTitle": "What is physical AI? Explaining the difference with generative AI, usage examples, and how to proceed with implementation!",
+    "enSummary": "Although there are more opportunities to hear the term \"physical AI,\" it is difficult to see how it relates to your company's work. In this article, we will explain the meaning of physical AI and how to proceed until you try it at your company using information as of December 2026. Physical AI is AI that captures the surroundings with cameras and sensors and moves robots and machines to perform work. The output format is different from generative AI that creates sentences and images, but generative AI technology may be incorporated in some cases.",
+    "ts": "2026-12-30T07:27:07.282Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Centre Says No Plans To Introduce Regulatory Framework For Cryptocurrency",
+   "url": "https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/",
+   "source": "Inc42",
+   "sourceId": "inc42",
+   "sourceTier": 1,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [
+    "News"
+   ],
+   "summary": "The Centre does not plan to introduce a “comprehensive regulatory framework” for cryptocurrency exchanges and digital asset service providers in India, even as frauds within the sector intensify. In a written response to the Rajya Sabha today, MoS for finance ministry Pankaj Chaudhary said crypto assets remain unregulated in the country in a written reply. However, crypto asset…",
+   "publishedAt": "2026-12-29T11:36:21.000Z",
+   "id": "d1245515a0380fdf",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 57,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "该中心表示没有计划引入加密货币监管框架",
+    "zhSummary": "即使该行业内的欺诈行为加剧，该中心也不打算为印度的加密货币交易所和数字资产服务提供商引入“全面的监管框架”。在给联邦院的书面回应中",
+    "ts": "2026-12-30T07:27:08.128Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge AI",
+   "sourceId": "theverge-ai",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [],
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated…",
+   "publishedAt": "2026-12-29T11:11:29.000Z",
+   "id": "ad1b3c103ab99d2c",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    },
+    {
+     "id": "model",
+     "name": "模型与能力",
+     "color": "#6d5efc"
+    }
+   ],
+   "entities": [
+    "Anthropic"
+   ],
+   "difficulty": "入门",
+   "importance": 57,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+    "zhSummary": "Anthropic 已从 Claude 桌面应用程序中删除了一个侵入性模块，该模块用于悄悄收集有关某些用户设备的信息，此前有人强烈反对将该检查功能描述为“间谍软件”。未公开的“安伯",
+    "ts": "2026-12-30T07:27:08.128Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending",
+   "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Saudi Arabia-based fintech Moneymoon has raised $6 million (SAR 23 million) in a Series A funding round led by SIB Capital through its S60 Ventures fund, with participation from Aljazira Capital, venture capital firms and family offices. Founded in 2023 by Abdulmajeed Alaskar and Abdallah Alemran, Moneymoon operates a consumer peer-to-peer (P2P) lending platform that connects i…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "1e0d8de3b7fab3c8",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 56,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "沙特阿拉伯的 Moneymoon 融资 600 万美元以扩大 P2P 借贷规模",
+    "zhSummary": "总部位于沙特阿拉伯的金融科技公司 Moneymoon 在 SIB Capital 通过其 S60 Ventures 基金领投的 A 轮融资中筹集了 600 万美元（2300 万沙特里亚尔），Aljazira Capital、风险投资公司和家族理财室也参与其中。",
+    "ts": "2026-12-30T07:27:08.128Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Axis raises $34.5 million Series A to scale its digital financial services",
+   "url": "https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Egypt-based fintech Axis has raised $34.5 million in a Series A funding round led by the European Bank for Reconstruction and Development (EBRD) and co-led by Al Mada Ventures and SANAD Fund for MSME, with participation from Endeavor Catalyst and Raba. The round brings Axis’ total funding to $42.5 million. Founded in 2021 by Jacques Marco and Ahmed Ragab, Axis is licensed by th…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "dfaabe4bdc288d2b",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 56,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Axis 筹集 3450 万美元 A 轮融资以扩展其数字金融服务",
+    "zhSummary": "总部位于埃及的金融科技公司 Axis 在由欧洲复兴开发银行 (EBRD) 牵头、Al Mada Ventures 和 SANAD Fund for MSME 共同牵头、Endeavor 参与的 A 轮融资中筹集了 3450 万美元",
+    "ts": "2026-12-30T07:27:08.128Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+   "url": "https://www.wamda.com/2026/12/saudi-deeptech-hazenai-raises-series-a-funding-led-impact46",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Saudi Arabia-based deeptech startup Hazen.ai has raised an undisclosed amount in a Series A funding round led by IMPACT46. Founded in 2018 by Sohaib Khan, Hazen.ai develops AI-powered road safety and urban intelligence solutions. Its VistaPRO platform combines Edge AI cameras with proprietary 3D computer vision technology and deep learning models to monitor traffic, detect viol…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "de49a9674b63ab94",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 56,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "沙特深度科技 Hazen.ai 筹集 IMPACT46 领投的 A 轮融资",
+    "zhSummary": "总部位于沙特阿拉伯的深度科技初创公司 Hazen.ai 在 IMPACT46 领投的 A 轮融资中筹集了一笔金额未披露的资金。 Hazen.ai 由 Sohaib Khan 于 2018 年创立，致力于开发人工智能驱动的道路安全和城市智能解决方案。它是",
+    "ts": "2026-12-30T07:27:08.128Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Egyptian edtech iSchool secures fresh backing to scale AI education",
+   "url": "https://www.wamda.com/2026/12/egyptian-edtech-ischool-secures-fresh-backing-scale-ai-education",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Egypt-founded edtech startup iSchool has secured a $408,000 (AED 1.5 million) investment and support package through Abu Dhabi-based Hub71’s Bright Programme. The package comprises $272,000 (AED 1 million) in milestone-based investment and $136,000 (AED 500,000) in in-kind support credits, subject to growth commitments in Abu Dhabi. Founded in 2018 by Muhammad Gawish, Ebrahim Y…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "eb9819808f5eb569",
+   "topics": [],
+   "entities": [
+    "Scale AI"
+   ],
+   "difficulty": "进阶",
+   "importance": 55,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "埃及教育科技 iSchool 获得新的支持以扩大人工智能教育规模",
+    "zhSummary": "埃及创立的教育科技初创公司 iSchool 通过阿布扎比 Hub71 的 Bright 计划获得了 408,000 美元（150 万迪拉姆）的投资和支持。该计划包括 272,000 美元（100 万迪拉姆）的里程碑式投资和",
+    "ts": "2026-12-30T07:27:09.284Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "FarEye Technologies files IPO papers",
+   "url": "https://yourstory.com/2026/12/elevation-capital-microsoft-backed-fareye-technologies-files-ipo-papers",
+   "source": "YourStory",
+   "sourceId": "yourstory",
+   "sourceTier": 2,
+   "region": "OTHER",
+   "lang": "en",
+   "categories": [],
+   "summary": "Enterprise software company FarEye Technologies has filed its draft red herring prospectus with the Securities and Exchange Board of India for its initial public offering (IPO). The Noida-headquartered is backed by the likes of Elevation Capital, Microsoft, and DHL. The IPO will be completely an offer for sale (OFS) with the shareholders and promoters tendering 48,179,907 equit…",
+   "publishedAt": "2026-12-29T08:49:46.000Z",
+   "id": "f14bd75a787a6a76",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [
+    "Microsoft"
+   ],
+   "difficulty": "高级",
+   "importance": 54,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "FarEye Technologies 提交 IPO 文件",
+    "zhSummary": "企业软件公司 FarEye Technologies 已向印度证券交易委员会提交了其首次公开募股 (IPO) 的招股说明书草案。总部位于诺伊达的公司得到了 Elevation 等公司的支持",
+    "ts": "2026-12-30T07:27:09.284Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "SpaceX seeks regulatory approval for new lunar satellite constellation",
+   "url": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "Emerging Tech",
+    "NEWS",
+    "The-Latest",
+    "Artemis program",
+    "internet"
+   ],
+   "summary": "SpaceX Corp. is developing a new satellite constellation intended to move data between the Earth and the moon. The company outlined Lunarlink, as the planned network is called, in a Monday regulatory filing. The document states that Lunarlink’s design mostly complies with existing space rules and SpaceX’s permits. The company is seeking “limited waivers” from […] The post Space…",
+   "publishedAt": "2026-12-30T01:18:31.000Z",
+   "id": "4ffce96f4e0bacbd",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 53,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "SpaceX 寻求监管部门批准新的月球卫星星座",
+    "zhSummary": "SpaceX 公司正在开发一个新的卫星星座，旨在在地球和月球之间传输数据。该公司在周一的监管文件中概述了计划中的网络的名称 Lunarlink。该文件指出",
+    "ts": "2026-12-30T07:27:10.192Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "NEWS",
+    "The-Latest",
+    "Top Story 6",
+    "André Weil"
+   ],
+   "summary": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the grand unified theory of mathematics. The repository, published under the account name […] The post AI-assisted proof claims to settle part of…",
+   "publishedAt": "2026-12-29T23:10:52.000Z",
+   "id": "4f6fc838e556c2ed",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 53,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "人工智能辅助证明声称解决了数学大统一理论朗兰兹纲领的一部分",
+    "zhSummary": "据报道，一位匿名作者今天使用了人工智能，在 GitHub 上发布了据称是朗兰兹计划主要部分的证明，这是一组可以追溯到 20 世纪 60 年代的猜想，通常被称为",
+    "ts": "2026-12-30T07:27:10.792Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Israel, China reportedly doubling down on military robots",
+   "url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "Emerging Tech",
+    "NEWS",
+    "The-Latest",
+    "AI",
+    "autonomous driving"
+   ],
+   "summary": "Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will oversee an effort to speed up the pace at which autonomous systems are procured. Its first priority […] The post Israel, China reportedly doubling…",
+   "publishedAt": "2026-12-29T21:03:30.000Z",
+   "id": "e33ccbb00adbce79",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 53,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-30",
+   "isNew": true,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "据报道，以色列和中国加倍研发军用机器人",
+    "zhSummary": "最近的两份报告为以色列和中国采购军用机器人的努力提供了新的线索。以色列科技出版物 CTech 周一晚间报道称，该国军方正在建立一个专门的机器人部门。该小组将",
+    "ts": "2026-12-30T07:27:11.881Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+   "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+   "source": "SiliconANGLE",
+   "sourceId": "siliconangle",
+   "sourceTier": 2,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "AI",
+    "NEWS",
+    "The-Latest",
+    "agent",
+    "agentic AI"
+   ],
+   "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that Skydive is a new interface […] The post Understanding OpenAI’s Skydive: It’s a copilot seat, not an…",
+   "publishedAt": "2026-12-28T18:54:02.000Z",
+   "id": "2044517003640c3b",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [
+    "OpenAI"
+   ],
+   "difficulty": "入门",
+   "importance": 53,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "理解OpenAI的Skydive：它是副驾驶座，而不是自动驾驶仪",
+    "zhSummary": "OpenAI Group PBC 最近发布的人工智能新闻不是通过新模型，而是通过推出 Skydive，这是一款速度足够快、足以观看的人工智能代理。尽管这个消息成为了很多头条新闻，但了解跳伞的好处和用途很重要",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "What’s next in space for 2027",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "source": "MIT Technology Review",
+   "sourceId": "mit-tr",
+   "sourceTier": 1,
+   "region": "NA",
+   "lang": "en",
+   "categories": [
+    "Uncategorized",
+    "App"
+   ],
+   "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for this anniversary, 2027 is also…",
+   "publishedAt": "2026-12-28T10:00:00.000Z",
+   "id": "1a6c90e4808040cd",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 52,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "2027 年太空的下一步是什么",
+    "zhSummary": "2027 年，世界将迎来太空时代到来 70 周年。 1957年10月，苏联发射了第一颗人造卫星Sputnik 1。苏联已经放弃了建造更先进的卫星来代替的计划",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Saudi foodtech SPICE raises $10 million with Jordan expansion in sight",
+   "url": "https://www.wamda.com/2026/12/saudi-foodtech-spice-raises-10-million-jordan-expansion-sight",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Saudi Arabia-based foodtech startup SPICE has raised $10 million (SAR 37.5 million) in a pre-seed funding round, with participation from Sukna Ventures, 500 Global, Palm Ventures and strategic angel investors. Founded in 2025 by Zeid Husban, Wadi Hawi and Yousef Sawalha, SPICE operates a dining platform that combines restaurant discovery, reservations, in-app payments, AI-power…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "7f6a0d47f46c1333",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 52,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "沙特食品科技公司 SPICE 融资 1000 万美元，约旦扩张计划在望",
+    "zhSummary": "总部位于沙特阿拉伯的食品科技初创公司 SPICE 在一轮种子前融资中筹集了 1000 万美元（3750 万沙特里亚尔），参投者包括 Sukna Ventures、500 Global、Palm Ventures 和战略天使投资者。由扎伊德于 2025 年创立",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Germany’s Partex.AI acquires Jordanian healthtech Altibbi",
+   "url": "https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Germany-based artificial intelligence company Partex.AI has acquired Jordanian digital healthcare platform Altibbi in a transaction of undisclosed value, marking its fourth acquisition since 2022. Founded in Amman in 2011 by Jalil Allabadi and Ayman Sharaiha, Altibbi provides Arabic-language medical content and round-the-clock online consultations with certified doctors. The pl…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "7601eb13206a15bf",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 52,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "德国 Partex.AI 收购约旦健康科技 Altibbi",
+    "zhSummary": "德国人工智能公司 Partex.AI 收购了约旦数字医疗平台 Altibbi，交易金额未公开，这是自 2022 年以来的第四次收购。该公司由 Jalil Allabadi 于 2011 年在安曼创立",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Egyptian fintech Bokra secures $7.4 million led by Sawari Ventures",
+   "url": "https://www.wamda.com/2026/12/egyptian-fintech-bokra-secures-7-4-million-led-sawari-ventures",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Egypt-based fintech Bokra has secured $7.4 million in a pre-Series A funding round led by Sawari Ventures and co-led by Ventures Platform, with participation from Ingressive Capital, M-Empire and existing investor DisrupTech Ventures. The transaction remains subject to final approval from Egypt’s Financial Regulatory Authority (FRA). Founded by Ayman El-Sawy, Bokra develops Sha…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "298654526d9ed895",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 52,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "埃及金融科技 Bokra 获得由 Sawari Ventures 领投的 740 万美元融资",
+    "zhSummary": "总部位于埃及的金融科技公司 Bokra 在由 Sawari Ventures 领投、Ventures Platform 联合领投、Ingressive Capital、M-Empire 和现有投资者 DisrupTech Ventures 参与的 Pre-A 轮融资中获得了 740 万美元。这",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Saudi proptech Mnzil secures $61.4 million Series B led by BECO Capital",
+   "url": "https://www.wamda.com/2026/12/saudi-proptech-mnzil-secures-61-4-million-series-b-led-beco-capital",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Saudi Arabia-based proptech Mnzil has raised $61.4 million in a Series B funding round led by BECO Capital, with participation from Wa’ed Ventures, General Catalyst, Autad, Graphene Ventures, Takamol Ventures, SAJCO, Nuwa Capital, DFDF and existing investor COTU Ventures. The round brings its total equity funding to $73.1 million. Founded in 2024 by AbdulMajeed Albabtain and Ab…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "02250442a357f2a4",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 52,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "沙特房地产科技公司 Mnzil 获得 BECO Capital 领投的 6140 万美元 B 轮融资",
+    "zhSummary": "总部位于沙特阿拉伯的 proptech Mnzil 在 BECO Capital 领投的 B 轮融资中筹集了 6140 万美元，Wa’ed Ventures、General Catalyst、Autad、Graphene Ventures、Takamol Ventures、SAJCO、Nuwa Capital、DFDF 和",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "UAE's small businesses have a different appetite for risk",
+   "url": "https://www.wamda.com/2026/12/uae-small-businesses-different-appetite-risk",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "An article by Mark Elliott, the division president for East Arabia at Mastercard. Uncertainty typically encourages businesses to prioritise stability over growth. For smaller businesses, where decisions can have immediate consequences for employees, customers and livelihoods, that instinct is understandable. Yet Mastercard's latest Dreamonomics research points to a different mi…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "2bb33badd6cbb5fe",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [
+    "Stability AI"
+   ],
+   "difficulty": "进阶",
+   "importance": 51,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "阿联酋的小企业有不同的风险偏好",
+    "zhSummary": "万事达卡东阿拉伯部门总裁马克·艾略特 (Mark Elliott) 撰写的文章。不确定性通常会鼓励企业将稳定置于增长之上。对于小型企业来说，决策可能会立即产生后果",
+    "ts": "2026-12-30T07:27:11.882Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "옥천군 이원면, 호국과 독립의 정신을 담은 기념탑 조성",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219029",
+   "source": "AI타임스",
+   "sourceId": "aitimes-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [],
+   "summary": "충청북도 옥천군 이원면 건진리에 국가를 위해 헌신한 순국선열과 독립유공자의 숭고한 희생정신을 기리는 현충탑과 독립유공자탑이 조성됐다. 이번 사업은 노후화된 기존 현충탑을 재정비하고 독립유공자탑을 함께 조성해 지역의 역사적 가치를 보존하고 후대에 계승하기 위해 추진됐다.현충탑은 하늘을 향해 뻗은 세 개의 기둥과 중앙의 태극문양을 통해 나라를 사랑하는 마음과 호국영령의 숭고한 뜻을 계승하겠다는 의지를 표현했다. 독립유공자탑은 횃불을 연상시키는 조형적 형태와 태극문양을 결합해 조국의 독립을 염원했던 애국지사들의 굳은 의지를 상징적으로 담",
+   "publishedAt": "2026-12-30T16:20:53.000Z",
+   "id": "891f47c12f31f0e2",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 50,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "沃川郡梨园面建设蕴含国防独立精神的纪念碑",
+    "zhSummary": "为了纪念为国家献身的烈士和独立战士的崇高牺牲精神，在忠清北道沃川郡梨园面建津里修建了纪念塔和独立贡献者塔。该项目的目的是通过重组老化的现有纪念塔并为独立退伍军人建造一座塔来保护该地区的历史价值并将其传承给子孙后代。纪念塔通过三根伸向天空的柱子和中央的太极徽章，表达了对国家的热爱和继承爱国精神的崇高意志。独立功绩塔",
+    "enTitle": "Iwon-myeon, Okcheon-gun, construction of a monument containing the spirit of national defense and independence",
+    "enSummary": "A memorial tower and a tower for independence contributors were built in Geonjin-ri, Iwon-myeon, Okcheon-gun, Chungcheongbuk-do to commemorate the noble spirit of sacrifice of martyrs and independence fighters who devoted themselves to the country. This project was carried out to preserve the historical value of the region and pass it on to future generations by reorganizing the aging existing memorial tower and constructing a tower for veterans of independence. The memorial tower expressed love for the country and the will to inherit the noble will of the patriotic spirit through three pillars reaching toward the sky and the Taegeuk emblem in the center. The Independence Merit Tower",
+    "ts": "2026-12-30T07:27:14.692Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Byzanlink secures $4.7 million to automate digital asset management",
+   "url": "https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "UAE-based Web3 and financial infrastructure startup Byzanlink has raised $4.7 million in a seed funding round backed by MH Ventures, Moonhill Capital and Smart IT Frame, alongside strategic angel investors and family offices from the US and MENA. The round brings its total funding to $6 million. Founded in 2024 by Anbu Kannappan, Byzanlink develops blockchain-based infrastructu…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "1cf8740b3e378bb7",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 48,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Byzanlink 获得 470 万美元资金用于自动化数字资产管理",
+    "zhSummary": "总部位于阿联酋的 Web3 和金融基础设施初创公司 Byzanlink 在种子轮融资中筹集了 470 万美元，该轮融资由 MH Ventures、Moonhill Capital 和 Smart IT Frame 以及来自美国的战略天使投资者和家族办公室支持",
+    "ts": "2026-12-30T07:27:14.692Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Resquad AI launches Arabic-first vibe coding platform",
+   "url": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Press release: Resquad AI, a technology marketplace connecting businesses with pre-vetted software engineering teams, today announced the launch of Idea to Market, an Arabic-first vibe coding platform designed to bridge the gap between having an idea, building a prototype and launching a real product. Available in Arabic and English, Idea to Market enables anyone to describe a…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "5ee3b1202bed8369",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 48,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Resquad AI 推出阿拉伯语优先的氛围编码平台",
+    "zhSummary": "新闻稿：Resquad AI 是一个将企业与预先审查的软件工程团队联系起来的技术市场，今天宣布推出 Idea to Market，这是一个阿拉伯语优先的氛围编码平台，旨在弥合两者之间的差距。",
+    "ts": "2026-12-30T07:27:14.692Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Egypt’s Aqar Exit launches operations in the UAE",
+   "url": "https://www.wamda.com/2026/12/egypt-aqar-exit-launches-operations-uae",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Egypt-based proptech startup Aqar Exit has launched operations in the UAE as part of its regional expansion strategy, with plans to establish a presence across all seven emirates. Founded in July 2026 by Mahmoud Ammar, Aqar Exit operates a digital property resale platform that enables property owners to exit their investments by transferring purchase contracts to prospective bu…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "1455bfe0fd07bb19",
+   "topics": [
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 48,
+   "plainHint": "AI 具体被拿去做成了什么能用的东西",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "埃及 Aqar Exit 在阿联酋开展业务",
+    "zhSummary": "总部位于埃及的房地产科技初创公司 Aqar Exit 已在阿联酋开展业务，作为其区域扩张战略的一部分，并计划在所有七个酋长国建立业务。 Aqar Exit 由 Mahmoud Ammar 于 2026 年 7 月创立，经营一家",
+    "ts": "2026-12-30T07:27:14.692Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Jo Academy expands into Iraq with Corrsy acquisition",
+   "url": "https://www.wamda.com/2026/12/jo-academy-expands-iraq-corrsy-acquisition",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Jordan-based edtech company Jo Academy has announced the acquisition of Iraqi-focused edtech startup Corrsy, alongside the launch of ULA Iraq, a digital learning platform tailored to the Iraqi national curriculum. The financial terms were not disclosed, and legal completion of the acquisition remains pending. Founded in 2014 by Alaa Jarrar, Jo Academy provides Arabic digital ed…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "3f748f79a0f55d30",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 48,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Jo Academy 收购 Corrsy 进军伊拉克",
+    "zhSummary": "总部位于约旦的教育科技公司 Jo Academy 宣布收购专注于伊拉克的教育科技初创公司 Corrsy，同时推出针对伊拉克国家课程量身定制的数字学习平台 ULA伊拉克。财务条款是",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Will 2027 be a turning point for startup exits in MENA?",
+   "url": "https://www.wamda.com/2026/12/2027-turning-point-startup-exits-mena",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "The Middle East and North Africa (MENA) region has made considerable progress in building its startup ecosystems. Gulf sovereign wealth funds, institutional investors, family offices, corporate venture arms and others have deployed capital into the region’s tech-enabled companies and high-growth startups. Yet an important part of the investment cycle remains underdeveloped. In…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "2e85459de7b2c83d",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 45,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "2027 年会成为中东和北非地区初创企业退出的转折点吗？",
+    "zhSummary": "中东和北非（MENA）地区在构建创业生态系统方面取得了长足进步。海湾主权财富基金、机构投资者、家族办公室、企业风险投资部门和其他机构已部署资本",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Ziina research shows stronger SME performance across the UAE in 2026",
+   "url": "https://www.wamda.com/2026/12/ziina-research-shows-stronger-sme-performance-uae-2026",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "62% of surveyed SMEs operating in 2025 reported improved business performance in 2026 75% of surveyed business owners identified finding new customers as a key business challenge, ahead of rising costs and cash flow management 57% of surveyed business owners are already using AI in their businesses, with 38% using it regularly Press release: New research from Ziina, the UAE's h…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "8be72d5f61e8336a",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 45,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Ziina 研究显示，2026 年阿联酋中小企业表现将更加强劲",
+    "zhSummary": "62% 的受访中小企业表示 2025 年经营业绩将在 2026 年有所改善 75% 的受访企业主认为，在成本和现金流管理不断上升之前，寻找新客户是一项关键的业务挑战 57%",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Codebase Technologies secures $5 million to accelerate AI adoption in banking",
+   "url": "https://www.wamda.com/2026/12/codebase-technologies-secures-5-million-accelerate-ai-adoption-banking",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "UAE-based banking technology company Codebase Technologies has secured an initial $5 million Sharia-compliant financing facility from Shorooq through its Nahda Fund II. Founded in 2018 by Raheel Iqbal, Codebase Technologies provides cloud-native banking infrastructure through its Digibanc platform, enabling banks, fintechs and financial institutions to modernise core banking sy…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "57aa03e5364280c3",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 45,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Codebase Technologies 获得 500 万美元融资，以加速人工智能在银行业的采用",
+    "zhSummary": "总部位于阿联酋的银行技术公司 Codebase Technologies 已通过其 Nahda Fund II 从 Shorooq 获得了符合伊斯兰教法的初始 500 万美元融资。 Codebase Technologies 由 Raheel Iqbal 于 2018 年创立，提供",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Oman’s e-invoicing transition demands early action to control compliance costs",
+   "url": "https://www.tahawultech.com/home-slide/omans-e-invoicing-transition-demands-early-action-to-control-compliance-costs/",
+   "source": "TahawulTech",
+   "sourceId": "tahawultech",
+   "sourceTier": 2,
+   "region": "ME",
+   "lang": "en",
+   "categories": [
+    "Home-Slide",
+    "Opinion",
+    "ASP selection strategy",
+    "E-invoicing compliance costs",
+    "ERP integration and financial transformation"
+   ],
+   "summary": "Archit Gupta, Founder & CEO, ClearTax. Early ASP selection, strategic resource allocation, and robust implementation planning can help Oman’s businesses control e-invoicing compliance costs and ensure operational continuity ahead of the April 2027 Fawtara deadline O man’s transition to mandatory e-invoicing presents an opportunity for businesses to modernise their financial sys…",
+   "publishedAt": "2026-12-28T16:42:02.000Z",
+   "id": "2ff7714ad9b258ec",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 40,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "阿曼的电子发票转型需要及早采取行动来控制合规成本",
+    "zhSummary": "Archit Gupta，ClearTax 创始人兼首席执行官。早期的 ASP 选择、战略资源分配和稳健的实施规划可以帮助阿曼的企业控制电子发票合规成本并确保运营连续性。",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Amiviz teams up with Supermicro to power AI infrastructure build-outs across the region",
+   "url": "https://www.tahawultech.com/channel/amiviz-teams-up-with-supermicro-to-power-ai-infrastructure-build-outs-across-the-region/",
+   "source": "TahawulTech",
+   "sourceId": "tahawultech",
+   "sourceTier": 2,
+   "region": "ME",
+   "lang": "en",
+   "categories": [
+    "Channel",
+    "News",
+    "Vendor",
+    "AI Factories",
+    "AI Infrastructure"
+   ],
+   "summary": "Amiviz , a consultative value-added distributor in the Middle East, has signed a distribution agreement with SuperMicro Computer, Inc. , an AI, Enterprise, Storage and 5G/Edge Total IT Solution Provider featuring Data Center Building Block Solutions® (DCBBS), as part of the launch of its Sovereign Cloud & AI practice at GITEX Global 2026. The two companies formalised the partne…",
+   "publishedAt": "2026-12-28T06:00:56.000Z",
+   "id": "6c260a341dc3af01",
+   "topics": [
+    {
+     "id": "compute",
+     "name": "算力与基建",
+     "color": "#0ea5e9"
+    },
+    {
+     "id": "product",
+     "name": "产品与应用",
+     "color": "#10b981"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 34,
+   "plainHint": "支撑 AI 运转的\"电力与厂房\"又扩容了",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Amiviz 与 Supermicro 合作，为该地区的人工智能基础设施建设提供动力",
+    "zhSummary": "中东咨询增值分销商 Amiviz 与 SuperMicro Computer, Inc. 签署了分销协议，SuperMicro Computer, Inc. 是一家以数据中心构建模块为特色的人工智能、企业、存储和 5G/Edge 整体 IT 解决方案提供商",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "The most active acquirers of European startups in 2026",
+   "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+   "source": "Sifted",
+   "sourceId": "sifted",
+   "sourceTier": 1,
+   "region": "EU",
+   "lang": "en",
+   "categories": [],
+   "summary": "",
+   "publishedAt": "2026-12-29T05:00:38.000Z",
+   "id": "4242eb7a20d84c9d",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "2026 年欧洲初创公司最活跃的收购者",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AI 시대, 과학이 마주한 5가지 본질적 질문에 답하다",
+   "url": "https://www.technologyreview.kr/ai-%ec%8b%9c%eb%8c%80-%ea%b3%bc%ed%95%99%ec%9d%b4-%eb%a7%88%ec%a3%bc%ed%95%9c-5%ea%b0%80%ec%a7%80-%eb%b3%b8%ec%a7%88%ec%a0%81-%ec%a7%88%eb%ac%b8%ec%97%90-%eb%8b%b5%ed%95%98%eb%8b%a4/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "인공지능",
+    "AI 요약 완료",
+    "과학"
+   ],
+   "summary": "AI의 발전으로 과학 연구의 미래에 관한 근본적인 질문이 제기되고 있다. 그중 다섯 가지 핵심 질문에 답해보고자 한다. The post AI 시대, 과학이 마주한 5가지 본질적 질문에 답하다 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-28T21:00:00.000Z",
+   "id": "5a91ca94fceed91f",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "回答人工智能时代科学面临的5个基本问题",
+    "zhSummary": "人工智能的进步引发了有关科学研究未来的基本问题。我们想回答五个关键问题。 《回答人工智能时代科学面临的 5 个基本问题》一文首发于《麻省理工科技评论》|麻省理工学院技术评论韩国。",
+    "enTitle": "Answering 5 essential questions facing science in the AI ​​era",
+    "enSummary": "Advances in AI are raising fundamental questions about the future of scientific research. We would like to answer five key questions. The post Answering 5 essential questions facing science in the AI ​​era appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AIエージェントの評価方法を5ステップで解説！見るべき指標と合格基準の決め方",
+   "url": "https://ainow.ai/2026/12/29/278752/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e8%25a9%2595%25e4%25be%25a1%25e6%2596%25b9%25e6%25b3%2595%25e3%2582%25925%25e3%2582%25b9%25e3%2583%2586%25e3%2583%2583%25e3%2583%2597%25e3%2581%25a7%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e8%25a6%258b",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "AIエージェントを試すと、うまく動く日と失敗する日があり、本番で使えるか迷うものです。本記事では、 AIエージェントの評価方法と合格基準の決め方 を、2026年12月時点の情報で解説します。 AIエージェントの評価では、最後の答えに加えて、途中で使ったツールや操作も確かめます。答えが正しくても、余計な操作や権限の外の動きが隠れている場合があるためです。 数回の試用で「問題なさそう」と判断すると、本番で起きた失敗の原因を説明できません。設定を直しても、良くなったのか悪くなったのかがわからなくなります。 本記事では、専門の開発者でなくても使えるテストの記入例と、本番へ進めるかを決める基準の作り方を中心に紹介します。 読み終えるころには、 自社の業務に合わせた最初のテスト を作り、関係者に合否を説明できるようになるでしょう。 AIエージェントの評価とは結果…",
+   "publishedAt": "2026-12-28T18:30:30.000Z",
+   "id": "6c4558717882447f",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "解释如何通过 5 个步骤评估 AI 代理！要查看的指标以及如何确定通过标准",
+    "zhSummary": "当您尝试人工智能代理时，有时它运行良好，有时又失败，这让您怀疑是否可以在生产中使用它。在本文中，我们将解释如何评估 AI 代理以及如何使用截至 2026 年 12 月的信息确定通过标准。在评估 AI 代理时，我们不仅检查最终答案，还检查一路上使用的工具和操作。这是因为，即使答案是正确的，也可能隐藏着权限之外不必要的操作或动作。如果尝试几次后确定没有问题，那么你将无法解释实际生产中出现的故障原因。",
+    "enTitle": "Explaining how to evaluate AI agents in 5 steps! Indicators to look at and how to determine passing criteria",
+    "enSummary": "When you try an AI agent, there are days when it works well and days when it fails, making you wonder if you can use it in production. In this article, we will explain how to evaluate AI agents and how to determine passing criteria using information as of December 2026. When evaluating an AI agent, we check not only the final answer, but also the tools and operations used along the way. This is because even if the answer is correct, unnecessary operations or movements outside of authority may be hidden. If you decide that there is no problem after trying it a few times, you will not be able to explain the cause of the failure that occurred in the actual production.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "エージェンティックコマースとは？仕組みとEC事業者が始めたい5つの準備",
+   "url": "https://ainow.ai/2026/12/29/278749/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2586%25e3%2582%25a3%25e3%2583%2583%25e3%2582%25af%25e3%2582%25b3%25e3%2583%259e%25e3%2583%25bc%25e3%2582%25b9%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%2595%25e7%25b5%2584%25e3%2581%25bf%25e3%2581%25a8ec%25e4%25ba%258b%25e6%25a5%25ad",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "「AIが買い物をする時代」と聞いても、自社で何を変えるべきか判断しにくいものです。本記事では、 エージェンティックコマースの仕組みとEC事業者の準備 を、2026年12月時点の情報で解説します。 エージェンティックコマースでは、AIエージェントが買い手に代わって商品を探し、比較し、購入手続きにも関わります。人が検索結果を1件ずつ見る買い物とは、商品が選ばれる流れが変わります。 商品名や価格、在庫の情報が不足していると、AIは条件に合う商品かどうかを判断できません。良い商品を扱っていても、比較の候補から外れるおそれがあります。 一方で、規格や提供国は変わり続けており、急いで大きな開発をする段階とは限りません。そこで、今すぐ着手できる作業と、様子を見てよい作業を分けて紹介します。 読み終えるころには、 自社のECで最初に手をつける準備 を決め、社内やカー…",
+   "publishedAt": "2026-12-28T18:29:20.000Z",
+   "id": "5df0cabe44fce726",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "什么是代理商务？电商企业的机制和5个准备",
+    "zhSummary": "即使您听到“人工智能将为您购物”，也很难决定您的公司应该做出哪些改变。在本文中，我们将解释代理商务的机制以及截至 2026 年 12 月使用信息的电子商务业务的准备工作。在代理商务中，人工智能代理代表买家搜索和比较产品，并参与购买过程。产品选择的流程与购物不同，人们在购物时会一一查看搜索结果。如果商品名称、价格、库存信息缺失，AI将无法判断该商品是否符合条件。",
+    "enTitle": "What is agentic commerce? Mechanism and 5 preparations for e-commerce businesses",
+    "enSummary": "Even when you hear that ``AI will do the shopping for you,'' it is difficult to decide what changes your company should make. In this article, we will explain the mechanism of agentic commerce and the preparations for e-commerce businesses using information as of December 2026. In agentic commerce, AI agents search for and compare products on behalf of buyers, and are also involved in the purchase process. The flow of product selection is different from shopping, where people view search results one by one. If product name, price, and inventory information is missing, AI will not be able to determine whether the product meets the conditions.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Pinnacle Capital secures SVC backing for its Growth & Secondaries Fund",
+   "url": "https://www.wamda.com/2026/12/pinnacle-capital-secures-svc-backing-growth-secondaries-fund",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "Press release: Saudi Venture Capital (SVC) has announced an investment in Pinnacle Capital’s Growth & Secondaries Fund, joining as an anchor investor and marking its first investment in a secondaries-focused fund. The investment aims to support the development of Saudi Arabia’s private capital ecosystem by expanding liquidity and exit opportunities for existing shareholders, fa…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "6a05f4aa726b3977",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Pinnacle Capital 为其成长和二级基金获得 SVC 支持",
+    "zhSummary": "新闻稿：沙特风险投资公司 (SVC) 宣布对 Pinnacle Capital 的成长和二级基金进行投资，作为锚定投资者加入，这是其对二级市场基金的首次投资。该投资旨在",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Beltone Venture Capital backs qlub with venture debt financing",
+   "url": "https://www.wamda.com/2026/12/beltone-venture-capital-backs-qlub-venture-debt-financing",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "UAE-based fintech qlub has secured an undisclosed amount of venture debt financing from Egypt’s Beltone Venture Capital (BVC). Founded in 2021 by Eyad Alkassar and Mahmoud Fouz, qlub provides digital payment solutions designed to simplify the payment experience across the restaurant and hospitality sectors. The company currently operates across 15 countries. The financing will…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "96a1a09e3ce38da1",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Beltone Venture Capital 通过风险债务融资支持 qlub",
+    "zhSummary": "总部位于阿联酋的金融科技公司 qlub 已从埃及 Beltone Venture Capital (BVC) 获得了一笔金额不详的风险债务融资。 qlub 由 Eyad Alkassar 和 Mahmoud Fouz 于 2021 年创立，提供数字支付解决方案，旨在简化",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "US healthtech Sully expands Middle East presence with Dubai office",
+   "url": "https://www.wamda.com/2026/12/healthtech-sully-expands-middle-east-presence-dubai-office",
+   "source": "Wamda",
+   "sourceId": "wamda",
+   "sourceTier": 1,
+   "region": "ME",
+   "lang": "en",
+   "categories": [],
+   "summary": "US-based healthcare AI startup Sully has officially opened an office in Dubai, strengthening its regional presence across the UAE, Saudi Arabia and Kuwait. The company has expanded its local team tenfold to support wider adoption of its technology. Founded in 2023 and co-founded by Ahmed Omar, Sully develops AI-powered healthcare solutions that automate medical documentation, p…",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "dateInferred": true,
+   "datePrecision": "month",
+   "id": "f886d36d1f4c0ab9",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 33,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "美国健康科技 Sully 通过迪拜办事处扩大中东业务",
+    "zhSummary": "总部位于美国的医疗保健人工智能初创公司 Sully 已在迪拜正式开设办事处，加强其在阿联酋、沙特阿拉伯和科威特的区域影响力。该公司已将其本地团队扩大了十倍，以支持更广泛的采用",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "MIT 테크놀로지 리뷰 독자들의 선택으로 돌아보는 2026년 기술 트렌드",
+   "url": "https://www.technologyreview.kr/mit-%ed%85%8c%ed%81%ac%eb%86%80%eb%a1%9c%ec%a7%80-%eb%a6%ac%eb%b7%b0-%eb%8f%85%ec%9e%90%eb%93%a4%ec%9d%98-%ec%84%a0%ed%83%9d%ec%9c%bc%eb%a1%9c-%eb%8f%8c%ec%95%84%eb%b3%b4%eb%8a%94-2026%eb%85%84/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "MIT TR",
+    "10대미래기술",
+    "AI 요약 완료",
+    "AI모델",
+    "AI신경망"
+   ],
+   "summary": "2026년 한 해 동안 MIT 테크놀로지 리뷰 독자들에게 가장 큰 반향을 일으킨 AI·데이터센터·바이오·에너지 분야의 화제 기사들을 한눈에 모아봤다. The post MIT 테크놀로지 리뷰 독자들의 선택으로 돌아보는 2026년 기술 트렌드 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-27T21:00:00.000Z",
+   "id": "8ffbfbcf94dabbdb",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 27,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "麻省理工科技评论读者选出的 2026 年技术趋势",
+    "zhSummary": "我们整理了 2026 年对《麻省理工科技评论》读者影响最大的人工智能、数据中心、生物和能源领域的热门文章。回顾读者选择的《麻省理工科技评论 2026 年技术趋势》首先出现在《麻省理工科技评论》| 上。麻省理工学院技术评论韩国。",
+    "enTitle": "Technology trends for 2026, chosen by MIT Technology Review readers",
+    "enSummary": "We have compiled at a glance hot articles in the fields of AI, data centers, bio, and energy that had the greatest impact on MIT Technology Review readers throughout 2026. The post MIT Technology Review 2026 technology trends looking back at readers' choices appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "France’s Mistral hiring AI researchers to join scientific wing",
+   "url": "https://www.siliconrepublic.com/innovation/frances-mistral-hiring-ai-researchers-to-join-scientific-wing",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Innovation",
+    "AI",
+    "Europe",
+    "France",
+    "research"
+   ],
+   "summary": "Mistral Discovery has been running for a few months and helped develop the start-up's new models. Read more: France’s Mistral hiring AI researchers to join scientific wing",
+   "publishedAt": "2026-12-23T08:18:18.000Z",
+   "id": "3274c8ee6b474d69",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [
+    "Mistral AI"
+   ],
+   "difficulty": "进阶",
+   "importance": 27,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "法国米斯特拉尔聘请人工智能研究人员加入科学部门",
+    "zhSummary": "Mistral Discovery 已经运行了几个月，并帮助开发了这家初创公司的新模型。阅读更多：法国米斯特拉尔聘请人工智能研究人员加入科学部门",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Ireland should brace for more extreme heat, rain and drought",
+   "url": "https://www.siliconrepublic.com/innovation/ireland-should-brace-for-more-extreme-heat-rain-and-drought",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Innovation",
+    "climate",
+    "EPA",
+    "Ireland",
+    "Maynooth University"
+   ],
+   "summary": "Scientists based at Maynooth University have tracked changes in climate and weather as part of the WASITUS project. Read more: Ireland should brace for more extreme heat, rain and drought",
+   "publishedAt": "2026-12-29T07:00:05.000Z",
+   "id": "15118eb13c675ab5",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 24,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "爱尔兰应做好应对更极端高温、降雨和干旱的准备",
+    "zhSummary": "作为 WASITUS 项目的一部分，梅努斯大学的科学家们追踪了气候和天气的变化。阅读更多：爱尔兰应该为更极端的高温、降雨和干旱做好准备",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "New Cohesity Photon solution delivers up to 20x faster cyber recoveries",
+   "url": "https://www.tahawultech.com/industry/technology/new-cohesity-photon-solution-delivers-up-to-20x-faster-cyber-recoveries/",
+   "source": "TahawulTech",
+   "sourceId": "tahawultech",
+   "sourceTier": 2,
+   "region": "ME",
+   "lang": "en",
+   "categories": [
+    "News",
+    "Technology",
+    "Vendor",
+    "Cohesity",
+    "cyber recoveries"
+   ],
+   "summary": "(L-R) Johnny Karam, Managing Director and Vice President, International Emerging Regions, Cohesity & Sanjay Poonen, CEO and President, Cohesity. Cohesity , the leader in AI and data security, recently announced Cohesity Photon , its fastest cyber resilience solution yet, which combines two innovations: CX10K , the next generation of Cohesity’s family of all-flash data protectio…",
+   "publishedAt": "2026-12-29T06:00:36.000Z",
+   "id": "ed158ba30ff3d790",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 24,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "新的 Cohesity Photon 解决方案可将网络恢复速度提高 20 倍",
+    "zhSummary": "（从左至右）Johnny Karam，Cohesity 国际新兴地区董事总经理兼副总裁，Sanjay Poonen，Cohesity 首席执行官兼总裁。人工智能和数据安全领域的领导者 Cohesity 最近宣布推出 Cohesity Photon",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "US Federal Trade Commission sues Roblox for failure to protect children",
+   "url": "https://www.siliconrepublic.com/business/us-federal-trade-commission-sues-roblox-failure-to-protect-children",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Business",
+    "gaming",
+    "government & policy",
+    "legal",
+    "risk and compliance"
+   ],
+   "summary": "The FTC and two states are of the opinion that the gaming platform has been deceptive in its efforts to protect young people from online predators. Read more: US Federal Trade Commission sues Roblox for failure to protect children",
+   "publishedAt": "2026-12-23T09:40:34.000Z",
+   "id": "baeedde7587d4515",
+   "topics": [
+    {
+     "id": "policy",
+     "name": "政策与治理",
+     "color": "#ef4444"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 21,
+   "plainHint": "规则制定者正在给 AI 划边界",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "美国联邦贸易委员会起诉 Roblox 未能保护儿童",
+    "zhSummary": "联邦贸易委员会和两个州认为，该游戏平台在保护年轻人免受网络掠夺者侵害的努力中存在欺骗性。阅读更多：美国联邦贸易委员会起诉 Roblox 未能保护儿童",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "생물학자들이 AI의 부상에 위기감을 느끼는 이유",
+   "url": "https://www.technologyreview.kr/%ec%83%9d%eb%ac%bc%ed%95%99%ec%9e%90%eb%93%a4%ec%9d%b4-ai%ec%9d%98-%eb%b6%80%ec%83%81%ec%97%90-%ec%9c%84%ea%b8%b0%ea%b0%90%ec%9d%84-%eb%8a%90%eb%81%bc%eb%8a%94-%ec%9d%b4%ec%9c%a0/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "바이오",
+    "AI 요약 완료",
+    "가설",
+    "생물학자",
+    "앤트로픽"
+   ],
+   "summary": "앤트로픽이 최근 쏟아낸 수백 개의 가설이 획기적인 발견으로 이어질지는 아직 미지수다. 그러나 정부의 연구비 지원이 급감하는 상황에서 가설 검증에 나서는 과학자들에게 연구비를 지원하겠다는 앤트로픽의 제안을 두고 생물학계의 의견이 엇갈리고 있다. The post 생물학자들이 AI의 부상에 위기감을 느끼는 이유 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-24T21:00:00.000Z",
+   "id": "955ea650bd6938b4",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "为什么生物学家感到人工智能兴起的威胁",
+    "zhSummary": "目前尚不清楚 Antropic 最近发布的数百个假设是否会带来突破性的发现。然而，在政府研究经费迅速减少的情况下，生物学界对于Antropic向科学家检验假设提供研究经费的提议存在着相互矛盾的意见。 《为什么生物学家对人工智能的兴起感到危机感》一文首先出现在《麻省理工科技评论》上 |麻省理工学院技术评论韩国。",
+    "enTitle": "Why biologists feel threatened by the rise of AI",
+    "enSummary": "It is still unknown whether the hundreds of hypotheses Antropic has recently released will lead to groundbreaking discoveries. However, in a situation where government research funding is rapidly decreasing, there are conflicting opinions in the biology community regarding Antropic's proposal to provide research funding to scientists testing hypotheses. The post Why biologists feel a sense of crisis over the rise of AI appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AIエージェントで文書管理はどう変わる？できることや事例、導入手順を解説",
+   "url": "https://ainow.ai/2026/12/25/278739/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a7%25e6%2596%2587%25e6%259b%25b8%25e7%25ae%25a1%25e7%2590%2586%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b%25e3%2581%2593",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "契約書や規程がフォルダのあちこちに散らばり、最新版を探すだけで時間が過ぎてしまう。本記事では、 AIエージェントに任せられる文書管理の作業 と進め方を、2026年12月時点の情報をもとに解説します。 AIエージェントを使うと、文書の分類や検索、版の比較といった作業を、目的を伝えるだけで進められます。人が検索語を変えながら何度も探す手間を減らせる点が、従来のシステムとの違いです。 一方で、古い文書や誤った権限設定を残したまま導入すると、AIが古い規程をもとに回答したり、見せてはいけない情報を示したりします。 本記事では、国内で提供されている製品の違いと、電子帳簿保存法を踏まえてAIに任せる範囲の決め方を紹介します。 読み終えるころには、 自社の文書管理で最初にAIへ任せる作業 を決め、社内で提案できるようになるでしょう。 文書管理のAIエージェントとは…",
+   "publishedAt": "2026-12-24T16:19:00.000Z",
+   "id": "f8ac8d49904e70a0",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "人工智能代理将如何改变文档管理？解释可以做什么、示例和介绍程序",
+    "zhSummary": "合同和法规分散在文件夹中的各个地方，搜索最新版本可能是一项耗时的任务。在本文中，我们将根据截至 2026 年 12 月的信息，解释可以委托给 AI 代理的文档管理任务以及如何进行。使用 AI 代理，您只需告诉它们目的即可执行文档分类、搜索和版本比较等任务。与传统系统的不同之处在于，它减少了人们通过改变搜索词来重复搜索的需要。",
+    "enTitle": "How will document management change with AI agents? Explaining what can be done, examples, and introduction procedures",
+    "enSummary": "Contracts and regulations are scattered all over the place in folders, and searching for the latest version can be a time-consuming task. In this article, we will explain document management tasks that can be entrusted to AI agents and how to proceed, based on information as of December 2026. Using AI agents, you can perform tasks such as document classification, searching, and version comparison simply by telling them the purpose. The difference from conventional systems is that it reduces the need for people to repeatedly search by changing search terms.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "ChatGPTのAIエージェントとは？使い方やdots、料金を解説",
+   "url": "https://ainow.ai/2026/12/25/278731/?utm_source=rss&utm_medium=rss&utm_campaign=chatgpt%25e3%2581%25aeai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2584dots%25e3%2580%2581%25e6%2596%2599%25e9%2587%2591%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac",
+   "source": "AINOW",
+   "sourceId": "ainow",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ja",
+   "categories": [
+    "AINOW編集部",
+    "生成AI"
+   ],
+   "summary": "ChatGPTのAIエージェントを使ってみたいものの、記事ごとに機能名や手順が違い、どれが最新なのかわからない。本記事では、 現在の使い方と常駐型の「dots」 を、2026年12月時点の情報をもとに解説します。 ChatGPTのAIエージェントとは、目標を伝えると調査や資料作成などの作業を自ら進める機能です。以前の「エージェントモード」は提供を終了し、後継のWorkもChatGPT本体に統合されました。 古い手順のまま探しても、目的のボタンは見つかりません。機能の違いを知らずに契約すると、必要のない上位プランに費用を払うおそれもあります。 本記事では、混同しやすい機能の使い分けを整理し、チャットからの頼み方、dotsの始め方、料金、業務で使う際の注意点を紹介します。 読み終えるころには、 自分の業務に合う機能を1つ選び 、今日から小さな作業を任せら…",
+   "publishedAt": "2026-12-24T16:06:54.000Z",
+   "id": "177fb986524682ac",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ja",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "ChatGPT的AI代理是什么？说明如何使用、点数和费用",
+    "zhSummary": "我想使用ChatGPT的AI代理，但是每篇文章的函数名称和流程都不同，所以我不知道哪一篇是最新的。在本文中，我们将根据截至 2026 年 12 月的信息解释当前的使用情况和常驻类型“点”。当您告诉 ChatGPT 的目标时，ChatGPT 的 AI 代理能够自行执行研究和文档创建等任务。之前的“Agent 模式”已经停产，其后继者 Work 也已集成到 ChatGPT 本身中。即使您使用旧程序进行搜索，也找不到您要查找的按钮。",
+    "enTitle": "What is ChatGPT's AI agent? Explaining how to use, dots, and fees",
+    "enSummary": "I want to use ChatGPT's AI agent, but each article has different function names and procedures, so I don't know which one is the latest. In this article, we will explain the current usage and resident type \"dots\" based on information as of December 2026. ChatGPT's AI agent has the ability to carry out tasks such as research and document creation on its own when you tell it your goals. The previous \"Agent mode\" has been discontinued, and its successor, Work, has also been integrated into ChatGPT itself. Even if you search using the old procedure, you will not find the button you are looking for.",
+    "ts": "2026-12-30T07:27:14.693Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Ireland can produce Y Combinator founders, can we keep them?",
+   "url": "https://www.siliconrepublic.com/start-ups/ireland-can-produce-y-combinator-founders-can-we-keep-them",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Start-ups",
+    "entrepreneurs",
+    "funding and investment",
+    "Ireland",
+    "Silicon Valley"
+   ],
+   "summary": "Shane O’Connor traced every Irish founder to go through Y Combinator. The results say a lot about where start-ups come from, and where they end up. Read more: Ireland can produce Y Combinator founders, can we keep them?",
+   "publishedAt": "2026-12-24T08:00:17.000Z",
+   "id": "f5a49a915d768bc4",
+   "topics": [
+    {
+     "id": "capital",
+     "name": "资本与市场",
+     "color": "#f59e0b"
+    }
+   ],
+   "entities": [],
+   "difficulty": "入门",
+   "importance": 20,
+   "plainHint": "钱在往哪里流，行业重心就在哪里",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "爱尔兰可以产生 Y Combinator 创始人，我们可以留住他们吗？",
+    "zhSummary": "Shane O’Connor 通过 Y Combinator 追踪了每一位爱尔兰创始人。结果充分说明了初创企业从何而来，又将走向何方。了解更多：爱尔兰可以产生 Y Combinator 创始人，我们可以留住他们吗？",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "How did Sifted’s predictions for 2026 go?",
+   "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
+   "source": "Sifted",
+   "sourceId": "sifted",
+   "sourceTier": 1,
+   "region": "EU",
+   "lang": "en",
+   "categories": [],
+   "summary": "",
+   "publishedAt": "2026-12-24T05:00:55.000Z",
+   "id": "cd8e9a64a102c912",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Sifted 对 2026 年的预测进展如何？",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
+   "url": "https://sifted.eu/articles/12-days-of-siftmas-2026/",
+   "source": "Sifted",
+   "sourceId": "sifted",
+   "sourceTier": 1,
+   "region": "EU",
+   "lang": "en",
+   "categories": [],
+   "summary": "",
+   "publishedAt": "2026-12-24T05:00:43.000Z",
+   "id": "99767d4ff9e39c4a",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "Siftmas 12 天：回顾 Sifted 2026 年的业绩记录",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "중국이 쥔 희토류 패권에 전 세계가 긴장하는 이유",
+   "url": "https://www.technologyreview.kr/%ec%a4%91%ea%b5%ad%ec%9d%b4-%ec%a5%94-%ed%9d%ac%ed%86%a0%eb%a5%98-%ed%8c%a8%ea%b6%8c%ec%97%90-%ec%a0%84-%ec%84%b8%ea%b3%84%ea%b0%80-%ea%b8%b4%ec%9e%a5%ed%95%98%eb%8a%94-%ec%9d%b4%ec%9c%a0/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "MIT TR",
+    "AI 요약 완료",
+    "G20",
+    "디스프로슘",
+    "시진핑"
+   ],
+   "summary": "칩과 모터에 쓰이는 소재가 세계 정치의 핵심 쟁점으로 떠올랐다. The post 중국이 쥔 희토류 패권에 전 세계가 긴장하는 이유 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-23T21:00:00.000Z",
+   "id": "ccd917bac421043c",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "为什么世界对中国的稀土霸权感到紧张",
+    "zhSummary": "芯片和电机中使用的材料已成为世界政治中的一个关键问题。 《为什么世界对中国稀土霸权感到紧张》一文首先出现在《麻省理工科技评论》上 |麻省理工学院技术评论韩国。",
+    "enTitle": "Why the world is nervous about China's rare earth hegemony",
+    "enSummary": "Materials used in chips and motors have emerged as a key issue in world politics. The post Why the world is nervous about China's rare earth hegemony appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "영생의 꿈, 꼭 악당의 전유물일까…한 부부의 반전 실험",
+   "url": "https://www.technologyreview.kr/%ec%98%81%ec%83%9d%ec%9d%98-%ea%bf%88-%ea%bc%ad-%ec%95%85%eb%8b%b9%ec%9d%98-%ec%a0%84%ec%9c%a0%eb%ac%bc%ec%9d%bc%ea%b9%8c%ed%95%9c-%eb%b6%80%eb%b6%80%ec%9d%98-%eb%b0%98%ec%a0%84-%ec%8b%a4/",
+   "source": "MIT Technology Review Korea",
+   "sourceId": "mittr-kr",
+   "sourceTier": 1,
+   "region": "JPKR",
+   "lang": "ko",
+   "categories": [
+    "바이오",
+    "AI 요약 완료",
+    "악당",
+    "장수",
+    "해리포터"
+   ],
+   "summary": "장수 과학·예술·엔터테인먼트 연합(ALSAE)은 할리우드와 노화 연구자를 연결해 영화와 드라마 속 장수 과학자들을 악당이 아닌 영웅으로 묘사하고, 노화 연구에 대한 대중의 인식을 바꾸려 한다. The post 영생의 꿈, 꼭 악당의 전유물일까…한 부부의 반전 실험 appeared first on MIT 테크놀로지 리뷰 | MIT Technology Review Korea .",
+   "publishedAt": "2026-12-23T21:00:00.000Z",
+   "id": "6de97bf91ab2799c",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "ko",
+    "src": "google",
+    "pending": [],
+    "zhTitle": "永生梦想真的是坏人的专属财产吗？一对情侣的扭转实验",
+    "zhSummary": "长寿科学、艺术和娱乐联盟 (ALSAE) 致力于将好莱坞和老龄化研究人员联系起来，将电影和戏剧中的长寿科学家描绘成英雄而不是恶棍，并改变公众对老龄化研究的看法。帖子里的永生梦想，真的是反派的专属财产吗？一对夫妇的意想不到的实验首先出现在《麻省理工科技评论》上 |麻省理工学院技术评论韩国。",
+    "enTitle": "Is the dream of eternal life really the exclusive property of villains? A couple's twist experiment",
+    "enSummary": "The Alliance for Longevity Science, Arts, and Entertainment (ALSAE) seeks to connect Hollywood and aging researchers to portray longevity scientists in movies and dramas as heroes rather than villains, and to change public perception of aging research. The post The dream of eternal life, is it really the exclusive property of villains? A couple's unexpected experiment appeared first on MIT Technology Review | MIT Technology Review Korea.",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Is upskilling existing tech staff key to closing Ireland’s skills gap?",
+   "url": "https://www.siliconrepublic.com/careers/upskilling-existing-tech-staff-key-closing-irelands-skills-gap-ict",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Careers",
+    "AI",
+    "education",
+    "higher education",
+    "ICT"
+   ],
+   "summary": "Technology Ireland ICT Skillnet's Susan Kelly discusses Ireland's digital skills gap and why upskilling people already in tech roles matters as much as hiring new graduates. Read more: Is upskilling existing tech staff key to closing Ireland’s skills gap?",
+   "publishedAt": "2026-12-23T13:27:47.000Z",
+   "id": "5e33ace725ab8cb1",
+   "topics": [
+    {
+     "id": "industry",
+     "name": "产业与生态",
+     "color": "#8b5cf6"
+    }
+   ],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "大厂、人才和开源社区在怎么重新排座次",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "提高现有技术人员的技能是缩小爱尔兰技能差距的关键吗？",
+    "zhSummary": "爱尔兰科技 ICT Skillnet 的 Susan Kelly 讨论了爱尔兰的数字技能差距，以及为什么提高已经担任技术职位的人员的技能与雇用应届毕业生一样重要。阅读更多：提高现有技术人员的技能是关闭的关键",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "AI companies are raising billions for products few want",
+   "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
+   "source": "Sifted",
+   "sourceId": "sifted",
+   "sourceTier": 1,
+   "region": "EU",
+   "lang": "en",
+   "categories": [],
+   "summary": "",
+   "publishedAt": "2026-12-23T10:00:30.000Z",
+   "id": "b612689c02b11f45",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "人工智能公司正在为很少有人想要的产品筹集数十亿美元",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  },
+  {
+   "title": "Cold supermoon rising in Christmas Eve skies",
+   "url": "https://www.siliconrepublic.com/innovation/cold-supermoon-rising-in-christmas-eve-skies-full-moon",
+   "source": "Silicon Republic",
+   "sourceId": "siliconrepublic",
+   "sourceTier": 2,
+   "region": "EU",
+   "lang": "en",
+   "categories": [
+    "Innovation",
+    "astronomy",
+    "Earth",
+    "space",
+    "stargazing"
+   ],
+   "summary": "December’s full moon will hit its peak illumination at around 1.28am Irish time tonight. Read more: Cold supermoon rising in Christmas Eve skies",
+   "publishedAt": "2026-12-23T09:20:00.000Z",
+   "id": "657392c0485d3d23",
+   "topics": [],
+   "entities": [],
+   "difficulty": "进阶",
+   "importance": 20,
+   "plainHint": "行业又有了新动向",
+   "firstSeen": "2026-12-29",
+   "isNew": false,
+   "i18n": {
+    "origLang": "en",
+    "src": "google+orig",
+    "pending": [],
+    "zhTitle": "寒冷的超级月亮在平安夜的天空升起",
+    "zhSummary": "爱尔兰时间今晚 1.28 左右，12 月的满月将达到最高亮度。阅读更多：寒冷的超级月亮在平安夜的天空中升起",
+    "ts": "2026-12-30T07:27:14.694Z",
+    "partial": false
+   }
+  }
+ ]
+}
