@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T07:43:45.564Z",
+ "generatedAt": "2027-01-01T12:27:03.508Z",
  "mode": "rule",
  "counts": {
-  "crawled": 313,
+  "crawled": 315,
   "published": 138,
-  "newCount": 58,
-  "repeatCount": 80,
+  "newCount": 68,
+  "repeatCount": 70,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,38 +22,38 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 66,
+  "within24h": 67,
   "withinFresh": 112,
   "freshHours": 72,
   "monthPrecision": 20,
   "undated": 0,
-  "staleDropped": 175,
-  "newestAt": "2027-01-01T16:13:42.000Z"
+  "staleDropped": 174,
+  "newestAt": "2027-01-01T19:54:23.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 32
+   "n": 33
   },
   {
    "name": "产品与应用",
-   "n": 28
+   "n": 27
   },
   {
    "name": "算力与基建",
-   "n": 21
+   "n": 23
   },
   {
    "name": "模型与能力",
-   "n": 20
+   "n": 19
   },
   {
    "name": "产业与生态",
-   "n": 12
+   "n": 14
   },
   {
    "name": "政策与治理",
-   "n": 10
+   "n": 9
   }
  ],
  "entities": [
@@ -66,15 +66,11 @@
    "n": 6
   },
   {
-   "name": "Microsoft",
+   "name": "三星",
    "n": 4
   },
   {
    "name": "OpenAI",
-   "n": 3
-  },
-  {
-   "name": "三星",
    "n": 3
   },
   {
@@ -86,32 +82,15 @@
    "n": 3
   },
   {
+   "name": "Microsoft",
+   "n": 2
+  },
+  {
    "name": "DeepSeek",
    "n": 2
   }
  ],
  "topOverall": [
-  {
-   "id": "6b398be8243ad83c",
-   "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
-   "source": "钛媒体",
-   "region": "CN",
-   "url": "https://www.tmtpost.com/8259641.html",
-   "importance": 95,
-   "difficulty": "进阶",
-   "publishedAt": "2027-01-01T02:06:00.000Z",
-   "topics": [
-    "模型与能力",
-    "资本与市场"
-   ],
-   "entities": [
-    "月之暗面",
-    "DeepSeek",
-    "阶跃星辰"
-   ],
-   "firstSeen": "2027-01-01",
-   "isNew": true
-  },
   {
    "id": "3ec5fc094beec1c5",
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -133,20 +112,22 @@
    "isNew": true
   },
   {
-   "id": "12671f32bc6b6739",
-   "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "id": "6b398be8243ad83c",
+   "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
    "source": "钛媒体",
    "region": "CN",
-   "url": "https://www.tmtpost.com/8259885.html",
+   "url": "https://www.tmtpost.com/8259641.html",
    "importance": 91,
    "difficulty": "进阶",
-   "publishedAt": "2027-01-01T02:34:06.000Z",
+   "publishedAt": "2027-01-01T02:06:00.000Z",
    "topics": [
     "模型与能力",
-    "算力与基建"
+    "资本与市场"
    ],
    "entities": [
-    "NVIDIA"
+    "月之暗面",
+    "DeepSeek",
+    "阶跃星辰"
    ],
    "firstSeen": "2027-01-01",
    "isNew": true
@@ -174,23 +155,38 @@
    "isNew": true
   },
   {
-   "id": "227dbcfdff88a7a8",
-   "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
-   "source": "SiliconANGLE",
+   "id": "1ef09dce73d1d37c",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "source": "Ars Technica AI",
    "region": "NA",
-   "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
    "importance": 87,
-   "difficulty": "高级",
-   "publishedAt": "2027-01-01T00:25:14.000Z",
+   "difficulty": "入门",
+   "publishedAt": "2027-01-01T12:00:59.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "Amazon"
+   ],
+   "firstSeen": "2027-01-01",
+   "isNew": true
+  },
+  {
+   "id": "12671f32bc6b6739",
+   "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8259885.html",
+   "importance": 87,
+   "difficulty": "进阶",
+   "publishedAt": "2027-01-01T02:34:06.000Z",
    "topics": [
     "模型与能力",
     "算力与基建"
    ],
    "entities": [
-    "NVIDIA",
-    "AMD",
-    "xAI",
-    "DeepSeek"
+    "NVIDIA"
    ],
    "firstSeen": "2027-01-01",
    "isNew": true
@@ -201,7 +197,7 @@
    "source": "36氪",
    "region": "CN",
    "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
-   "importance": 86,
+   "importance": 82,
    "difficulty": "入门",
    "publishedAt": "2027-01-01T03:47:31.000Z",
    "topics": [
@@ -215,37 +211,43 @@
    "isNew": true
   },
   {
-   "id": "818d34f4eff9245c",
-   "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
-   "source": "爱范儿",
+   "id": "4def4180263ecf97",
+   "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+   "source": "极客公园",
    "region": "CN",
-   "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
-   "importance": 83,
-   "difficulty": "进阶",
-   "publishedAt": "2026-12-31T23:50:41.000Z",
+   "url": "http://www.geekpark.net/news/376244",
+   "importance": 82,
+   "difficulty": "入门",
+   "publishedAt": "2027-01-01T00:44:12.000Z",
    "topics": [
-    "模型与能力",
-    "算力与基建"
+    "产品与应用",
+    "模型与能力"
    ],
    "entities": [
-    "NVIDIA"
+    "腾讯"
    ],
    "firstSeen": "2027-01-01",
    "isNew": true
   },
   {
-   "id": "8c1eefc1c5b7e4b2",
-   "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+   "id": "227dbcfdff88a7a8",
+   "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+   "source": "SiliconANGLE",
+   "region": "NA",
+   "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
    "importance": 82,
-   "difficulty": "进阶",
-   "publishedAt": "2027-01-01T03:30:58.000Z",
+   "difficulty": "高级",
+   "publishedAt": "2027-01-01T00:25:14.000Z",
    "topics": [
-    "资本与市场"
+    "模型与能力",
+    "算力与基建"
    ],
-   "entities": [],
+   "entities": [
+    "NVIDIA",
+    "AMD",
+    "xAI",
+    "DeepSeek"
+   ],
    "firstSeen": "2027-01-01",
    "isNew": true
   }
@@ -264,7 +266,7 @@
      "source": "钛媒体",
      "region": "CN",
      "url": "https://www.tmtpost.com/8259641.html",
-     "importance": 95,
+     "importance": 91,
      "difficulty": "进阶",
      "publishedAt": "2027-01-01T02:06:00.000Z",
      "topics": [
@@ -275,25 +277,6 @@
       "月之暗面",
       "DeepSeek",
       "阶跃星辰"
-     ],
-     "firstSeen": "2027-01-01",
-     "isNew": true
-    },
-    {
-     "id": "12671f32bc6b6739",
-     "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
-     "source": "钛媒体",
-     "region": "CN",
-     "url": "https://www.tmtpost.com/8259885.html",
-     "importance": 91,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-01T02:34:06.000Z",
-     "topics": [
-      "模型与能力",
-      "算力与基建"
-     ],
-     "entities": [
-      "NVIDIA"
      ],
      "firstSeen": "2027-01-01",
      "isNew": true
@@ -319,6 +302,25 @@
      ],
      "firstSeen": "2027-01-01",
      "isNew": true
+    },
+    {
+     "id": "12671f32bc6b6739",
+     "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8259885.html",
+     "importance": 87,
+     "difficulty": "进阶",
+     "publishedAt": "2027-01-01T02:34:06.000Z",
+     "topics": [
+      "模型与能力",
+      "算力与基建"
+     ],
+     "entities": [
+      "NVIDIA"
+     ],
+     "firstSeen": "2027-01-01",
+     "isNew": true
     }
    ]
   },
@@ -329,6 +331,23 @@
    "flag": "🌏",
    "count": 24,
    "top": [
+    {
+     "id": "bb5ceb50ba4d2933",
+     "title": "Meet the 80 top-funded startups and tech companies in Southeast Asia",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/top-funded-startups-tech-companies-southeast-asia",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-01T09:00:00.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2027-01-01",
+     "isNew": true
+    },
     {
      "id": "d15683aec420a589",
      "title": "50 rising startups in Southeast Asia",
@@ -351,23 +370,9 @@
      "source": "Tech in Asia",
      "region": "SEA",
      "url": "https://www.techinasia.com/visual-story/list-fundraising-startups-southeast-asia-india",
-     "importance": 66,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-01T04:00:00.000Z",
-     "topics": [],
-     "entities": [],
-     "firstSeen": "2027-01-01",
-     "isNew": true
-    },
-    {
-     "id": "1ced136cfaa5eaf4",
-     "title": "The top lenders to SEA’s and India’s tech companies",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/visual-story/top-lenders-sea-india-tech-companies",
      "importance": 62,
      "difficulty": "进阶",
-     "publishedAt": "2027-01-01T00:00:00.000Z",
+     "publishedAt": "2027-01-01T04:00:00.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2027-01-01",
@@ -446,7 +451,7 @@
      "source": "MIT Technology Review Korea",
      "region": "JPKR",
      "url": "https://www.technologyreview.kr/%ed%9d%ac%eb%a7%9d%ea%b3%bc-%ec%9c%84%ea%b8%b0%ea%b0%80-%ea%b5%90%ec%b0%a8%ed%95%9c-2026%eb%85%84-%ea%b8%b0%ed%9b%84-%eb%8c%80%ec%9d%91%ec%9d%98-%eb%aa%85%ec%95%94/",
-     "importance": 62,
+     "importance": 57,
      "difficulty": "进阶",
      "publishedAt": "2026-12-31T21:00:00.000Z",
      "topics": [],
@@ -455,14 +460,14 @@
      "isNew": true
     },
     {
-     "id": "92fd55f2495b9cd6",
-     "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+     "id": "a5527ea2a8fe98eb",
+     "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
      "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2027-01-01T16:13:42.000Z",
+     "publishedAt": "2027-01-01T19:54:23.000Z",
      "topics": [],
      "entities": [],
      "firstSeen": "2026-12-31",
@@ -529,7 +534,7 @@
      "source": "Silicon Republic",
      "region": "EU",
      "url": "https://www.siliconrepublic.com/business/opinion-in-2027-the-most-effective-ai-leadership-will-be-collective",
-     "importance": 24,
+     "importance": 20,
      "difficulty": "进阶",
      "publishedAt": "2026-12-30T08:00:58.000Z",
      "topics": [],
@@ -567,12 +572,30 @@
      "isNew": true
     },
     {
+     "id": "1ef09dce73d1d37c",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "source": "Ars Technica AI",
+     "region": "NA",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "importance": 87,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-01T12:00:59.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "Amazon"
+     ],
+     "firstSeen": "2027-01-01",
+     "isNew": true
+    },
+    {
      "id": "227dbcfdff88a7a8",
      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
      "source": "SiliconANGLE",
      "region": "NA",
      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
-     "importance": 87,
+     "importance": 82,
      "difficulty": "高级",
      "publishedAt": "2027-01-01T00:25:14.000Z",
      "topics": [
@@ -587,25 +610,6 @@
      ],
      "firstSeen": "2027-01-01",
      "isNew": true
-    },
-    {
-     "id": "a07c78571ab53384",
-     "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
-     "source": "SiliconANGLE",
-     "region": "NA",
-     "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
-     "importance": 77,
-     "difficulty": "进阶",
-     "publishedAt": "2026-12-31T21:09:19.000Z",
-     "topics": [
-      "产业与生态"
-     ],
-     "entities": [
-      "Anthropic",
-      "Google"
-     ],
-     "firstSeen": "2027-01-01",
-     "isNew": true
     }
    ]
   },
@@ -617,30 +621,14 @@
    "count": 24,
    "top": [
     {
-     "id": "8c1eefc1c5b7e4b2",
-     "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+     "id": "0c56b59410931bba",
+     "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
      "source": "Inc42",
      "region": "OTHER",
-     "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
-     "importance": 82,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-01T03:30:58.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2027-01-01",
-     "isNew": true
-    },
-    {
-     "id": "e3fe039e936a303e",
-     "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+     "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
      "importance": 81,
      "difficulty": "入门",
-     "publishedAt": "2027-01-01T04:31:56.000Z",
+     "publishedAt": "2027-01-01T07:30:04.000Z",
      "topics": [
       "资本与市场"
      ],
@@ -649,23 +637,41 @@
      "isNew": true
     },
     {
-     "id": "1bcb08a6538dd64e",
-     "title": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
+     "id": "08689b113258e2bf",
+     "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
      "source": "YourStory",
      "region": "OTHER",
-     "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
-     "importance": 69,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-01T07:39:26.000Z",
+     "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+     "importance": 80,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-01T09:45:21.000Z",
      "topics": [
       "资本与市场"
      ],
      "entities": [],
+     "firstSeen": "2027-01-01",
+     "isNew": true
+    },
+    {
+     "id": "1530c74a198fd21b",
+     "title": "Samsung Galaxy S27 Could Cost $100 More Than the S26 Did at Launch",
+     "source": "Techloy",
+     "region": "OTHER",
+     "url": "https://www.techloy.com/samsung-galaxy-s27-price-leak/",
+     "importance": 78,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-01T11:41:46.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "三星"
+     ],
      "firstSeen": "2027-01-01",
      "isNew": true
     }
    ]
   }
  ],
- "overview": "1 月 1 日，共从 24 个信息源抓取 313 条 AI 产业动态，其中 138 条进入当日精选，覆盖 7 个区域。其中有 66 条发布于 24 小时内。其中 58 条是此前未出现过的新增内容，另有 80 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」32 条、「产品与应用」28 条。值得优先关注的几条：「今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”」（钛媒体）、「Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队」（钛媒体）、「早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝」（爱范儿）。"
+ "overview": "1 月 1 日，共从 24 个信息源抓取 315 条 AI 产业动态，其中 138 条进入当日精选，覆盖 7 个区域。其中有 67 条发布于 24 小时内。其中 68 条是此前未出现过的新增内容，另有 70 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」33 条、「产品与应用」27 条。值得优先关注的几条：「今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”」（钛媒体）、「早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝」（爱范儿）、「Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队」（钛媒体）。"
 }
