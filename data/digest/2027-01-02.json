@@ -1,13 +1,13 @@
 {
  "schema": "ai-horizon/digest-v1",
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T07:17:11.043Z",
+ "generatedAt": "2027-01-02T11:14:51.292Z",
  "mode": "rule",
  "counts": {
   "crawled": 314,
   "published": 138,
-  "newCount": 41,
-  "repeatCount": 97,
+  "newCount": 46,
+  "repeatCount": 92,
   "byRegion": {
    "CN": 24,
    "SEA": 24,
@@ -22,55 +22,63 @@
   "regions": 7
  },
  "freshness": {
-  "within24h": 59,
-  "withinFresh": 98,
+  "within24h": 46,
+  "withinFresh": 92,
   "freshHours": 72,
   "monthPrecision": 20,
   "undated": 0,
-  "staleDropped": 175,
-  "newestAt": "2027-01-02T15:22:53.000Z"
+  "staleDropped": 176,
+  "newestAt": "2027-01-02T19:51:31.000Z"
  },
  "themes": [
   {
    "name": "资本与市场",
-   "n": 36
+   "n": 44
   },
   {
    "name": "产品与应用",
-   "n": 30
+   "n": 33
   },
   {
    "name": "产业与生态",
-   "n": 15
+   "n": 18
   },
   {
    "name": "模型与能力",
    "n": 14
   },
   {
-   "name": "算力与基建",
-   "n": 14
+   "name": "政策与治理",
+   "n": 13
   },
   {
-   "name": "政策与治理",
-   "n": 11
+   "name": "算力与基建",
+   "n": 12
   }
  ],
  "entities": [
   {
-   "name": "Google",
-   "n": 6
-  },
-  {
-   "name": "NVIDIA",
+   "name": "Anthropic",
    "n": 5
   },
   {
-   "name": "Anthropic",
+   "name": "NVIDIA",
+   "n": 4
+  },
+  {
+   "name": "Google",
    "n": 4
   },
   {
    "name": "OpenAI",
+   "n": 4
+  },
+  {
+   "name": "阿里巴巴",
+   "n": 3
+  },
+  {
+   "name": "Microsoft",
    "n": 3
   },
   {
@@ -80,17 +88,29 @@
   {
    "name": "xAI",
    "n": 2
-  },
-  {
-   "name": "Microsoft",
-   "n": 2
-  },
-  {
-   "name": "Amazon",
-   "n": 2
   }
  ],
  "topOverall": [
+  {
+   "id": "d2a04158f6dde98c",
+   "title": "2027，大厂开始争夺打工人的电脑",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8260346.html",
+   "importance": 91,
+   "difficulty": "进阶",
+   "publishedAt": "2027-01-02T07:18:44.000Z",
+   "topics": [
+    "产品与应用"
+   ],
+   "entities": [
+    "阿里巴巴",
+    "腾讯",
+    "字节跳动"
+   ],
+   "firstSeen": "2027-01-02",
+   "isNew": true
+  },
   {
    "id": "34511238b0cf1123",
    "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
@@ -112,21 +132,70 @@
    "isNew": true
   },
   {
-   "id": "a6e22651210ecbba",
-   "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
-   "source": "36氪",
+   "id": "c04d9990cdacac1e",
+   "title": "CES 2027 ：PC 厂商想让你给 AI 单配一台电脑",
+   "source": "钛媒体",
    "region": "CN",
-   "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
-   "importance": 83,
-   "difficulty": "进阶",
-   "publishedAt": "2027-01-02T03:00:37.000Z",
+   "url": "https://www.tmtpost.com/8260361.html",
+   "importance": 84,
+   "difficulty": "入门",
+   "publishedAt": "2027-01-02T10:20:43.000Z",
    "topics": [
-    "产品与应用",
-    "模型与能力"
+    "产品与应用"
+   ],
+   "entities": [],
+   "firstSeen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "id": "0d3bfbd26ddd965d",
+   "title": "全世界都在调用中国的智能，钱被谁赚走了？",
+   "source": "钛媒体",
+   "region": "CN",
+   "url": "https://www.tmtpost.com/8260429.html",
+   "importance": 82,
+   "difficulty": "入门",
+   "publishedAt": "2027-01-02T10:22:13.000Z",
+   "topics": [
+    "模型与能力",
+    "产品与应用"
    ],
    "entities": [
-    "OpenAI"
+    "OpenRouter"
    ],
+   "firstSeen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "id": "3e69080325cbb103",
+   "title": "50 rising startups in Malaysia",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/50-rising-startups-malaysia",
+   "importance": 81,
+   "difficulty": "入门",
+   "publishedAt": "2027-01-02T11:00:00.000Z",
+   "topics": [
+    "资本与市场"
+   ],
+   "entities": [],
+   "firstSeen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "id": "3049ddd6527503cc",
+   "title": "Meet the 50 top-funded startups and tech companies in Singapore",
+   "source": "Tech in Asia",
+   "region": "SEA",
+   "url": "https://www.techinasia.com/top-funded-startups-tech-companies-singapore",
+   "importance": 81,
+   "difficulty": "入门",
+   "publishedAt": "2027-01-02T09:00:00.000Z",
+   "topics": [
+    "资本与市场",
+    "产业与生态"
+   ],
+   "entities": [],
    "firstSeen": "2027-01-02",
    "isNew": true
   },
@@ -147,81 +216,16 @@
    "isNew": true
   },
   {
-   "id": "926fabc62c008fae",
-   "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
-   "importance": 81,
-   "difficulty": "入门",
-   "publishedAt": "2027-01-02T05:00:59.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2027-01-02",
-   "isNew": true
-  },
-  {
-   "id": "031afde35dc5df07",
-   "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+   "id": "f6e7f5b2588face0",
+   "title": "一汽解放与山东临工签署重卡框架合作协议",
    "source": "36氪",
    "region": "CN",
-   "url": "https://36kr.com/newsflashes/4138371430835976?f=rss",
-   "importance": 81,
-   "difficulty": "进阶",
-   "publishedAt": "2027-01-02T04:37:22.000Z",
-   "topics": [
-    "政策与治理",
-    "模型与能力"
-   ],
-   "entities": [],
-   "firstSeen": "2027-01-02",
-   "isNew": true
-  },
-  {
-   "id": "1b9b2cc4f2dd2bac",
-   "title": "Capital SEA: Southeast Asia’s funding landscape",
-   "source": "Tech in Asia",
-   "region": "SEA",
-   "url": "https://www.techinasia.com/visual-story/capital-sea-southeast-asias-funding-landscape",
-   "importance": 81,
-   "difficulty": "入门",
-   "publishedAt": "2027-01-02T04:00:00.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2027-01-02",
-   "isNew": true
-  },
-  {
-   "id": "c9090d86a32a331e",
-   "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
-   "importance": 81,
-   "difficulty": "入门",
-   "publishedAt": "2027-01-02T03:30:52.000Z",
-   "topics": [
-    "资本与市场"
-   ],
-   "entities": [],
-   "firstSeen": "2027-01-02",
-   "isNew": true
-  },
-  {
-   "id": "27f40c30b2b41b5e",
-   "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
-   "source": "Inc42",
-   "region": "OTHER",
-   "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+   "url": "https://36kr.com/newsflashes/4138589994968578?f=rss",
    "importance": 80,
    "difficulty": "入门",
-   "publishedAt": "2027-01-01T15:36:39.000Z",
+   "publishedAt": "2027-01-02T07:21:29.000Z",
    "topics": [
-    "资本与市场",
+    "产品与应用",
     "产业与生态"
    ],
    "entities": [],
@@ -237,6 +241,26 @@
    "flag": "🇨🇳",
    "count": 24,
    "top": [
+    {
+     "id": "d2a04158f6dde98c",
+     "title": "2027，大厂开始争夺打工人的电脑",
+     "source": "钛媒体",
+     "region": "CN",
+     "url": "https://www.tmtpost.com/8260346.html",
+     "importance": 91,
+     "difficulty": "进阶",
+     "publishedAt": "2027-01-02T07:18:44.000Z",
+     "topics": [
+      "产品与应用"
+     ],
+     "entities": [
+      "阿里巴巴",
+      "腾讯",
+      "字节跳动"
+     ],
+     "firstSeen": "2027-01-02",
+     "isNew": true
+    },
     {
      "id": "34511238b0cf1123",
      "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
@@ -258,36 +282,16 @@
      "isNew": true
     },
     {
-     "id": "a6e22651210ecbba",
-     "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
-     "source": "36氪",
+     "id": "c04d9990cdacac1e",
+     "title": "CES 2027 ：PC 厂商想让你给 AI 单配一台电脑",
+     "source": "钛媒体",
      "region": "CN",
-     "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
-     "importance": 83,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-02T03:00:37.000Z",
+     "url": "https://www.tmtpost.com/8260361.html",
+     "importance": 84,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-02T10:20:43.000Z",
      "topics": [
-      "产品与应用",
-      "模型与能力"
-     ],
-     "entities": [
-      "OpenAI"
-     ],
-     "firstSeen": "2027-01-02",
-     "isNew": true
-    },
-    {
-     "id": "031afde35dc5df07",
-     "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
-     "source": "36氪",
-     "region": "CN",
-     "url": "https://36kr.com/newsflashes/4138371430835976?f=rss",
-     "importance": 81,
-     "difficulty": "进阶",
-     "publishedAt": "2027-01-02T04:37:22.000Z",
-     "topics": [
-      "政策与治理",
-      "模型与能力"
+      "产品与应用"
      ],
      "entities": [],
      "firstSeen": "2027-01-02",
@@ -303,6 +307,39 @@
    "count": 24,
    "top": [
     {
+     "id": "3e69080325cbb103",
+     "title": "50 rising startups in Malaysia",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/50-rising-startups-malaysia",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-02T11:00:00.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2027-01-02",
+     "isNew": true
+    },
+    {
+     "id": "3049ddd6527503cc",
+     "title": "Meet the 50 top-funded startups and tech companies in Singapore",
+     "source": "Tech in Asia",
+     "region": "SEA",
+     "url": "https://www.techinasia.com/top-funded-startups-tech-companies-singapore",
+     "importance": 81,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-02T09:00:00.000Z",
+     "topics": [
+      "资本与市场",
+      "产业与生态"
+     ],
+     "entities": [],
+     "firstSeen": "2027-01-02",
+     "isNew": true
+    },
+    {
      "id": "d70dbe2ce7ec7c10",
      "title": "50 rising startups in Singapore",
      "source": "Tech in Asia",
@@ -317,39 +354,6 @@
      "entities": [],
      "firstSeen": "2027-01-02",
      "isNew": true
-    },
-    {
-     "id": "1b9b2cc4f2dd2bac",
-     "title": "Capital SEA: Southeast Asia’s funding landscape",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/visual-story/capital-sea-southeast-asias-funding-landscape",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2027-01-02T04:00:00.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2027-01-02",
-     "isNew": true
-    },
-    {
-     "id": "bb5ceb50ba4d2933",
-     "title": "Meet the 80 top-funded startups and tech companies in Southeast Asia",
-     "source": "Tech in Asia",
-     "region": "SEA",
-     "url": "https://www.techinasia.com/top-funded-startups-tech-companies-southeast-asia",
-     "importance": 56,
-     "difficulty": "入门",
-     "publishedAt": "2027-01-01T09:00:00.000Z",
-     "topics": [
-      "资本与市场",
-      "产业与生态"
-     ],
-     "entities": [],
-     "firstSeen": "2027-01-01",
-     "isNew": false
     }
    ]
   },
@@ -419,17 +423,15 @@
    "count": 13,
    "top": [
     {
-     "id": "ea0068f1f706e020",
-     "title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개",
+     "id": "344d530bbc0ce65c",
+     "title": "머스크 \"그록으로 경쟁 AI 개발 허용\"...증류는 금지",
      "source": "AI타임스",
      "region": "JPKR",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=219111",
-     "importance": 62,
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+     "importance": 50,
      "difficulty": "进阶",
-     "publishedAt": "2027-01-02T15:22:53.000Z",
-     "topics": [
-      "算力与基建"
-     ],
+     "publishedAt": "2027-01-02T19:51:31.000Z",
+     "topics": [],
      "entities": [],
      "firstSeen": "2027-01-01",
      "isNew": false
@@ -590,38 +592,6 @@
    "count": 24,
    "top": [
     {
-     "id": "926fabc62c008fae",
-     "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2027-01-02T05:00:59.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2027-01-02",
-     "isNew": true
-    },
-    {
-     "id": "c9090d86a32a331e",
-     "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
-     "source": "Inc42",
-     "region": "OTHER",
-     "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
-     "importance": 81,
-     "difficulty": "入门",
-     "publishedAt": "2027-01-02T03:30:52.000Z",
-     "topics": [
-      "资本与市场"
-     ],
-     "entities": [],
-     "firstSeen": "2027-01-02",
-     "isNew": true
-    },
-    {
      "id": "27f40c30b2b41b5e",
      "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
      "source": "Inc42",
@@ -637,9 +607,44 @@
      "entities": [],
      "firstSeen": "2027-01-02",
      "isNew": true
+    },
+    {
+     "id": "e177c42d28318d17",
+     "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+     "importance": 78,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-01T15:28:42.000Z",
+     "topics": [
+      "产品与应用",
+      "政策与治理"
+     ],
+     "entities": [
+      "Google"
+     ],
+     "firstSeen": "2027-01-02",
+     "isNew": true
+    },
+    {
+     "id": "926fabc62c008fae",
+     "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+     "source": "Inc42",
+     "region": "OTHER",
+     "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+     "importance": 77,
+     "difficulty": "入门",
+     "publishedAt": "2027-01-02T05:00:59.000Z",
+     "topics": [
+      "资本与市场"
+     ],
+     "entities": [],
+     "firstSeen": "2027-01-02",
+     "isNew": true
     }
    ]
   }
  ],
- "overview": "1 月 2 日，共从 24 个信息源抓取 314 条 AI 产业动态，其中 138 条进入当日精选，覆盖 7 个区域。其中有 59 条发布于 24 小时内。其中 41 条是此前未出现过的新增内容，另有 97 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」36 条、「产品与应用」30 条。值得优先关注的几条：「2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌」（钛媒体）、「OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据」（36氪）、「美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估」（36氪）。"
+ "overview": "1 月 2 日，共从 24 个信息源抓取 314 条 AI 产业动态，其中 138 条进入当日精选，覆盖 7 个区域。其中有 46 条发布于 24 小时内。其中 46 条是此前未出现过的新增内容，另有 92 条为近 7 天内的延续报道（已降权排后）。当日最集中的板块是「资本与市场」44 条、「产品与应用」33 条。值得优先关注的几条：「2027，大厂开始争夺打工人的电脑」（钛媒体）、「2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌」（钛媒体）、「CES 2027 ：PC 厂商想让你给 AI 单配一台电脑」（钛媒体）。"
 }
